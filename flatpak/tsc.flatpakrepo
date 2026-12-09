@@ -1,0 +1,6 @@
+[Flatpak Repo]
+Title=The Secret Chronicles of Dr. M.
+Url=https://secretchronicles.org/flatpak/
+Homepage=https://secretchronicles.org
+Comment=TSC releases, built by the workflows in Secretchronicles/TSC
+Description=Flatpak repository for The Secret Chronicles of Dr. M. (TSC)
