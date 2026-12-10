@@ -1,83 +1,58 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    
-    <title>The Secret Chronicles of Dr. M. | TSC Scripting API Documentation</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-    <div id="page">
 
-      <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Las Crónicas Secretas del Dr. M. Silencio TSC scripting API Documentación</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/documentation/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/documentation/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/documentation/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-
-      <div id="main">
-        
-    	<h1>TSC Scripting API Documentation</h1>
-        
-        
-<p>This page is currently empty. Once 2.1.0 is released, it will link to
-the scripting API documentation for 2.1.0. Until then, please refer to
-your local copy of the scripting API documentation. It is included in
-binary distribtions of TSC in a folder called “scriptdocs”. If you
-compile TSC from source, the scripting API documentation is generated
-automatically in the build directory as well (unless you have disabled
-the generation by passing <code>-DENABLE_SCRIPT_DOCS=OFF</code> to <code>cmake</code>).</p>
-
-<p>The <em>Core</em> documentation contains the level scripting API as defined
-by the underlying raw C++ functions that is available in each level
-script without further action. The <em>SSL</em> documents the additional
-libraries that are shipped with TSC for scripting purposes that are
-built on top of these core functionalities in pure Ruby. Starting from
-2.1.0, the SSL’s functionality is readily available in each level
-script as well.</p>
-
-      </div>
-    </div>
-
-      <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+</li>
+</ul>
+<div id="main">
+<h1>Documentación de la API de scripts de TSC</h1>
+<p>Consulta la copia local de la documentación de la API de scripts. Las distribuciones binarias de TSC la incluyen en la carpeta «scriptdocs». Al compilar TSC desde el código fuente, la documentación se genera en el directorio de compilación, salvo que se desactive con <code>-DENABLE_SCRIPT_DOCS=OFF</code> al ejecutar <code>cmake</code>.</p>
+<p>La documentación <em>Core</em> describe las funciones básicas de C++ que la API pone a disposición de todos los scripts de nivel. La documentación <em>SSL</em> describe las bibliotecas adicionales de TSC, escritas en Ruby y construidas sobre esa API. Desde TSC 2.1.0, estas bibliotecas están disponibles directamente en cada script de nivel.</p>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-  </div>
-  </body>
+</div>
+</body>
 </html>

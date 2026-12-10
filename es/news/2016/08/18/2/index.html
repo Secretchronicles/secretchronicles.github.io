@@ -1,95 +1,60 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>2.0.0 Compile issues on Linux | Secretchronicles Blog</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-   <div id="page">
 
-    <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Problemas al compilar TSC 2.0.0 en Linux | Secretchronicles Blog</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/news/2016/08/18/2/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/news/2016/08/18/2/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/news/2016/08/18/2/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-
-    <div id="main">
-      <h1>2.0.0 Compile issues on Linux</h1>
-
-      <p class="summary">
-	<i>Written by <b>Sydney</b> on <b>2016-08-18</b></i>.
-
-        
-
-	<br />
-
-	
-	  <br />
-	  <i><b>TSC 2.0.0 won't compile on most Linux distributions</b></i>
-        
-      </p>
-      
-      
-<p>As many people have been bringing to our attention, on most modern distributions, or
-ones that have compiled their software with the <code>-std=c++11</code> flag, the 2.0.0 release tarball
-has problems compiling. Unfortunately, we released version 2.0.0 right before most
-distributions made the change.</p>
-
-<p>There has also been <a href="https://github.com/Secretchronicles/TSC/issues/500">issue #500 with the game loading to a black screen</a> when compiled
-with CEGUI 0.7.9.</p>
-
-<p>We have fixed these issues and many more in the Devel branch of TSC, and are also fixed in
-our <a href="/en/news/2016/08/17/alpha-builds-available/">alpha</a> builds(which are based on the Devel branch), so feel free to test the game, and
- let us know if you run across any issues.</p>
-
-<p>-Sydney(sydney_untangle)<br />
-On behalf of the TSC team</p>
-
-
-    </div>
-
-   </div>
-
-    <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+</li>
+</ul>
+<div id="main">
+<h1>Problemas al compilar TSC 2.0.0 en Linux</h1>
+<p class="summary"><i>Escrito por <b>Sydney</b> en <b>2016-08-18</b></i>. <br/> <br/> <i><b>TSC 2.0.0 no recopilará en la mayoría de las distribuciones de Linux</b></i></p>
+<p>Como muchas personas han estado llamando a nuestra atención, en la mayoría de las distribuciones modernas, o las que han compilado su software con la bandera <code>-std=c++11</code>, la versión 2.0.0 tarball tiene problemas compilando. Desafortunadamente, liberamos la versión 2.0.0 justo antes de que la mayoría de las distribuciones hicieran el cambio.</p>
+<p>También ha habido <a href="https://github.com/Secretchronicles/TSC/issues/500">issue #500 con el juego cargando a una pantalla negra</a> cuando se compiló con CEGUI 0.7.9.</p>
+<p>Hemos arreglado estos temas y muchos más en la rama Devel de TSC, y también se fijan en nuestro <a href="/es/news/2016/08/17/alpha-builds-available/">alpha</a> construye (que se basan en la rama Devel), así que no dude en probar el juego, y háganos saber si usted corre a través de cualquier problema.</p>
+<p>-Sydney(sydney_untangle)<br/> En nombre del equipo TSC</p>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-
-  </div>
-  </body>
+</div>
+</body>
 </html>

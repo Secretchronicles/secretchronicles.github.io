@@ -1,112 +1,89 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Upcoming infra upgrades | Secretchronicles Blog</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-   <div id="page">
 
-    <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Próximas mejoras de infraestructura | Secretchronicles Blog</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/news/2016/11/06/upcoming-infra-upgrades/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/news/2016/11/06/upcoming-infra-upgrades/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/news/2016/11/06/upcoming-infra-upgrades/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-
-    <div id="main">
-      <h1>Upcoming infra upgrades</h1>
-
-      <p class="summary">
-	<i>Written by <b>xet7</b> on <b>2016-11-06</b></i>.
+</li>
+</ul>
+<div id="main">
+<h1>Próximas mejoras de infraestructura</h1>
+<p class="summary">
+<i>Escrito por <b>xet7</b> on <b>2016-11-06</b></i>.
 
         
 
-	<br />
-
-	
-	  <br />
-	  <i><b>Current plans for server software.</b></i>
-        
-      </p>
-      
-      
-<h2 id="upgrades">Upgrades</h2>
-
+	<br/>
+<br/>
+<i><b>Planes actuales para el software servidor.</b></i>
+</p>
+<h2 id="upgrades">Actualizaciones</h2>
 <ul>
-  <li>Redmine for bugtracking and Git repos</li>
-  <li>Centralized login</li>
-  <li>Let’s Encrypt SSL</li>
-  <li>Automated reinstall using some Configuration Management tool</li>
-  <li>Process monitoring</li>
-  <li>Automated updates</li>
-  <li>Distro upgrades or changes</li>
+<li>Redmine para el seguimiento de incidencias y los repositorios Git</li>
+<li>Acceso centralizado</li>
+<li>Encrypt SSL</li>
+<li>Reinstalación automatizada con alguna herramienta de gestión de configuración</li>
+<li>Supervisión de procesos</li>
+<li>Actualizaciones automatizadas</li>
+<li>Actualizaciones o cambios de Distro</li>
 </ul>
-
-<h2 id="could-change">Could change</h2>
-
+<h2 id="could-change">Podría cambiar.</h2>
 <ul>
-  <li>Backup software</li>
-  <li>Mailing list email send/receive software</li>
+<li>Software de respaldo</li>
+<li>Correo electrónico de lista de correo electrónico enviar/recibir software</li>
 </ul>
-
-<h2 id="stays-same">Stays same</h2>
-
+<h2 id="stays-same">Permanece igual</h2>
 <ul>
-  <li>Chessboard forum</li>
+<li>Foro de pizarra</li>
 </ul>
-
 <h2 id="no-eta">No ETA</h2>
-
 <ul>
-  <li>xet7 will do upgrades as time permits.</li>
-  <li>Downtime will be minimized.</li>
-  <li>These current plans can change as needed.</li>
+<li>xet7 hará mejoras como permisos de tiempo.</li>
+<li>El tiempo de descanso será minimizado.</li>
+<li>Estos planes actuales pueden cambiar según sea necesario.</li>
 </ul>
-
-    </div>
-
-   </div>
-
-    <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-
-  </div>
-  </body>
+</div>
+</body>
 </html>

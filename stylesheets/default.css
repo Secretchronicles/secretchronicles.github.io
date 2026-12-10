@@ -44,7 +44,8 @@ body {
         padding: 0;
         position: relative;
 }
-#navbar li a {
+#navbar li a,
+#navbar .language-menu {
 	text-decoration: none;
 	color: white;
 	display: block;
@@ -62,7 +63,13 @@ body {
         -moz-border-radius-bottomleft: 10px;
         -webkit-border-bottom-left-radius: 10px;
 }
-#navbar li a:hover {
+#navbar .language-menu {
+	border: 0;
+	font: inherit;
+}
+#navbar li a:hover,
+#navbar .language-menu:hover,
+#navbar .language-menu:focus {
         text-decoration: none;
         color: black;
         display: block;
@@ -79,7 +86,8 @@ body {
         -moz-border-radius-bottomleft: 10px;
         -webkit-border-bottom-left-radius: 10px;
 }
-#navbar li:hover ul {
+#navbar li:hover > ul,
+#navbar li:focus-within > ul {
 	padding: 0;
 	display: block;
 	list-style: none;

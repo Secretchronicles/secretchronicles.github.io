@@ -1,73 +1,54 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    
-    <title>The Secret Chronicles of Dr. M. | Download</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-    <div id="page">
 
-      <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Las Crónicas Secretas del Dr. M.</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/download/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/download/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/download/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-
-      <div id="main">
-        
-    	<h1>Download</h1>
-        
-        
-<p>On this page you can find the download links for the current version
-of Secretchronicles. This and older releases are at
-<a href="https://github.com/Secretchronicles/TSC/releases">GitHub releases</a>,
-but please note that outdated releases are unsupported.</p>
-
+</li>
+</ul>
+<div id="main">
+<h1>Descargas</h1>
+<p>En esta página encontrarás enlaces para descargar la versión actual de Secretchronicles. Puedes consultar esta versión y las anteriores en <a href="https://github.com/Secretchronicles/TSC/releases">GitHub Releases</a>. Las versiones antiguas ya no reciben soporte.</p>
 <h2 id="package-repositories">Repositorios de paquetes</h2>
-
 <p>Un repositorio instala TSC con el gestor de paquetes de su propio sistema y lo mantiene actualizado después, así que no hace falta volver a esta página para la siguiente versión. Todo en ellos lo construyen los flujos de trabajo del <a href="https://github.com/Secretchronicles/TSC">repositorio de TSC</a> y se sirve desde los archivos adjuntos a una <a href="https://github.com/Secretchronicles/TSC/releases">publicación de GitHub</a>.</p>
-
 <p><b>Estos repositorios todavía no están firmados.</b> Firmarlos necesita una clave GPG, que es un secreto que la compilación no puede inventarse, así que las órdenes de abajo le dicen a su gestor de paquetes que confíe en ellos sin clave. Eso significa confiar en quien sirve estos archivos. Los <a href="https://github.com/Secretchronicles/TSC/blob/devel/.github/workflows/Deb.yml">flujos de trabajo</a> indican qué cambiar cuando exista una clave.</p>
-
 <h3 id="repo-apt">Debian y Ubuntu (apt)</h3>
-
 <p>Ubuntu 26.04 y Debian 14 y posteriores — son las versiones que incluyen SFML 3, que TSC necesita. En versiones anteriores, use el AppImage o el Flatpak.</p>
-
 <pre><code>sudo mkdir -p /etc/apt/sources.list.d
 echo 'deb [trusted=yes] https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/ ./' \
   | sudo tee /etc/apt/sources.list.d/tsc.list
 sudo apt update
 sudo apt install tsc
 </code></pre>
-
 <p>Después ábrelo desde el menú de aplicaciones o ejecute <code>tsc</code>.</p>
-
 <h3 id="repo-appimage">AppImage</h3>
-
 <p>Un solo archivo que funciona en cualquier distribución de Linux sin instalarlo. <code>zsync</code> lo actualiza en el sitio en vez de descargarlo entero:</p>
-
 <pre><code>wget -O TSC-x86_64.AppImage https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-x86_64.AppImage
 chmod +x TSC-x86_64.AppImage
 ./TSC-x86_64.AppImage
@@ -75,35 +56,26 @@ chmod +x TSC-x86_64.AppImage
 # later, to update it in place:
 zsync https://secretchronicles.org/appimage/TSC-x86_64.AppImage.zsync
 </code></pre>
-
 <h3 id="repo-flatpak">Flatpak</h3>
-
 <p>Cualquier distribución con Flatpak, x86_64 y aarch64:</p>
-
 <pre><code>flatpak remote-add --if-not-exists --no-gpg-verify tsc \
   https://secretchronicles.org/flatpak/tsc.flatpakrepo
 flatpak install tsc org.secretchronicles.TSC
 flatpak run org.secretchronicles.TSC
 </code></pre>
-
 <p>Los archivos sueltos de versiones anteriores están más abajo en esta página.</p>
-
 <!-- TSC-DOWNLOADS:START -->
-
 <h2 id="beta-version">Versión Beta</h2>
-
 <p>2.2.0-beta3 se publicó el 2026-12-09. Sus paquetes están adjuntos a la <a href="https://github.com/Secretchronicles/TSC/releases/tag/v2.2.0-beta3">versión de GitHub</a> y se enumeran a continuación.</p>
 
 <p>Cada <code>.deb</code> de Debian y Ubuntu de abajo necesita además que se instale junto a él el paquete de datos compartido <code>TSC-2.2.0-beta3-data-all.deb</code>.</p>
-
 <h3 id="beta-appimage">AppImage</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución de Linux</td>
-    <td>64-bit x86</td>
+    <td>x86 de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-x86_64.AppImage">TSC-2.2.0-beta3-x86_64.AppImage</a></td>
     <td>
     <details>
@@ -117,7 +89,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución de Linux</td>
-    <td>64-bit ARM</td>
+    <td>ARM de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-aarch64.AppImage">TSC-2.2.0-beta3-aarch64.AppImage</a></td>
     <td>
     <details>
@@ -131,7 +103,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución de Linux</td>
-    <td>armhf (32-bit ARM)</td>
+    <td>armhf (ARM de 32 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-armhf.AppImage">TSC-2.2.0-beta3-armhf.AppImage</a></td>
     <td>
     <details>
@@ -145,7 +117,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución de Linux</td>
-    <td>Raspberry Pi OS - 64-bit ARM</td>
+    <td>Raspberry Pi OS - ARM de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage">TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage</a></td>
     <td>
     <details>
@@ -159,7 +131,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución de Linux</td>
-    <td>Raspberry Pi OS - armhf (32-bit ARM)</td>
+    <td>Raspberry Pi OS - armhf (ARM de 32 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-armhf.AppImage">TSC-2.2.0-beta3-raspberrypios-armhf.AppImage</a></td>
     <td>
     <details>
@@ -171,15 +143,13 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="beta-flatpak">Flatpak</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución con Flatpak</td>
-    <td>64-bit x86</td>
+    <td>x86 de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-x86_64.flatpak">TSC-2.2.0-beta3-x86_64.flatpak</a></td>
     <td>
     <details>
@@ -193,7 +163,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución con Flatpak</td>
-    <td>64-bit ARM</td>
+    <td>ARM de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-aarch64.flatpak">TSC-2.2.0-beta3-aarch64.flatpak</a></td>
     <td>
     <details>
@@ -205,15 +175,13 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="beta-windows">Windows</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.2.0-beta3</td>
     <td>Windows (64 bits)</td>
-    <td>64-bit x86</td>
+    <td>x86 de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.exe">TSC-2.2.0-beta3-win64.exe</a></td>
     <td>
     <details>
@@ -227,7 +195,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Windows (64 bits)</td>
-    <td>64-bit x86</td>
+    <td>x86 de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.7z">TSC-2.2.0-beta3-win64.7z</a></td>
     <td>
     <details>
@@ -239,15 +207,13 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="beta-deb-resolute">Ubuntu 26.04 Resolute Raccoon</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.2.0-beta3</td>
     <td>Ubuntu 26.04 Resolute Raccoon</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-resolute-amd64.deb">TSC-2.2.0-beta3-resolute-amd64.deb</a></td>
     <td>
     <details>
@@ -261,7 +227,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Ubuntu 26.04 Resolute Raccoon</td>
-    <td>arm64 (64-bit ARM)</td>
+    <td>arm64 (ARM de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-resolute-arm64.deb">TSC-2.2.0-beta3-resolute-arm64.deb</a></td>
     <td>
     <details>
@@ -275,7 +241,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Ubuntu 26.04 Resolute Raccoon</td>
-    <td>armhf (32-bit ARM)</td>
+    <td>armhf (ARM de 32 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-resolute-armhf.deb">TSC-2.2.0-beta3-resolute-armhf.deb</a></td>
     <td>
     <details>
@@ -329,15 +295,13 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="beta-deb-forky">Debian 14 Forky</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.2.0-beta3</td>
     <td>Debian 14 Forky</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-amd64.deb">TSC-2.2.0-beta3-forky-amd64.deb</a></td>
     <td>
     <details>
@@ -351,7 +315,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Debian 14 Forky</td>
-    <td>arm64 (64-bit ARM)</td>
+    <td>arm64 (ARM de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-arm64.deb">TSC-2.2.0-beta3-forky-arm64.deb</a></td>
     <td>
     <details>
@@ -365,7 +329,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.2.0-beta3</td>
     <td>Debian 14 Forky</td>
-    <td>armhf (32-bit ARM)</td>
+    <td>armhf (ARM de 32 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-armhf.deb">TSC-2.2.0-beta3-forky-armhf.deb</a></td>
     <td>
     <details>
@@ -419,15 +383,13 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="beta-data">Paquete de datos compartido</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.2.0-beta3</td>
     <td>Paquete de datos compartido</td>
-    <td>all</td>
+    <td>Todas</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
     <td>
     <details>
@@ -440,20 +402,16 @@ flatpak run org.secretchronicles.TSC
   </tr>
 </table>
 <!-- TSC-DOWNLOADS:END -->
-<h2 id="stable-version">Stable Version</h2>
-
-<p>The stable version is 2.1.0, released on 2020-05-17.</p>
-
+<h2 id="stable-version">Versión estable</h2>
+<p>La versión estable es la 2.1.0, publicada el 17 de mayo de 2020.</p>
 <p>Lo más nuevo arriba en cada tabla, lo más antiguo abajo. Pulse <em>Sumas de verificación</em> para comprobar una descarga con sus sumas MD5 y SHA256.</p>
-
 <h3 id="downloads-windows">Windows</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.1.0</td>
-    <td>Windows 7 and newer</td>
-    <td>64-bit x86</td>
+    <td>Windows 7 y versiones posteriores</td>
+    <td>x86 de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win64.exe">TSC-2.1.0-win64.exe</a></td>
     <td>
     <details>
@@ -466,8 +424,8 @@ flatpak run org.secretchronicles.TSC
   </tr>
   <tr>
     <td>2.1.0</td>
-    <td>Windows 7 and newer</td>
-    <td>64-bit x86</td>
+    <td>Windows 7 y versiones posteriores</td>
+    <td>x86 de 64 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win64-debug.exe">TSC-2.1.0-win64-debug.exe <em>(debug)</em></a></td>
     <td>
     <details>
@@ -480,8 +438,8 @@ flatpak run org.secretchronicles.TSC
   </tr>
   <tr>
     <td>2.1.0</td>
-    <td>Windows 7 and newer</td>
-    <td>32-bit x86</td>
+    <td>Windows 7 y versiones posteriores</td>
+    <td>x86 de 32 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win32.exe">TSC-2.1.0-win32.exe</a></td>
     <td>
     <details>
@@ -494,8 +452,8 @@ flatpak run org.secretchronicles.TSC
   </tr>
   <tr>
     <td>2.1.0</td>
-    <td>Windows 7 and newer</td>
-    <td>32-bit x86</td>
+    <td>Windows 7 y versiones posteriores</td>
+    <td>x86 de 32 bits</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win32-debug.exe">TSC-2.1.0-win32-debug.exe <em>(debug)</em></a></td>
     <td>
     <details>
@@ -507,15 +465,13 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="downloads-ubuntu">Ubuntu y Linux Mint</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 24.04 LTS Noble Numbat</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-noble-amd64.deb">TSC-2.1.0-noble-amd64.deb</a></td>
     <td>
     <details>
@@ -529,7 +485,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 24.04 LTS Noble Numbat</td>
-    <td>arm64 (64-bit ARM)</td>
+    <td>arm64 (ARM de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-noble-arm64.deb">TSC-2.1.0-noble-arm64.deb</a></td>
     <td>
     <details>
@@ -557,7 +513,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 22.04 LTS Jammy Jellyfish</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-jammy-amd64.deb">TSC-2.1.0-jammy-amd64.deb</a></td>
     <td>
     <details>
@@ -571,7 +527,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 22.04 LTS Jammy Jellyfish</td>
-    <td>arm64 (64-bit ARM)</td>
+    <td>arm64 (ARM de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-jammy-arm64.deb">TSC-2.1.0-jammy-arm64.deb</a></td>
     <td>
     <details>
@@ -599,7 +555,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 21.04 Hirsute Hippo</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-hirsute-amd64.deb">TSC-2.1.0-hirsute-amd64.deb</a></td>
     <td>
     <details>
@@ -613,7 +569,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 21.04 Hirsute Hippo</td>
-    <td>arm64 (64-bit ARM)</td>
+    <td>arm64 (ARM de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-hirsute-arm64.deb">TSC-2.1.0-hirsute-arm64.deb</a></td>
     <td>
     <details>
@@ -655,7 +611,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 20.10 Groovy Gorilla</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-groovy-amd64.deb">TSC-2.1.0-groovy-amd64.deb</a></td>
     <td>
     <details>
@@ -683,7 +639,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 20.04 LTS Focal Fossa</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-focal-amd64.deb">TSC-2.1.0-focal-amd64.deb</a></td>
     <td>
     <details>
@@ -696,8 +652,8 @@ flatpak run org.secretchronicles.TSC
   </tr>
   <tr>
     <td>2.1.0</td>
-    <td>Ubuntu 18.04 LTS and Linux Mint 19.x</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>Ubuntu 18.04 LTS y Linux Mint 19.x</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-amd64.deb">TSC-2.1.0-amd64.deb</a></td>
     <td>
     <details>
@@ -710,8 +666,8 @@ flatpak run org.secretchronicles.TSC
   </tr>
   <tr>
     <td>2.1.0</td>
-    <td>Ubuntu 18.04 LTS and Linux Mint 19.x</td>
-    <td>i386 (32-bit x86)</td>
+    <td>Ubuntu 18.04 LTS y Linux Mint 19.x</td>
+    <td>i386 (x86 de 32 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-i386.deb">TSC-2.1.0-i386.deb</a></td>
     <td>
     <details>
@@ -723,15 +679,13 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="downloads-debian">Debian</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.1.0</td>
     <td>Debian Sid Unstable</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-sid-amd64.deb">TSC-2.1.0-sid-amd64.deb</a></td>
     <td>
     <details>
@@ -745,7 +699,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Debian 12 Bookworm</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-bookworm-amd64.deb">TSC-2.1.0-bookworm-amd64.deb</a></td>
     <td>
     <details>
@@ -759,7 +713,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Debian 12 Bookworm</td>
-    <td>i386 (32-bit x86)</td>
+    <td>i386 (x86 de 32 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-bookworm-i386.deb">TSC-2.1.0-bookworm-i386.deb</a></td>
     <td>
     <details>
@@ -773,7 +727,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Debian 11 Bullseye</td>
-    <td>amd64 (64-bit x86)</td>
+    <td>amd64 (x86 de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-bullseye-amd64.deb">TSC-2.1.0-bullseye-amd64.deb</a></td>
     <td>
     <details>
@@ -787,7 +741,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Debian 11 Bullseye</td>
-    <td>arm64 (64-bit ARM)</td>
+    <td>arm64 (ARM de 64 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-bullseye-arm64.deb">TSC-2.1.0-bullseye-arm64.deb</a></td>
     <td>
     <details>
@@ -801,7 +755,7 @@ flatpak run org.secretchronicles.TSC
   <tr>
     <td>2.1.0</td>
     <td>Debian 11 Bullseye</td>
-    <td>i386 (32-bit x86)</td>
+    <td>i386 (x86 de 32 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-bullseye-i386.deb">TSC-2.1.0-bullseye-i386.deb</a></td>
     <td>
     <details>
@@ -841,15 +795,13 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="downloads-raspi">Raspberry Pi OS</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.1.0</td>
     <td>Raspberry Pi OS (RasPi 3/4)</td>
-    <td>armhf (32-bit ARM)</td>
+    <td>armhf (ARM de 32 bits)</td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-armhf.deb">TSC-2.1.0-armhf.deb</a></td>
     <td>
     <details>
@@ -861,14 +813,12 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="downloads-source">Código fuente</h3>
-
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.1.0</td>
-    <td>Source code</td>
+    <td>Código fuente</td>
     <td></td>
     <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0.tar.gz">TSC-2.1.0.tar.gz</a></td>
     <td>
@@ -882,73 +832,39 @@ flatpak run org.secretchronicles.TSC
   </td>
   </tr>
 </table>
-
 <h3 id="windows">Windows</h3>
-
-<p>Follow Windows installer setup steps.</p>
-
-<h3 id="bootable-usb-image-for-x86-and-x64">Bootable USB image for x86 and x64</h3>
-
-<p><a href="https://secretchronicles.org/en/news/2020/11/13/bootable-usb-image-available/">More details</a></p>
-
-<h3 id="deb-packages">.deb packages</h3>
-
-<p>You can try can you install .deb package by double clicking it on file manager.
-If it does not work, and opens it as archive, close that archive manager,
-right click .deb package, and select open with package installer.</p>
-
-<p>Alternatively, to install the package at terminal, first cd into the folder where you downloaded the package to:</p>
-
+<p>Sigue los pasos del instalador de Windows.</p>
+<h3 id="bootable-usb-image-for-x86-and-x64">Imagen USB de arranque para x86 y x64</h3>
+<p><a href="https://secretchronicles.org/es/news/2020/11/13/bootable-usb-image-available/">Más detalles</a></p>
+<h3 id="deb-packages">.deb paquetes</h3>
+<p>Para instalar un paquete <code>.deb</code>, ábrelo con el gestor de archivos. Si se abre como archivo comprimido, ciérralo, haz clic con el botón derecho y selecciona el instalador de paquetes.</p>
+<p>Para instalarlo desde la terminal, cambia primero a la carpeta donde descargaste el paquete:</p>
 <pre><code>cd Downloads/
 </code></pre>
-
-<p>Then run:</p>
-
+<p>A continuación, ejecuta:</p>
 <pre><code>sudo apt install ./TSC-2.1.0+packagename.deb
 </code></pre>
-
-<p>Apt will take care of the installation and all required dependencies. After the install is finished you can launch TSC through the
-new The Secret Chronicles of Dr. M. entry in your application menu or by running the tsc command in your terminal.</p>
-
-<p>NOTE: You must use apt, not apt-get to install the package, as the older apt-get cannot deal with installing .deb packages and resolving dependencies from a users home directory. You could also use dpkg -i to install the package, then run apt-get install -f to repair the broken dependencies.</p>
-
-<h3 id="bootable-usb-image">Bootable USB image</h3>
-
-<p><a href="/en/news/2018/06/16/bootable-usb-image-available">Announcement and Download: Bootable USB image available</a>
-<br /><br /></p>
-<h2 id="unstable-versions">Unstable Versions</h2>
-
-<p>This section is used to make precompiled binaries of unstable versions available.</p>
-
-<p>As of now, there are no precompiled unstable versions available.</p>
-
-<h2 id="git-access">Git access</h2>
-
-<p>The project is <a href="https://github.com/Secretchronicles/TSC">hosted on
-GitHub</a> currently. You can
-retrieve and set up the repository like this:</p>
-
+<p>APT instalará el paquete y todas sus dependencias. Después podrás abrir The Secret Chronicles of Dr. M. desde el menú de aplicaciones o con el comando <code>tsc</code>.</p>
+<p>Usa <code>apt</code> para instalar archivos <code>.deb</code> locales. También puedes usar <code>dpkg -i</code> y luego <code>apt-get install -f</code> para resolver las dependencias.</p>
+<h3 id="bootable-usb-image">Imagen USB de arranque</h3>
+<p><a href="/es/news/2018/06/16/bootable-usb-image-available">Anuncio y descarga de la imagen USB de arranque</a> <br/><br/></p>
+<h2 id="unstable-versions">Versiones inestables</h2>
+<p>En esta sección se ofrecen binarios precompilados de versiones inestables cuando están disponibles.</p>
+<p>Por el momento no hay binarios de versiones inestables disponibles en esta sección.</p>
+<h2 id="git-access">Acceso mediante Git</h2>
+<p>El proyecto está <a href="https://github.com/Secretchronicles/TSC">alojado en GitHub</a>. Puedes clonar el repositorio con este comando:</p>
 <pre><code>$ git clone --recursive git://github.com/Secretchronicles/TSC.git
 </code></pre>
-
-<p>Please read the instructions in the <code>INSTALL.md</code> file for further
-information.</p>
-
-<h2 id="signatues">Signatues</h2>
-
-<p>All releases since 2.0.0 are signed with GPG, with the signature
-files being linked above. They have been created by the lead developer
-and signed by his private key with the following fingerprint:</p>
-
+<p>Por favor lea las instrucciones en el archivo <code>INSTALL.md</code> para más información.</p>
+<h2 id="signatues">Firmas</h2>
+<p>Todas las versiones desde 2.0.0 se firman con GPG, con los archivos de firma que se vinculan anteriormente. Han sido creados por el desarrollador principal y firmados por su llave privada con la siguiente huella:</p>
 <pre><code>pub   rsa4096 2019-02-21 [SC] [verfällt: 2022-02-20]
       900BE298C90B03B4EB0550AA3F6002E8826F3708
 uid        [ unbekannt ] Marvin Gülker (quintus) &lt;post@guelker.eu&gt;
 sub   rsa4096 2019-02-21 [A] [verfällt: 2022-02-20]
 sub   rsa4096 2019-02-21 [E] [verfällt: 2022-02-20]
 </code></pre>
-
-<p>Following is the public key:</p>
-
+<p>A continuación se encuentra la clave pública:</p>
 <pre><code>-----BEGIN PGP PUBLIC KEY BLOCK-----
 
 mQINBFxuteoBEAC7Ko6DugcirpsTirsJoBeLr6IOkzQ+S1LbAf3yZitx8XaDx5ac
@@ -1031,29 +947,23 @@ RSGZ3oE55XSy9Po6q6Jl7pZQYz9jBLD0KeWLvcTQhZCGR8hg8+O0
 =Mz1j
 -----END PGP PUBLIC KEY BLOCK-----
 </code></pre>
-
-      </div>
-    </div>
-
-      <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2024 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2024 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-  </div>
-  </body>
+</div>
+</body>
 </html>

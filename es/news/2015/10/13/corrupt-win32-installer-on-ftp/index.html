@@ -1,112 +1,68 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Corrupt Win32 installer on FTP | Secretchronicles Blog</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-   <div id="page">
 
-    <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Instalador de Win32 dañado en el servidor FTP | Secretchronicles Blog</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/news/2015/10/13/corrupt-win32-installer-on-ftp/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/news/2015/10/13/corrupt-win32-installer-on-ftp/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/news/2015/10/13/corrupt-win32-installer-on-ftp/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-
-    <div id="main">
-      <h1>Corrupt Win32 installer on FTP</h1>
-
-      <p class="summary">
-	<i>Written by <b>Marvin Gülker (Quintus)</b> on <b>2015-10-13</b></i>.
+</li>
+</ul>
+<div id="main">
+<h1>Instalador de Win32 dañado en el servidor FTP</h1>
+<p class="summary">
+<i>Escrito por <b>Marvin Gülker (Quintus)</b> on <b>2015-10-13</b></i>.
 
         
 
-	<br />
-
-	
-	  <br />
-	  <i><b>There was a corrupt binary of the Win32 installer on the FTP.</b></i>
-        
-      </p>
-      
-      
-<p>Several of our users noticed some weird behaviour of the game when run
-on Windows, manifesting itself most notably in crashing when loading
-the first level in the first world from the worldmap (it did not crash
-when the level was loaded directly from the level menu). There was a
-report <a href="/es/community">on the forum</a> and one separately <a href="https://github.com/Secretchronicles/TSC/issues/452">in the tracker</a> about
-the issue, which I then traced down to a faulty binary on our FTP
-server. It is not clear where the binary got damaged, but a new
-installer generated from the very same code as the original 2.0.0
-installer did not exhibit the issue anymore. I have concluded that
-during copying it around between my computers or even during upload to
-alexandria the binary got defunct somehow. We’ll probably never find
-the root cause of the problem.</p>
-
-<p>I uploaded a new Win32 installer to the FTP that replaces the faulty
-2.0.0 Win32 binary. If you downloaded and installed TSC 2.0.0 between
-2015-08-17 and 2015-10-13 we advise you to uninstall the version you
-downloaded, <a href="/es/download">download the new installer</a>, and install that one. The
-links on the “Download” page have been adjusted accordingly as well,
-including the MD5 and SHA256 checksums. The old, corrupt binary
-remains on the FTP for examination purposes under the name of
-<code>tsc-2.0.0-win32.defunct.exe</code> and should not be used by endusers (and
-is not linked to anywhere).</p>
-
-<p>We apologise for the inconvenience, but errors are human. We do want
-to say Thank You to the users who reported the problem with us,
-because as all of the developers are using Linux systems, we would
-probably not have noticed the corrupt binary at all without their
-reports.</p>
-
-<p>Marvin Gülker (<em>Quintus</em>)<br />
-On behalf of the TSC development team.</p>
-
-
-    </div>
-
-   </div>
-
-    <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+	<br/>
+<br/>
+<i><b>Había un binario corrupto del instalador Win32 en el FTP.</b></i>
+</p>
+<p>Varios de nuestros usuarios notaron algún comportamiento extraño del juego cuando se ejecuta en Windows, manifestándose más notablemente en el choque al cargar el primer nivel en el primer mundo de la mapa del mundo (no se estrelló cuando el nivel fue cargado directamente del menú de nivel). Hubo un informe <a href="/es/community">en el foro</a> y uno por separado <a href="https://github.com/Secretchronicles/TSC/issues/452">en el rastreador</a> sobre el tema, que luego rastreé a un binario defectuoso en nuestro servidor FTP. No está claro dónde el binario se ha dañado, pero un nuevo instalador generado del mismo código que el instalador original 2.0.0 ya no exhibió el problema. He llegado a la conclusión de que durante la copia alrededor entre mis computadoras o incluso durante la subida a alexandria el binario se desactiva de alguna manera. Probablemente nunca encontraremos la causa raíz del problema.</p>
+<p>Subí un nuevo instalador de Win32 al FTP que reemplaza el binario defectuoso 2.0.0 Win32. Si ha descargado e instalado TSC 2.0.0 entre 2015-08-17 y 2015-10-13 le aconsejamos desinstalar la versión que ha descargado, <a href="/es/download">download the new installer</a>, e instalar esa. Los enlaces en la página “Descargar” también se han ajustado en consecuencia, incluyendo los cheques MD5 y SHA256. Los antiguos restos binarios corruptos en la FTP para fines de examen bajo el nombre de <code>tsc-2.0.0-win32.defunct.exe</code> y no deben ser utilizados por los usuarios finales (y no está vinculado a ninguna parte).</p>
+<p>Nos disculpamos por la molestia, pero los errores son humanos. Queremos decir Gracias a los usuarios que reportaron el problema con nosotros, porque como todos los desarrolladores están usando sistemas Linux, probablemente no habríamos notado el binario corrupto en absoluto sin sus informes.</p>
+<p>Marvin Gülker (<em>Quintus</em>)<br/> En nombre del equipo de desarrollo de TSC.</p>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-
-  </div>
-  </body>
+</div>
+</body>
 </html>

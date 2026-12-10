@@ -1,169 +1,76 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Server Infrastructure Update | Secretchronicles Blog</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-   <div id="page">
 
-    <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Actualización de la infraestructura del servidor ¦ Secretchronicles Blog</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/news/2017/10/26/infrastructure/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/news/2017/10/26/infrastructure/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/news/2017/10/26/infrastructure/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-
-    <div id="main">
-      <h1>Server Infrastructure Update</h1>
-
-      <p class="summary">
-	<i>Written by <b>Quintus</b> on <b>2017-10-26</b></i>.
+</li>
+</ul>
+<div id="main">
+<h1>Actualización de la infraestructura del servidor</h1>
+<p class="summary">
+<i>Escrito por <b>Quintus</b> on <b>2017-10-26</b></i>.
 
         
 
-	<br />
-
-	
-	  <br />
-	  <i><b>The project infrastructure got a major upgrade — all user accounts and subscriptions cancelled!</b></i>
-        
-      </p>
-      
-      
-<p><strong>NOTICE: This article contains important information for mailinglist and forum users! Please read it carefully!</strong></p>
-
-<p>On Sunday, 2017-10-15 our main server <code>alexandria</code> suffered from a
-power outage at our sponsor’s datacenter that corrupted the SQL
-database. Luckily, thanks to a working backup procedure it was
-possible to restore all important data except for the very newest
-posts on the Chessboard forum.</p>
-
-<p>However, we have taken the server outage as an opportunity to finally
-upgrade our long outdated server operating system (Debian 7) to the
-current Debian 9. This upgrade has now been completed, and we
-apologise for all the inconvenience that resulted from the procedure
-which especially included the forum and mailinglists being
-unavailable. Furthermore, former project lead Quintus (Marvin) has
-announced to devote some time again into a rewrite of TSC for version
-3.0.0. To support him in this, it was decided to shut down the
-Chessboard instance at forum.secretchronicles.org as Chessboard is a
-<a href="https://github.com/Quintus/chessboard">software written by Quintus himself</a> that would otherwise need
-active maintenance by means of code changes in case security issues
-arise. This way he can now concentrate on the actual TSC code.</p>
-
-<p>This move however does not mean that there is no communication medium
-left for TSC. First off, <a href="/es/community">forum.secretchronicles.org</a> has been
-archived into a static copy that remains available for reference but
-causes no maintenance problems anymore as it’s only static HTML now
-(the copy has been created by means of <a href="http://www.httrack.com/">HTTrack</a>). You cannot log
-into that site thus anymore, and <em>all user accounts on that site have
-been cancelled</em>.</p>
-
-<p>The Chessboard instance has always been a frontend to two
-mailinglists, tsc-users@lists.secretchronicles.org and
-tsc-devel@lists.secretchronicles.org. These mailinglists were managed
-with the <a href="http://mlmmj.org/">mlmmj</a> software whose lack of a web interface was the
-primary reason why Chessboard had originally been written. Since that
-time however, other mailinglist software has evolved. Most notably,
-the standard mailinglist software, <a href="http://list.org/">GNU Mailman</a>, has seen a
-drastic update in its web user interface. The old “Pipermail” UI was
-dropped entirely in favour of a rewrite called “HyperKitty”, which
-uses modern technology and makes for a nice and clean
-experience. Consequently, the TSC project’s mailinglists have been
-moved from mlmmj to Mailman. In order to ease the transition from
-mlmmj+Chessboard to GNU Mailman however, <em>all subscriptions to both
-tsc-devel and tsc-users have been cancelled</em>, just like the forum
-accounts.</p>
-
-<p>The primary domain for interaction with the project is now
-<a href="/es/community">lists.secretchronicles.org</a>. On that website, you will find a nice
-web interface that allows you to participate in the discussions on the
-mailinglists without having to use email if you don’t like
-to. HyperKitty should comfort all of those users who have complained
-that Chessboard’s interface looks too old. If on the other hand you
-prefer the email communication (and rightly so!), then this is of
-course possible as well; the website allows you to choose between
-subscription (email variant) or registration (web variant), or you can
-use both if you like to, in which case you should first register and
-then subscribe.</p>
-
-<p><strong>Therefore: Everyone still interested in the TSC community</strong> has to visit the
-website at <a href="/es/community">lists.secretchronicles.org</a> <strong>and subscribe there to the
-email versions of the desired lists</strong> and/or <strong>create an account in
-order to be able to use the web interface</strong> for posting.</p>
-
-<p>Since all of this infrastructure is now completely new, it might well
-be that there are errors and problems. Don’t hesitate to contact us,
-ideally by posting to the tsc-users mailinglist, either via email, or
-via HyperKitty.</p>
-
-<p>Another aspect revisited during the upgrade was our IRC bot,
-<a href="https://github.com/Secretchronicles/furbot">furbot</a>, that has seen a general software upgrade which especially
-involved a facelift of the IRC logs. If you now visit
-<a href="/es/community">chatlogs.secretchronicles.org</a>, you’ll hopefully be pleasently
-surprised by the improved readability of the newer chatlogs (old logs
-have not been altered). The most annoying bug in the chatlogs, furbot
-repeating itself multiple times after it got disconnected from IRC,
-has been resolved as well.</p>
-
-<p>The plans to move the ticket system to <code>alexandria</code> are placed on
-hold for the moment due to lack of time. The mlmmj to Mailman
-conversion with the removal of Chessboard plus the OS upgrade have
-consumed quite a bit of time. Those plans are not given up, though.</p>
-
-<p>Many thanks go to Lauri (xet7) who conducted the OS upgrade, to
-Quintus for moving Chessboard+mlmmj to Mailman, and to <a href="http://first-root.com/">First-Root
-UG</a> to the continued sponsorship of the project in form of the
-<code>alexandria</code> server.</p>
-
-<p>Marvin (Quintus)<br />
-On behalf of the TSC team</p>
-
-
-    </div>
-
-   </div>
-
-    <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+	<br/>
+<br/>
+<i><b>La infraestructura del proyecto tiene una mejora importante — todas las cuentas de usuario y las suscripciones canceladas!</b></i>
+</p>
+<p><strong>NOTICE: ¡Este artículo contiene información importante para los usuarios de la lista de correo y del foro! Por favor, lea atentamente!</strong></p>
+<p>El domingo, 2017-10-15 nuestro servidor principal <code>alexandria</code> sufrió de un corte de energía en el centro de datos de nuestro patrocinador que corrompió la base de datos SQL. Por suerte, gracias a un procedimiento de copia de seguridad de trabajo fue posible restaurar todos los datos importantes excepto para los puestos más nuevos en el foro de Ajedrez.</p>
+<p>Sin embargo, hemos tomado la salida del servidor como una oportunidad para finalmente actualizar nuestro sistema operativo de servidor anticuado (Debian 7) a la actual Debian 9. Esta actualización ya se ha completado, y nos disculpamos por todas las molestias que se derivaron del procedimiento que, en especial, incluían que el foro y los correos no estaban disponibles. Además, el anterior proyecto lidera Quintus (Marvin) ha anunciado dedicar algún tiempo de nuevo a una reescritura de TSC para la versión 3.0.0. Para apoyarlo en esto, se decidió cerrar la instancia de Chessboard en el foro.secretchronicles.org como Chessboard es un <a href="https://github.com/Quintus/chessboard">software escrito por el propio Quintus</a> que de otra manera necesitaría mantenimiento activo por medio de cambios de código en caso de que surjan problemas de seguridad. De esta manera ahora puede concentrarse en el código TSC real.</p>
+<p>Sin embargo, este movimiento no significa que no haya un medio de comunicación para TSC. En primer lugar, <a href="/es/community">forum.secretchronicles.org</a> ha sido archivado en una copia estática que permanece disponible para referencia pero ya no causa problemas de mantenimiento ya que es sólo HTML estático ahora (la copia ha sido creada por medio de <a href="http://www.httrack.com/">HTTrack</a>). Usted no puede conectarse a ese sitio por lo tanto, y <em>todas las cuentas de usuario en ese sitio han sido canceladas</em>.</p>
+<p>La instancia de Chessboard siempre ha sido un frontend a dos listas de correo, tsc-users@lists.secretchronicles.org y tsc-devel@lists.secretchronicles.org. Estas listas de correo fueron gestionadas con el software <a href="http://mlmmj.org/">mlmmj</a> cuya falta de una interfaz web era la razón principal por la cual Chessboard había sido escrito originalmente. Desde entonces, sin embargo, otro software de lista de correos ha evolucionado. Sobre todo, el software de lista de correo estándar, <a href="http://list.org/">GNU Mailman</a>, ha visto una actualización drástica en su interfaz de usuario web. El viejo “Pipermail” UI fue dejado totalmente a favor de una reescritura llamada “HyperKitty”, que utiliza la tecnología moderna y hace una experiencia agradable y limpia. En consecuencia, las listas de correo del proyecto TSC han sido trasladadas de mlmmj a Mailman. Para facilitar la transición de mlmmj+Chessboard a GNU Mailman sin embargo, <em>todas las suscripciones a ambos usuarios tsc-devel y tsc han sido canceladas</em>, al igual que las cuentas del foro.</p>
+<p>El dominio principal para la interacción con el proyecto es ahora <a href="/es/community">lists.secretchronicles.org</a>. En ese sitio web, usted encontrará una bonita interfaz web que le permite participar en las discusiones en las listas de correo sin tener que utilizar el correo electrónico si no le gusta. HyperKitty debe confortar a todos los usuarios que se han quejado de que la interfaz de Chessboard se ve demasiado vieja. Si por otro lado prefieres la comunicación de correo electrónico (¡y con razón!), entonces esto también es posible; el sitio web te permite elegir entre la suscripción (variante de correo) o el registro (variante web), o puedes usar ambos si quieres, en cuyo caso debes registrarte primero y luego suscribirte.</p>
+<p><strong>Por lo tanto: Toda persona interesada en la comunidad TSC</strong> tiene que visitar el sitio web en <a href="/es/community">lists.secretchronicles.org</a> <strong>y suscribirse allí a las versiones de correo electrónico de las listas deseadas</strong> y/o <strong>Crear una cuenta para poder utilizar la interfaz web</strong> para publicar.</p>
+<p>Dado que toda esta infraestructura es ahora completamente nueva, podría ser que haya errores y problemas. No dude en ponerse en contacto con nosotros, idealmente publicando a la lista de correo de usuarios tsc, ya sea por correo electrónico o vía HyperKitty.</p>
+<p>Otro aspecto revisitado durante la actualización fue nuestro bot IRC, <a href="https://github.com/Secretchronicles/furbot">furbot</a>, que ha visto una actualización de software general que especialmente implicaba un lifting facial de los registros IRC. Si ahora visita <a href="/es/community">chatlogs.secretchronicles.org</a>, es de esperar que se sorprenda por la mejor legibilidad de los nuevos chatlogs (los viejos registros no han sido alterados). El fallo más molesto en los chatlogs, furbot repitiéndose varias veces después de que se desconectó de IRC, también se ha resuelto.</p>
+<p>Los planes para mover el sistema de tickets a <code>alexandria</code> se colocan en espera por el momento debido a la falta de tiempo. La conversión de mlmmj a Mailman con la eliminación de Chessboard más la actualización del sistema operativo han consumido bastante tiempo. Esos planes no se dan por vencidos.</p>
+<p>Muchas gracias van a Lauri (xet7) que llevó a cabo la actualización del sistema operativo, a Quintus para mover Chessboard+mlmmj a Mailman, y a <a href="http://first-root.com/">First-Root UG</a> al patrocinio continuo del proyecto en forma del servidor <code>alexandria</code>.</p>
+<p>Marvin (Quintus)<br/> En nombre del equipo TSC</p>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-
-  </div>
-  </body>
+</div>
+</body>
 </html>

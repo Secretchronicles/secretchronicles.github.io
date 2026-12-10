@@ -1,100 +1,65 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Alpha Package for Ubuntu 18.04 Available | Secretchronicles Blog</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-   <div id="page">
 
-    <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Paquete alfa para Ubuntu 18.04 disponible | Secretchronicles Blog</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/news/2019/03/10/Ubuntu-18/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/news/2019/03/10/Ubuntu-18/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/news/2019/03/10/Ubuntu-18/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-
-    <div id="main">
-      <h1>Alpha Package for Ubuntu 18.04 Available</h1>
-
-      <p class="summary">
-	<i>Written by <b>Sydney</b> on <b>2019-03-10</b></i>.
-
-        
-
-	<br />
-
-	
-	  <br />
-	  <i><b>Alpha Package for Ubuntu 18.04 Available</b></i>
-        
-      </p>
-      
-      
-<p>Thanks to Mario(Boospy) from the Github Tracker, we now have a prebuilt 64bit Alpha .deb
-package for Ubuntu 18.04. To install it head over to our <a href="/en/download/#development-version">Downloads Page</a> to get the
-latest package.</p>
-
-<p>To install the package, first cd into the folder where you downloaded the package to:</p>
-
+</li>
+</ul>
+<div id="main">
+<h1>Paquete alfa para Ubuntu 18.04 disponible</h1>
+<p class="summary"><i>Escrito por <b>Sydney</b> en <b>2019-03-10</b></i>. <br/> <br/> <i><b>Alpha Package for Ubuntu 18.04 Disponible</b></i></p>
+<p>Gracias a Mario(Boospy) del Github Tracker, ahora tenemos un paquete preconstruido de 64bit Alpha .deb para Ubuntu 18.04. Para instalarlo a nuestra <a href="/es/download/#development-version">Descargas Page</a> para obtener el último paquete.</p>
+<p>Para instalar el paquete, primero cd en la carpeta donde descargar el paquete para:</p>
 <pre><code>cd Downloads/
 </code></pre>
-
-<p>Then run:</p>
-
+<p>Entonces corre:</p>
 <pre><code>sudo apt install ./tsc_2.1.0+packagename.deb
 </code></pre>
-
-<p>Apt will take care of the installation and all required dependencies. After the install is finished you can launch TSC through the<br />
-new <code>The Secret Chronicles of Dr. M.</code> entry in your application menu or by running the <code>tsc</code> command in your terminal.</p>
-
-<p>NOTE: You must use apt, not apt-get to install the package, as the older apt-get cannot deal
-with installing .deb packages and resolving dependencies from a users home directory. You could
-also use <code>dpkg -i</code> to install the package, then run <code>apt-get install -f</code> to repair the broken dependencies.</p>
-
-
-    </div>
-
-   </div>
-
-    <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+<p>Apt se encargará de la instalación y de todas las dependencias necesarias. Después de que la instalación esté terminada, puede lanzar TSC a través de la entrada <br/> nueva <code>The Secret Chronicles of Dr. M.</code> en su menú de aplicación o ejecutando el comando <code>tsc</code> en su terminal.</p>
+<p>NOTA: Usted debe utilizar apt, no apt-get para instalar el paquete, ya que el apt-get antiguo no puede tratar con la instalación de paquetes .deb y resolver dependencias de un directorio de usuarios de casa. También puede utilizar <code>dpkg -i</code> para instalar el paquete, luego ejecutar <code>apt-get install -f</code> para reparar las dependencias rotas.</p>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-
-  </div>
-  </body>
+</div>
+</body>
 </html>

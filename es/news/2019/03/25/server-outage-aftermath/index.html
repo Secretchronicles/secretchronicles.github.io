@@ -1,203 +1,79 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Server Outage Aftermath | Secretchronicles Blog</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-   <div id="page">
 
-    <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Qué pasó tras la caída del servidor | Secretchronicles Blog</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
-</ul>
-
-
-    <div id="main">
-      <h1>Server Outage Aftermath</h1>
-
-      <p class="summary">
-	<i>Written by <b>quintus</b> on <b>2019-03-25</b></i>.
-
-        
-
-	<br />
-
-	
-	  <br />
-	  <i><b>Our server is back online.</b></i>
-        
-      </p>
-      
-      
-<p>As it has been communicated via <a href="https://github.com/Secretchronicles/TSC/issues/649">our bugtracker</a>, our server,
-alexandria, went down on March 12<sup>th</sup>, 2019. The most
-important thing first: the server is back online, and we have brought 
-all services back online already. Users of the forum interface on
-lists.secretchronicles.org or the tsc-devel mailing list should pay
-close attention to the section <a href="#current-state">Current State</a> below
-as action is required.</p>
-
-<h2 id="what-happened">What happened?</h2>
-
-<p>On March 12<sup>th</sup>, 2019, our server
-<code>alexandria.secretchronicles.org</code> became completely unresponsive. It
-neither served web pages, nor could we log in via SSH as the TCP
-connections just timed out. Alexandria was a VPS server running on an
-OpenVZ host and was sponsored by <a href="https://www.first-root.com/">First-Root UG</a>, Germany. Quintus
-quickly got into contact with them by raising a support ticket on that
-day and they diagnosed that the server had “hung up” and could not be
-rescued. As an alternative, First-Root offered to provide us with a
-KVM server on March 13<sup>th</sup>, 2019. We considered all data on
-the server as lost and checked our backups.</p>
-
-<p>As it turns out, we had just a few months before upgraded the
-operating system from Debian 8 to Debian 9. Before that upgrade, we
-had automatic backups in use, but due to time constraints we didn’t
-set them up yet on Debian 9, although we intended to do so. Murphy’s
-law has no mercy, so the last backup we had available was from October
-2018. Given the low activity of the project in the time since October
-2018, this isn’t too much of a loss, though. The source code of TSC
-was entirely unaffected, and because it is stored in Git, every
-developer had a recent copy, and all code is available <a href="https://github.com/Secretchronicles/TSC">via
-GitHub</a> anyway. <strong>We have not lost any source code</strong>.</p>
-
-<p>It was decided that the old VPS would not be set up again, because
-that would duplicate work for the TSC team, which is running low on
-free time anyway. Instead, we wanted to wait for First-Root to provide
-the KVM machine. During this time, which we expected to be short, all
-services hosted on the secretchronicles.org domain would be
-unavailable. On March 13<sup>th</sup>, 2019, quintus <a href="https://github.com/Secretchronicles/TSC/issues/649">opened a ticket</a> on the
-bugtracker on GitHub to announce the problem publically as the
-tsc-devel mailing list was unavailable due to the outage.</p>
-
-<p>At this point, all communication between the TSC team members
-basically happened in our IRC channel <code>#secretchronicles</code> on
-freenode. Our IRC bot, furbot, was also hosted on our server, which
-means that for this time no public chat logs are available on
-<a href="/es/community">chatlogs.secretchronicles.org</a>.</p>
-
-<p>Despite some status queries, First-Root did not reply to the support
-ticket raised with them after March 13<sup>th</sup>, nor did
-they provide the promised KVM server. By March 24<sup>th</sup>, 2019,
-we had been offline for nearly two weeks and we decided that we need to
-venture for an alternative. TSC team member xet7 is involved in the
-<a href="https://wekan.github.io/">Wekan project</a>, an open-source kanban board implementation. The
-Wekan project has a server that is used to <a href="https://blog.wekan.team/2018/01/wekan-progress-on-x64-and-arm/index.html">port Wekan to arm64</a> and
-xet7 generously allowed TSC to move over to that server. Albeit this
-server has a rather unusual CPU architecture (aarch64), it is really
-powerful and is going to serve all of our hosting needs nicely. As
-it’s a bare metal server and not a VPS, it should be easier to fight
-any problems arising with the server.</p>
-
-<p>On March 24<sup>th</sup>, the new server was set up and DNS RRs were
-updated. The old VPS is now out of use.</p>
-
-<h2 id="current-state">Current state</h2>
-
-<p>All services have been restored since noon of March 25<sup>th</sup>, 2019. In
-particular, our IRC bot is logging again to
-<a href="/es/community">chatlogs.secretchronicles.org</a>.</p>
-
-<p>The new server provided by the Wekan project runs Ubuntu 18.04 instead
-of Debian 9. We took the opportunity to switch our Mailman 3
-installation from a custom one over to one based on the mailman3
-packages in the Ubuntu repositories, as this should lower the
-maintenance overhead. As the versions in use were different, it was
-not possible to just copy the database over from the backup of
-2018-10-28. This has the following consequences:</p>
-
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
 <ul>
-  <li>If you registered to the web interface or subscribed to the
-tsc-devel mailing list after 2018-10-28, you lost your account and
-subscription. You need to register and/or subscribe again.</li>
-  <li>If you were subscribed before 2018-10-28 and use only e-mail to interact
-with the tsc-devel mailing list, you don’t need to do anything. You
-have already been subscribed again.</li>
-  <li>If you were registered before 2018-10-28 and use the <a href="/es/community">web forum
-interface</a> to interact with tsc-devel, you have been switched to
-an e-mail-only subscription for technical reasons, i.e. the forum
-account was lost. You need to go to the <a href="/es/community">web forum interface</a>
-and re-register with the address you receive e-mails from the forum
-at. The forum will automatically match your subscribed e-mail
-address to the forum account you create. Once you have logged in,
-you can configure e-mail notifications of posts by clicking on
-“Manage Lists” on the top right (alternatively, <a href="/es/community">follow this link
-after login</a>). Click the red “Unsubscribe” button on the page
-for the tsc-devel mailing list to stop receiving e-mails from the
-list. You can still post via the web interface after doing this.</li>
-  <li>If you want to delete your subscription without creating a forum
-account, please join our IRC channel <code>#secretchronicles</code> on
-chat.freenode.net and request this there.</li>
+<li><a href="/en/news/2019/03/25/server-outage-aftermath/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/news/2019/03/25/server-outage-aftermath/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/news/2019/03/25/server-outage-aftermath/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-<p>The other mailing list, tsc-users, has not been restored, as it never saw
-any serious traffic. All discussion, even if it is user
-discussion like submission of levels, should just happen on tsc-devel
-from now on. All subscriptions to the tsc-users mailing list have been
-cancelled.</p>
-
-<p>We apologize for the inconvenience caused by the Mailman version switch.</p>
-
-<h2 id="future">Future</h2>
-
-<p>We are going to evaluate our backup strategy and quickly get automatic
-backups up and running for the new server.</p>
-
-<p>Additionally, beyond restoring the services that we had on the old
-VPS, we are considering the setup of more infrastructure. For instance,
-the Wiki, which we set to sleep after it got spammed, might see a
-rennaissance. The setup of a CI service is in discussion, as are
-automated nightly builds. TSC team member kirbyfan suggested
-installation of Discourse, a rails-based web forum software.</p>
-
-<p>quintus<br />
-on behalf of the TSC team.</p>
-
-
-    </div>
-
-   </div>
-
-    <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+</li>
+</ul>
+<div id="main">
+<h1>Qué pasó tras la caída del servidor</h1>
+<p class="summary"><i>Escrito por <b>quintus</b> en <b>2019-03-25</b></i>. <br/> <br/> <i><b>Nuestro servidor está de vuelta en línea.</b></i></p>
+<p>Como se ha comunicado a través de <a href="https://github.com/Secretchronicles/TSC/issues/649">nuestro bugtracker</a>, nuestro servidor, alexandria, dejó de responder el 12 de marzo de 2019. Lo más importante primero: el servidor está de vuelta en línea, y hemos traído todos los servicios en línea ya. Los usuarios de la interfaz del foro en lists.secretchronicles.org o la lista de correo tsc-devel deben prestar mucha atención a la sección <a href="#current-state">Estado actual</a> abajo como se requiere acción.</p>
+<h2 id="what-happened">¿Qué pasó?</h2>
+<p>El 12 de marzo de 2019, nuestro servidor <code>alexandria.secretchronicles.org</code> se volvió completamente inaccesible. No sirvió páginas web, ni podíamos iniciar sesión a través de SSH como las conexiones TCP acaban de salir. Alexandria era un servidor VPS que funcionaba en un host OpenVZ y fue patrocinado por <a href="https://www.first-root.com/">First-Root UG</a>, Alemania. Quintus rápidamente se puso en contacto con ellos al levantar un ticket de soporte en ese día y diagnosticaron que el servidor había "hung up" y no podía ser rescatado. Como alternativa, First-Root nos ofreció proporcionar un servidor KVM el 13 de marzo de 2019. Consideramos todos los datos del servidor como perdidos y comprobamos nuestras copias de seguridad.</p>
+<p>Como resulta, tuvimos unos meses antes de actualizar el sistema operativo de Debian 8 a Debian 9. Antes de esa actualización, teníamos copias de seguridad automáticas en uso, pero debido a las limitaciones de tiempo que aún no las establecimos en Debian 9, aunque teníamos la intención de hacerlo. La ley de Murphy no tiene piedad, por lo que la última copia de seguridad que teníamos era de octubre de 2018. Dada la baja actividad del proyecto en el tiempo desde octubre de 2018, esto no es demasiado de una pérdida. El código fuente de TSC fue completamente inafectado, y debido a que se almacena en Git, cada desarrollador tenía una copia reciente, y todo el código está disponible <a href="https://github.com/Secretchronicles/TSC">en GitHub</a> de todos modos. <strong>No hemos perdido ningún código fuente</strong>.</p>
+<p>Se decidió que el viejo VPS no se configuraría de nuevo, porque eso duplicaría el trabajo para el equipo de TSC, que se está quedando bajo en tiempo libre de todos modos. En su lugar, queríamos esperar a que First-Root proporcionara la máquina KVM. Durante este tiempo, que esperábamos ser cortos, todos los servicios hospedados en el dominio secretchronicles.org no estarían disponibles. El 13 de marzo de 2019, quintus <a href="https://github.com/Secretchronicles/TSC/issues/649">abrió una incidencia</a> en GitHub para comunicar el problema, ya que la lista de correo tsc-devel no estaba disponible.</p>
+<p>En este momento, toda la comunicación entre los miembros del equipo TSC ocurrió básicamente en nuestro canal IRC <code>#secretchronicles</code> en freenode. Nuestro bot IRC, furbot, también fue alojado en nuestro servidor, lo que significa que para este tiempo no hay registros de chat públicos disponibles en <a href="/es/community">chatlogs.secretchronicles.org</a>.</p>
+<p>A pesar de algunas consultas de estado, First-Root no respondió al ticket de soporte levantado con ellos después del 13 de marzo, ni proporcionaron el servidor KVM prometido. Para el 24 de marzo de 2019, habíamos estado fuera de línea durante casi dos semanas y decidimos que necesitamos aventurarnos para una alternativa. xet7, miembro del equipo de TSC, participa en <a href="https://wekan.github.io/">el proyecto WeKan</a>, un tablero kanban de código abierto. El proyecto Wekan tiene un servidor que se utiliza para <a href="https://blog.wekan.team/2018/01/wekan-progress-on-x64-and-arm/index.html">adaptar WeKan a ARM64</a> y xet7 permite generosamente que TSC se traslade a ese servidor. Aunque este servidor tiene una arquitectura CPU bastante inusual (aarch64), es realmente poderoso y va a servir a todas nuestras necesidades de alojamiento. Como es un servidor de metal desnudo y no un VPS, debe ser más fácil luchar contra cualquier problema que surja con el servidor.</p>
+<p>El 24 de marzo, se estableció el nuevo servidor y se actualizaron RRs DNS. El viejo VPS ya está fuera de uso.</p>
+<h2 id="current-state">Estado actual</h2>
+<p>Todos los servicios han sido restaurados desde el mediodía del 25 de marzo de 2019. En particular, nuestro bot IRC está registrando de nuevo a <a href="/es/community">chatlogs.secretchronicles.org</a>.</p>
+<p>El nuevo servidor proporcionado por el proyecto Wekan ejecuta Ubuntu 18.04 en lugar de Debian 9. Aprovechamos la oportunidad para cambiar nuestra instalación de Mailman 3 de una personalizada a otra basada en los paquetes de correo 3 en los repositorios Ubuntu, ya que esto debería reducir la sobrecarga de mantenimiento. Como las versiones en uso eran diferentes, no era posible copiar la base de datos de la copia de seguridad de 2018-10-28. Esto tiene las siguientes consecuencias:</p>
+<ul>
+<li>Si se registró en la interfaz web o se suscribió a la lista de correo de tsc-devel después de 2018-10-28, usted perdió su cuenta y su suscripción. Necesita registrarse y/o suscribirse de nuevo.</li>
+<li>Si usted fue suscrito antes de 2018-10-28 y utilizar sólo el correo electrónico para interactuar con la lista de correo de tsc-devel, usted no necesita hacer nada. Ya te han suscrito de nuevo.</li>
+<li>Si usted fue registrado antes de 2018-10-28 y utilizar la interfaz <a href="/es/community">web foro</a> para interactuar con tsc-devel, usted ha sido conmutado a una suscripción solo por correo electrónico por razones técnicas, es decir, la cuenta del foro se perdió. Usted necesita ir a la interfaz <a href="/es/community">web foro</a> y volver a registrar con la dirección que recibe correos electrónicos del foro en. El foro coincidirá automáticamente con su dirección de correo electrónico suscrita a la cuenta del foro que usted crea. Una vez que haya iniciado sesión, puede configurar las notificaciones de correo electrónico de los mensajes haciendo clic en “Manage Lists” en la parte superior derecha (alternativamente, <a href="/es/community">siga este enlace después de iniciar sesión</a>). Haga clic en el botón "Unsubscribe" rojo en la página para la lista de correo tsc-devel para dejar de recibir correos electrónicos de la lista. Usted todavía puede publicar a través de la interfaz web después de hacer esto.</li>
+<li>Si desea eliminar su suscripción sin crear una cuenta de foro, por favor únase a nuestro canal IRC <code>#secretchronicles</code> en chat.freenode.net y solicite esto allí.</li>
+</ul>
+<p>La otra lista de correos, tsc-users, no ha sido restaurada, ya que nunca vio ningún tráfico serio. Toda discusión, incluso si se trata de una discusión de usuario como la presentación de niveles, debe suceder en tsc-devel a partir de ahora. Todas las suscripciones a la lista de correo de usuarios tsc han sido canceladas.</p>
+<p>Nos disculpamos por las molestias causadas por el interruptor de la versión Mailman.</p>
+<h2 id="future">Futuro</h2>
+<p>Vamos a evaluar nuestra estrategia de copia de seguridad y rápidamente conseguir copias de seguridad automáticas en funcionamiento para el nuevo servidor.</p>
+<p>Además, más allá de la restauración de los servicios que teníamos en el antiguo VPS, estamos considerando la creación de más infraestructura. Por ejemplo, el Wiki, que nos sentamos a dormir después de que se hizo spam, podría ver un renacimiento. La configuración de un servicio de CI está en discusión, al igual que se construyen nocturnamente automatizadas. El kirbyfan miembro del equipo de TSC sugirió la instalación de Discourse, un software de foro web basado en raíles.</p>
+<p>quintus<br/> en nombre del equipo TSC.</p>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-
-  </div>
-  </body>
+</div>
+</body>
 </html>

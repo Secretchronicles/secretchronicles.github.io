@@ -1,198 +1,89 @@
 <!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>TSC 2.0.0 has been released | Secretchronicles Blog</title>
-    <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
-    <meta name="generator" content="nanoc 3.8.0" />
-  </head>
-  <body>
-  <div id="fullpage">
-   <div id="page">
 
-    <div id="header">
-  <a href="/en"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr.M." /></a>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Se publica TSC 2.0.0 | Secretchronicles Blog</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr.M." class="logo" src="/assets/logo.png"/></a>
 </div>
 <ul id="navbar">
-  <li><a href="/en">Home</a></li>
-  <li><a href="/en/screenshots">Screenshots</a></li>
-  <li><a href="/en/news">News</a></li>
-  <li><a href="/en/download">Download</a></li>
-  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
-  <li><a href="/en/community">Community/Contributing</a></li>
-  
-  <li><a href="/en/documentation">Docs</a></li>
-  <li><a href="/en/support">Commercial Support</a></li>
-  <li><a>Language</a>
-    <ul>
-      <li><a href="/fi"><img class="flag" alt="Finnish" src="/assets/flags/fi.png"/><br />Finnish</a></li>
-      <li><a href="/en"><img class="flag" alt="English" src="/assets/flags/en.png"/><br />English</a></li>
-    </ul>
-  </li>
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/news/2015/08/17/2/" hreflang="en" lang="en">English</a></li>
+<li><a aria-current="page" href="/es/news/2015/08/17/2/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fi/news/2015/08/17/2/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
-
-
-    <div id="main">
-      <h1>TSC 2.0.0 has been released</h1>
-
-      <p class="summary">
-	<i>Written by <b>Quintus</b> on <b>2015-08-17</b></i>.
+</li>
+</ul>
+<div id="main">
+<h1>Se publica TSC 2.0.0</h1>
+<p class="summary">
+<i>Escrito por <b>Quintus</b> on <b>2015-08-17</b></i>.
 
         
 
-	<br />
-
-	
-	  <br />
-	  <i><b>Stable version 2.0.0 of TSC has been released today.</b></i>
-        
-      </p>
-      
-      
-<p>The TSC development team is proud to announce that exactly six years
-after the last release of SMC, 1.9, two years after I, Marvin
-Gülker aka <em>Quintus</em>, forked the game under the name of TSC, after
-months of development and several backthrows, finally the new stable
-version 2.0.0 has been released today. As I write this, the source
-tarball and the Windows setup installer are being uploaded to
-alexandria, our server. So, what has changed?</p>
-
+	<br/>
+<br/>
+<i><b>La versión estable 2.0.0 de TSC ha sido publicada hoy.</b></i>
+</p>
+<p>El equipo de desarrollo TSC se enorgullece de anunciar que exactamente seis años después de la última liberación de SMC, 1,9, dos años después de que, Marvin Gülker aka <em>Quintus</em>, prendió el juego bajo el nombre de TSC, después de meses de desarrollo y varios backthrows, finalmente la nueva versión estable 2.0.0 ha sido liberada hoy. Como escribo esto, la fuente tarball y el instalador de configuración de Windows están siendo cargados a alexandria, nuestro servidor. Entonces, ¿qué ha cambiado?</p>
 <ul>
-  <li>The game now contains a very powerful scripting engine in mruby, a
-minimal implementation of the Ruby programming language. It allows
-you to do nearly everything imaginable as a level author. Most
-prominently it allows to create switches that can have arbitrary
-effects.</li>
-  <li>New enemies: Larry the bomb, Pip the worm, and the Beetle Barrage.</li>
-  <li>Movable crates were added as a new dynamic game object that may be
-involved in certain obstacles.</li>
-  <li>All Mario-inspired music and most of the Mario-inspired graphics are
-gone. Especially all the powerup graphics have been exchanged.</li>
-  <li>Several new pieces of music have been added.</li>
-  <li>Several new levels have been added.</li>
-  <li>The game now officially contains a Tutorial campaign.</li>
-  <li>Many more strings have been made translatable, and we have a
-complete Finnish and German translation. Note that not all the
-strings are translatable yet, though, so you’ll still see some
-English.</li>
-  <li>The ten year old C++ codebase was reworked largely. The code is now
-more clean, and it is possible to build the Windows version by
-crosscompilation from Linux without needing access to Microsoft’s proprietary
-compiler.</li>
-  <li>Compiling people will enjoy that the dependency on CEGUI’s
-NullRenderer was removed. Also, the entire build system was changed
-to cmake, and CEGUI is compiled in statically if the old version we
-required is not found on your computer (we are working on upgrading
-our dependencies).</li>
-  <li>Several bugfixes, smaller features, etc. You can take a look at the
-Git commit log if you really want to know them all.</li>
+<li>El juego ahora contiene un motor de scripting muy potente en mruby, una implementación mínima del lenguaje de programación Ruby. Le permite hacer casi todo lo imaginable como un autor de nivel. Lo más prominente permite crear interruptores que pueden tener efectos arbitrarios.</li>
+<li>Nuevos enemigos: Larry la bomba, Pip el gusano, y el escarabajo Barrage.</li>
+<li>Las cajas móviles se agregaron como un nuevo objeto dinámico de juego que puede estar involucrado en ciertos obstáculos.</li>
+<li>Toda la música inspirada por Mario y la mayoría de los gráficos inspirados por Mario se han ido. Especialmente todos los gráficos Powerup se han intercambiado.</li>
+<li>Se han añadido varias nuevas piezas de música.</li>
+<li>Se han añadido varios niveles nuevos.</li>
+<li>El juego ahora oficialmente contiene una campaña Tutorial.</li>
+<li>Muchas cadenas más han sido traducibles, y tenemos una traducción finlandesa y alemana completa. Tenga en cuenta que todavía no se pueden traducir todas las cadenas, sin embargo, por lo que todavía verás algo de inglés.</li>
+<li>La base de código C++ de 10 años se reelaboró en gran medida. El código es ahora más limpio, y es posible construir la versión de Windows por crosscompilation de Linux sin necesidad de acceso al compilador propietario de Microsoft.</li>
+<li>Los participantes disfrutarán de que la dependencia de NullRenderer del CEGUI fue eliminada. Además, todo el sistema de construcción se cambió a cmake, y CEGUI se compiló en forma estatica si la versión antigua que necesitábamos no se encuentra en su computadora (estamos trabajando en mejorar nuestras dependencias).</li>
+<li>Varios bugfixes, características más pequeñas, etc. Puedes echar un vistazo al registro de Git commit si realmente quieres conocerlos a todos.</li>
 </ul>
-
-<p>Before the advent of The Secret Chronicles of Dr. M. the Secretmaryo
-project (Secret Maryo Chronicles, SMC) was basically dead. Its former
-lead developer, Florian Richter (<em>FluXy</em>), abandoned it about the year
-2012. The once active forums grew more and more empty, were invaded by
-armies of spambots, and only few users still checked them when I took
-up the project in 2013. First I just wanted to contribute the long
-requested scripting engine, but after I posted its first version (then
-written in Lua) I soon realised that if I just leave it there, nobody
-would pick it up. Earlier I had come into contact with the former SMC
-assistant lead, <em>Luiji</em>, to whom I express my special gratitude, and
-without whom there would be no TSC today. It was him who convinced me
-(probably he did not even realise that role himself) that there must
-be a future to this game. Till today, he has supported me as the
-assistant lead of the TSC project in various adminsitrative tasks, and
-continues to be an important part of TSC. He will certainly remember
-how we got in touch when working on the now obsolete <code>smc-get</code>
-program…</p>
-
-<p>Anyway, I forked the SMC sourcecode from its GitHub repository and
-implemented several new features and fixed some longer standing
-bugs. I posted my progress in the old SMC forums, and generated some
-interest there. Over time, some of the old users returned and
-encouraged me even further, so that after another while I decided that
-my role with the SMC project shall not be only an intermediary one
-(the early commits in the TSC repo list me as “Interim project lead”
-in the credits). I assumed the role of the project lead; after some
-more or less successful tries to contact Mr. Richter, the decision was
-made to declare TSC officially a fork of the SMC project. With the
-German company <a href="http://www.first-root.com">First Root UG</a> we found a sponsor for our (little)
-infrastructure which we then used to set up this website, a wiki, a
-(currently surpisingly active) forum, and the development
-mailinglist. Many thanks to them; without their support it would have
-been much more difficult to manage the process.</p>
-
-<p>With more and more features added, and more people joining the
-efforts, we came to the conclusion that while we enjoy the game of
-SMC, we need a different goal. SMC to a large extent was still a Mario
-clone, with different graphics, but with the game mechanics only very
-slightly changed. It was widely recognised as such. In a <a href="https://github.com/Secretchronicles/TSC/issues/92">long and
-heated discussion</a> we decided to rename the project to “The Secret
-Chronicles of Dr. M.” and try to remove Mariosms in graphics and game
-handling. While this ongoing effort is far from being completed, early
-results are already visible in the now released 2.0.0 stable version.</p>
-
-<p>Due to various bugs and external circumstances, the release of 2.0.0
-was delayed for about one year after its planned publishment. While
-our timekeeping obviously has been unsatisfactory, we promise to do
-better for the next releases. However, before I show you the links, I
-think this is the place to say thank you also to those persons that I
-did not already mention. Let me say thank you to Chris Jacobsen
-(<em>datahead</em>) for his sustained support in development albeit he was
-under time pressure for his graduate studies, thank you to Brian
-Vanderburg II (<em>simpletoon</em>), who contributed probably the most code
-to TSC after me, and thank you to the earliest tester of the game,
-Justin Rissler (<em>DarkAceZ</em>). Thank you to Sydney Dykstra (<em>sydneyjd</em>)
-for an uncountable number of helping tasks reaching from graphical
-assets over game testing to server administration, and thank you to
-<em>Bugsbane</em> for providing the game with his invaluable art. Thank you
-to Arik Burns (<em>aakburns</em>) for several pieces of music, and likewise
-to Johan Brod (<em>jobromedia</em>). Thank you to Lauri Ojansivu (<em>xet7</em>),
-who did the first translation of the game to a foreign language
-(Finnish) and who wrote and maintains this website. There was involved
-the help of many more people, and I am unable to enumerate them
-all. Thank you everyone!</p>
-
-<p>So, without further ado, here are the download links for <strong>the final
-stable version 2.0.0</strong>, which will become valid once the uploads have
-finished:</p>
-
+<p>Antes de que surgiera The Secret Chronicles of Dr. M., el proyecto Secret Maryo Chronicles (SMC) estaba prácticamente abandonado. Su antiguo desarrollador principal, Florian Richter (<em>FluXy</em>), lo abandonó alrededor del año 2012. Los foros una vez activos crecieron cada vez más vacíos, fueron invadidos por ejércitos de robots de spam, y sólo pocos usuarios todavía los revisaron cuando tomé el proyecto en 2013. Primero sólo quería contribuir con el motor de scripting solicitado durante mucho tiempo, pero después de publicar su primera versión (entonces escrita en Lua) pronto me di cuenta de que si lo dejo allí, nadie lo recogería. Antes había entrado en contacto con el anterior asistente del SMC, <em>Luiji</em>, a quien expreso mi gratitud especial, y sin quien no habría ningún TSC hoy. Fue él quien me convenció (probablemente ni siquiera se dio cuenta de ese papel en sí mismo) que debe haber un futuro para este juego. Hasta hoy, me ha apoyado como el jefe asistente del proyecto TSC en diversas tareas de administración, y sigue siendo una parte importante de TSC. Sin duda recordará cómo nos pusimos en contacto cuando trabajamos en el programa <code>smc-get</code> obsoleto...</p>
+<p>De todos modos, forqué el código fuente SMC de su repositorio GitHub e implementé varias nuevas características y arreglé algunos fallos más largos. Puse mi progreso en los viejos foros del SMC, y generé algún interés allí. Con el tiempo, algunos de los antiguos usuarios regresaron y me alentaron aún más, de modo que después de otro mientras decidí que mi papel con el proyecto SMC no será sólo un intermediario (los primeros compromisos en el repo de TSC me listan como “cabeza de proyecto Interim” en los créditos). Asumí el papel del proyecto liderado; después de que algunos más o menos exitosos intentan contactar con el Sr. Richter, se tomó la decisión de declarar oficialmente TSC una bifurcación del proyecto SMC. Con la empresa alemana <a href="http://www.first-root.com">First Root UG</a> encontramos un patrocinador de nuestra infraestructura (pequeña) que usamos para configurar este sitio web, un wiki, un foro (en aquel momento, sorprendentemente activo) y el boletín de desarrollo. Muchas gracias a ellos; sin su apoyo habría sido mucho más difícil gestionar el proceso.</p>
+<p>Con más y más características agregadas, y más personas que se unen a los esfuerzos, llegamos a la conclusión de que mientras disfrutamos del juego de SMC, necesitamos un objetivo diferente. SMC en gran medida era todavía un clon de Mario, con diferentes gráficos, pero con la mecánica del juego sólo muy ligeramente cambiado. Fue ampliamente reconocido como tal. En una <a href="https://github.com/Secretchronicles/TSC/issues/92">larga y calentada discusión</a> decidimos renombrar el proyecto a "Las Crónicas Secretas del Dr. M.” y tratar de eliminar Mariosms en gráficos y el manejo del juego. Si bien este esfuerzo en curso está lejos de completarse, los resultados tempranos ya son visibles en la versión estable 2.0.0 ahora lanzada.</p>
+<p>Debido a diversos fallos y circunstancias externas, la liberación de 2.0.0 se retrasó durante aproximadamente un año después de su publicación prevista. Mientras que nuestro tiempo obviamente ha sido insatisfactorio, prometemos hacer mejor para los próximos lanzamientos. Sin embargo, antes de mostrarles los enlaces, creo que este es el lugar para agradecerles también a aquellas personas que ya no mencioné. Permítanme darle las gracias a Chris Jacobsen (<em>datahead</em>) por su apoyo sostenido en el desarrollo, aunque estaba bajo presión de tiempo para sus estudios de posgrado, gracias a Brian Vanderburg II (<em>simple</em>), que contribuyó probablemente el más código a TSC después de mí, y gracias a la primera prueba del juego, Justin Rissler (<em>DarkAceZ</em>). Gracias a Sydney Dykstra (<em>sydneyjd</em>) para un número incontable de tareas de ayuda que llegan desde activos gráficos durante las pruebas de juego a la administración del servidor, y gracias a
+<em>Bugsbane</em> por proporcionar el juego con su invaluable arte. Gracias a Arik Burns (<em>aakburns</em>) para varias piezas de música, y de igual manera a Johan Brod (<em>jobromedia</em>). Gracias a Lauri Ojansivu (<em>xet7</em>), que hizo la primera traducción del juego a un idioma extranjero (finlandés) y que escribió y mantiene este sitio web. Hubo la ayuda de muchas más personas, y no soy capaz de enumerarlas a todas. ¡Gracias a todos!</p>
+<p>Así que, sin más preámbulos, aquí están los enlaces de descarga para <strong>la versión estable final 2.0.0</strong>, que será válida una vez que las cargas hayan terminado:</p>
 <ul>
-  <li><a href="/es/download">Sourcecode</a> (MD5: 54688db473103299d867b0e52c39f51e, <a href="/es/download">GPG
-signature</a>)</li>
-  <li><a href="/es/download">Windows installer</a> (MD5: e20d66fdf171e0b6d5f065803fcfcd02), <a href="/es/download">GPG
-signature</a>)</li>
+<li><a href="/es/download">Código fuente</a> (MD5: 54688db473103299d867b0e52c39f51e, <a href="/es/download">Firma GPG</a>)</li>
+<li><a href="/es/download">Instalador de Windows</a> (MD5: e20d66fdf171e0b6d5f065803fcfcd02), <a href="/es/download">Firma GPG</a></li>
 </ul>
-
-<p>Marvin Gülker (<em>Quintus</em>)<br />
-On behalf of the TSC development team.</p>
-
-
-    </div>
-
-   </div>
-
-    <div id="footer">
-
-  <p id="utc-time"></p>
-
-  <script>
+<p>Marvin Gülker (<em>Quintus</em>)<br/> En nombre del equipo de desarrollo de TSC.</p>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
-
-
-  </div>
-  </body>
+</div>
+</body>
 </html>
