@@ -56,7 +56,7 @@ mutta ole hyvä ja huomioi ettemme tue vanhentuneita versioita.</p>
 <p>Ubuntu 26.04 ja Debian 14 ja uudemmat — ne ovat julkaisut joissa on SFML 3, jota TSC tarvitsee. Vanhemmissa käytä AppImagea tai Flatpakia.</p>
 
 <pre><code>sudo mkdir -p /etc/apt/sources.list.d
-echo 'deb [trusted=yes] https://secretchronicles.org/apt ./' \
+echo 'deb [trusted=yes] https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/ ./' \
   | sudo tee /etc/apt/sources.list.d/tsc.list
 sudo apt update
 sudo apt install tsc
@@ -68,7 +68,7 @@ sudo apt install tsc
 
 <p>Yksi tiedosto joka toimii millä tahansa Linux-jakelulla ilman asennusta. <code>zsync</code> päivittää sen paikallaan koko tiedoston lataamisen sijaan:</p>
 
-<pre><code>wget https://secretchronicles.org/appimage/TSC-x86_64.AppImage
+<pre><code>wget -O TSC-x86_64.AppImage https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-x86_64.AppImage
 chmod +x TSC-x86_64.AppImage
 ./TSC-x86_64.AppImage
 
@@ -95,6 +95,82 @@ flatpak run org.secretchronicles.TSC
 <p>2.2.0-beta3 julkaistiin 2026-12-09. Sen paketit on liitetty <a href="https://github.com/Secretchronicles/TSC/releases/tag/v2.2.0-beta3">GitHub-julkaisuun</a> ja luetellaan alla.</p>
 
 <p>Jokainen alla oleva Debianin ja Ubuntun <code>.deb</code> tarvitsee lisäksi rinnalleen asennettuna jaetun datapaketin <code>TSC-2.2.0-beta3-data-all.deb</code>.</p>
+
+<h3 id="beta-appimage">AppImage</h3>
+
+<table class="downloads">
+  <tr><th>Versio</th><th>Alusta</th><th>Suoritin</th><th>Lataa</th><th>Tarkistussummat</th></tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Mikä tahansa Linux-jakelu</td>
+    <td>64-bit x86</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-x86_64.AppImage">TSC-2.2.0-beta3-x86_64.AppImage</a></td>
+    <td>
+    <details>
+    <summary>Tarkistussummat</summary>
+
+    MD5 summa:<br /><code>8c4da40a6eefbb797d101e3dc26e21e4</code><br />
+    SHA256 tiiviste:<br /><code>e11a007d7d3b20b9cb183d0514034bc361d2050f3a2ab1d1cb50944b554331de</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Mikä tahansa Linux-jakelu</td>
+    <td>64-bit ARM</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-aarch64.AppImage">TSC-2.2.0-beta3-aarch64.AppImage</a></td>
+    <td>
+    <details>
+    <summary>Tarkistussummat</summary>
+
+    MD5 summa:<br /><code>f21898367ac811979f34566508d5daf2</code><br />
+    SHA256 tiiviste:<br /><code>24bfebedcc9dadb31ce0b2a902f9c0ae512227fea4bde9cc21652c645f5fd61c</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Mikä tahansa Linux-jakelu</td>
+    <td>armhf (32-bit ARM)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-armhf.AppImage">TSC-2.2.0-beta3-armhf.AppImage</a></td>
+    <td>
+    <details>
+    <summary>Tarkistussummat</summary>
+
+    MD5 summa:<br /><code>6bb2f92a551c6b8f2a7a4c282f80deff</code><br />
+    SHA256 tiiviste:<br /><code>2e5d1fa4a7f8328cf34e6aceb8447ee7e5a7bfc79aeb5f7b861032d81c88b731</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Mikä tahansa Linux-jakelu</td>
+    <td>Raspberry Pi OS - 64-bit ARM</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage">TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage</a></td>
+    <td>
+    <details>
+    <summary>Tarkistussummat</summary>
+
+    MD5 summa:<br /><code>f21898367ac811979f34566508d5daf2</code><br />
+    SHA256 tiiviste:<br /><code>24bfebedcc9dadb31ce0b2a902f9c0ae512227fea4bde9cc21652c645f5fd61c</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Mikä tahansa Linux-jakelu</td>
+    <td>Raspberry Pi OS - armhf (32-bit ARM)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-armhf.AppImage">TSC-2.2.0-beta3-raspberrypios-armhf.AppImage</a></td>
+    <td>
+    <details>
+    <summary>Tarkistussummat</summary>
+
+    MD5 summa:<br /><code>6bb2f92a551c6b8f2a7a4c282f80deff</code><br />
+    SHA256 tiiviste:<br /><code>2e5d1fa4a7f8328cf34e6aceb8447ee7e5a7bfc79aeb5f7b861032d81c88b731</code>
+    </details>
+  </td>
+  </tr>
+</table>
 
 <h3 id="beta-flatpak">Flatpak</h3>
 
