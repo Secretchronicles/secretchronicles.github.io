@@ -3,10 +3,46 @@
   <link rel="self" type="application/atom+xml" href="https://secretchronicles.org/fi/feed/"/>
   <link rel="alternate" type="text/html" href="https://secretchronicles.org/fi/"/>
   <title>Secretchronicles fi Feed</title>
-  <updated>2022-09-04T20:25:05Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <id>secretchronicles.org;fifeed</id>
 
   
+  <entry>
+    <link href="https://secretchronicles.org/fi/news/2026/12/10/tsc-beta3-available/"/>
+    <title>TSC v2.2.0-beta3 on saatavilla</title>
+    <id>https://secretchronicles.org/fi/news/2026/12/10/tsc-beta3-available/</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>xet7</name></author>
+    <summary>Kolmas beta tuo uusia liikkumistapoja, vihollisia, kohtausmuokkauksen ja toistotyökalut.</summary>
+    <content type="html">&lt;p&gt;The Secret Chronicles of Dr. M. 2.2.0:n kolmas beta julkaistiin 9. joulukuuta 2026. Kolmas beta tuo uusia liikkumistapoja, vihollisia, kohtausmuokkauksen ja toistotyökalut.&lt;/p&gt;
+
+&lt;h2 id=&quot;changelog&quot;&gt;Muutosloki&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Pelimekaniikka.&lt;/strong&gt; Alex voi uida virtauksissa, käyttää sukellusvarusteita ja ilmapulloja, lentää tuuliamuletin avulla ja kantaa paristokäyttöistä taskulamppua. Siivekkäät tehosteet, suunnattava painovoima, yksisuuntaiset rinteet, liukuhihnat, tuulettimet ja teleporttiefektit antavat kenttien tekijöille uusia tapoja ohjata liikkumista.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Viholliset ja pomot.&lt;/strong&gt; Uusia vihollisia ovat muun muassa Snappy, luolalepakot, Wraithit, Furbotit, Spikepotit, Pango, purevat ja lentävät kirjat sekä Shooterplant. Mega Larry on uusi pomo. Army Generalin ja Larryn eri versioiden grafiikkaa uudistettiin. Tohtori M:n ja kirjastonhoitajan vuorosanoja voi muokata.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Kentät ja maailmat.&lt;/strong&gt; Uusia kohteita ovat tehdasmaisemat, kuluneet kirjahyllyt, ontot kannot, animoitu ja syvä laava, juoksuhiekka, sulava jää, jäädytettävät kuumat lohkot, rikottavat laatikot, puristimet, miinat ja ketjureaktion aiheuttavat räjähdelaatikot. Maailmankarttaa ja Mountain Trials -kenttien grafiikkaa ja etenemistä parannettiin.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Kenttäeditori.&lt;/strong&gt; Spritejä voi ryhmitellä ja kiertää, automaattitallennuksia palauttaa, kameraa lähentää ja muutoksia esikatsella. Kampanjoille voi asettaa aloituspisteet. Ruby-editorissa on syntaksikorostus, rivinumerot ja sarkainsisennys. Kenttävalitsin erottaa pelin mukana tulleet kentät käyttäjän kopioista.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Kohtaukset ja skriptit.&lt;/strong&gt; Aikajanalla voi muokata kamerakuvia ja hahmojen reittejä sekä esikatsella niitä. Aikajana tukee pehmeitä siirtymiä, nopeussäätöä, taukoja sekä ääni- ja skriptivihjeitä. Hahmoraidat animoivat sijaintia, kiertoa, kokoa ja läpinäkyvyyttä. Ruby-skriptit saivat muun muassa pysyviä arvoja, piirto-operaatioita, pomojen elinvoimamittareita ja ajastettuja käännettyjä viestejä.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Toistot ja videovienti.&lt;/strong&gt; Omia kenttiä voi tallentaa toistoiksi ja katsoa päävalikosta tai komentoriviltä. Tallenne voi sisältää kentät, alikentät ja skriptit. Syötteitä voi tarkastella, toiston voi pysäyttää tai aloittaa alusta, ja siinä voi edetä ruutu tai sekunti kerrallaan. Videon voi viedä kiinteässä koossa.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Valikot ja ohjaimet.&lt;/strong&gt; Valikoita voi käyttää näppäimistöllä ja peliohjaimella. Windowsin ristiohjaimen suunnat, analogisten sauvojen kuolleet alueet ja suunnan vapauttamiseen liittyvät kaatumiset korjattiin. SDL3-ohjaimen värinän voi ottaa käyttöön. Opastus näyttää käytössä olevat ohjaimet.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ääni, grafiikka ja suorituskyky.&lt;/strong&gt; Mukana on uutta musiikkia, marjojen äänitehosteita ja valinnainen kerronta. Valaistusta, hiukkasten eräkäsittelyä, grafiikan ja väripalettien latausta tarpeen mukaan, tekstuurivälimuistin palautusta sekä hiiren ja grafiikan kohdistusta parannettiin.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Tallennukset ja yhteensopivuus.&lt;/strong&gt; Tallennukset säilyttävät aiempaa enemmän etenemis- ja tilatietoja, kuten alikentät, viholliset, pomot, reitit, siirtymät, poimittavat esineet ja tasot. Vanhojen tallennusten ja karttojen palautusta parannettiin. Käyttöliittymätön työkalu päivittää kenttämuodot 38–48.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Törmäykset ja grafiikka.&lt;/strong&gt; Hahmojen, ammusten, laatikoiden, rinteiden ja liikkuvien tasojen törmäyksiä parannettiin. Puuttuvan kuvan tilalla näkyvä sijaiskuva ei estä liikkumista. Kun kuva korvataan, alkuperäinen törmäystyyppi palautuu.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Koonti ja paketointi.&lt;/strong&gt; Paketointia parannettiin Intel- ja Apple Silicon -Maceille, 32- ja 64-bittiselle Windowsille sekä Linuxin Debian-paketeille, AppImageille ja Flatpakeille. Julkaisuautomaatio rakentaa puuttuvat paketit ja päivittää latauslinkit ja tarkistussummat.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/Secretchronicles/TSC/blob/v2.2.0-beta3/CHANGELOG&quot;&gt;Lue TSC:n koko muutosloki.&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;download&quot;&gt;Lataa&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href=&quot;/fi/download/#beta-version&quot;&gt;Lataa paketit ja tarkistussummat&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/releases/tag/v2.2.0-beta3&quot;&gt;Beta 3 GitHubissa&lt;/a&gt;. Lisää paketteja ja niiden tarkistussummatiedostoja ilmestyy julkaisusivulle sitä mukaa kuin ne julkaistaan.&lt;/p&gt;
+
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+TSC-tiimin puolesta&lt;/p&gt;
+</content>
+  </entry>
+
   <entry>
     <link href="/fi/news/2022/09/04/tsc-for-jammy-and-bullseye-many-cpu-platforms-available/"/>
     <title>TSC .deb paketit Ubuntu 22.04 amd64/arm64/s390x ja Debian 11 amd64/i386/arm64/ppc64el/s390x saatavilla</title>

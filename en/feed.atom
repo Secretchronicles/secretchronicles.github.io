@@ -3,10 +3,46 @@
   <link rel="self" type="application/atom+xml" href="https://secretchronicles.org/en/feed/"/>
   <link rel="alternate" type="text/html" href="https://secretchronicles.org/en/"/>
   <title>Secretchronicles en Feed</title>
-  <updated>2022-09-04T20:25:05Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <id>secretchronicles.org;enfeed</id>
 
   
+  <entry>
+    <link href="https://secretchronicles.org/en/news/2026/12/10/tsc-beta3-available/"/>
+    <title>TSC v2.2.0-beta3 available</title>
+    <id>https://secretchronicles.org/en/news/2026/12/10/tsc-beta3-available/</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>xet7</name></author>
+    <summary>The third beta adds new movement mechanics, enemies, cinematic editing, and replay tools.</summary>
+    <content type="html">&lt;p&gt;The third beta of The Secret Chronicles of Dr. M. 2.2.0 was released on December 9, 2026. The third beta adds new movement mechanics, enemies, cinematic editing, and replay tools.&lt;/p&gt;
+
+&lt;h2 id=&quot;changelog&quot;&gt;Changelog&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Gameplay.&lt;/strong&gt; Alex can swim in currents, use scuba gear and air bottles, fly with the Wind charm, and carry a battery-powered flashlight. Winged power-ups, directional gravity, one-way slopes, conveyors, fans, and teleport effects give level authors more control over movement.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Enemies and bosses.&lt;/strong&gt; New enemies include Snappy, cave bats, Wraiths, Furbots, Spikepots, Pango, snapping and flying books, and the Shooterplant. Mega Larry joins the bosses. The Army General and Larry variants have updated artwork, and Dr. M. and the librarian have editable dialogue.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Levels and worlds.&lt;/strong&gt; New tiles and obstacles include factory scenery, worn bookshelves, hollow stumps, animated and deep lava, quicksand, meltable ice, freezable hot blocks, breakable boxes, compactors, mines, and blast crates that can set off a chain reaction. Overworld scenery and Mountain Trials were improved.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Level editor.&lt;/strong&gt; Group and rotate sprites, recover autosave backups, zoom the camera, preview changes, and set campaign starting points. The Ruby editor has syntax highlighting, line numbers, and Tab indentation. The level selector distinguishes shipped levels from user copies.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Cinematics and scripting.&lt;/strong&gt; Edit camera shots and actor paths on a timeline with previews, easing, speed controls, pauses, and sound or script cues. Actor tracks can animate position, rotation, scale, and opacity. Ruby scripts gain persistent scoped values, drawing commands, boss health meters, and localized timed messages.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Replays and video export.&lt;/strong&gt; Record custom levels and replay them from the title menu or command line. Recordings can include levels, sublevels, and scripts. Playback supports input inspection, pausing, restarting, and stepping by frame or second, and video can be exported at a fixed size.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Menus and controls.&lt;/strong&gt; Navigate menus with a keyboard or controller. The beta fixes Windows D-pad directions, analogue dead zones, and crashes when releasing a direction, and adds optional SDL3 controller vibration. The tutorial shows the configured controls.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Audio, visuals, and performance.&lt;/strong&gt; New music, berry sounds, and optional narration accompany improved lighting, particle batching, on-demand artwork and palette loading, texture cache recovery, and better alignment between rendering and mouse input.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Saves and compatibility.&lt;/strong&gt; Saves preserve more progress and world state, including sublevels, enemies, bosses, paths, warps, pickups, and platforms. Older saves and maps are handled more reliably. A headless tool upgrades level formats 38 through 48.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Collision and artwork fixes.&lt;/strong&gt; Collisions are improved for characters, projectiles, crates, slopes, and moving platforms. Missing artwork uses a passable placeholder, and replacing it restores the sprite’s original collision type.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Builds and packaging.&lt;/strong&gt; Packaging improved for Intel and Apple Silicon macOS, 32- and 64-bit Windows, and Linux Debian packages, AppImages, and Flatpaks. Release automation builds missing assets and refreshes download links and checksums.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/Secretchronicles/TSC/blob/v2.2.0-beta3/CHANGELOG&quot;&gt;Read the full TSC changelog.&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;download&quot;&gt;Download&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href=&quot;/en/download/#beta-version&quot;&gt;Download packages and checksums&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/releases/tag/v2.2.0-beta3&quot;&gt;Beta 3 on GitHub&lt;/a&gt;. More builds and their checksum files will appear on the release page as they are published.&lt;/p&gt;
+
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+On behalf of the TSC team&lt;/p&gt;
+</content>
+  </entry>
+
   <entry>
     <link href="/en/news/2022/09/04/tsc-for-jammy-and-bullseye-many-cpu-platforms-available/"/>
     <title>TSC .deb packages for Ubuntu 22.04 amd64/arm64/s390x and Debian 11 amd64/i386/arm64/ppc64el/s390 available</title>

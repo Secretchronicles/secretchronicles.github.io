@@ -3,10 +3,46 @@
   <link rel="self" type="application/atom+xml" href="https://secretchronicles.org/en/feed/"/>
   <link rel="alternate" type="text/html" href="https://secretchronicles.org/en/"/>
   <title>Secretchronicles en Feed</title>
-  <updated>2022-09-04T20:25:05Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <id>secretchronicles.org;enfeed</id>
 
   
+  <entry>
+    <link href="https://secretchronicles.org/es/news/2026/12/10/tsc-beta3-available/"/>
+    <title>TSC v2.2.0-beta3 ya está disponible</title>
+    <id>https://secretchronicles.org/es/news/2026/12/10/tsc-beta3-available/</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>xet7</name></author>
+    <summary>La tercera beta añade nuevas formas de moverse, enemigos, edición de cinemáticas y herramientas de repetición.</summary>
+    <content type="html">&lt;p&gt;La tercera beta de The Secret Chronicles of Dr. M. 2.2.0 se publicó el 9 de diciembre de 2026. La tercera beta añade nuevas formas de moverse, enemigos, edición de cinemáticas y herramientas de repetición.&lt;/p&gt;
+
+&lt;h2 id=&quot;changelog&quot;&gt;Registro de cambios&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Jugabilidad.&lt;/strong&gt; Alex puede nadar en corrientes, usar equipo de buceo y botellas de aire, volar con el amuleto del viento y llevar una linterna a pilas. Las mejoras con alas, la gravedad direccional, las pendientes de un solo sentido, las cintas transportadoras, los ventiladores y la teletransportación permiten controlar mejor el movimiento en los niveles.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Enemigos y jefes.&lt;/strong&gt; Se incorporan Snappy, murciélagos de cueva, Wraiths, Furbots, Spikepots, Pango, libros que muerden y libros voladores, y la Shooterplant. Mega Larry se suma a los jefes. Se renovaron los gráficos de Army General y las variantes de Larry. Los diálogos del Dr. M. y del bibliotecario se pueden editar.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Niveles y mundos.&lt;/strong&gt; Hay nuevos elementos de fábrica, estanterías desgastadas, tocones huecos, lava animada y profunda, arenas movedizas, hielo que se puede derretir, bloques calientes que se pueden congelar, cajas rompibles, compactadoras, minas y cajas explosivas que provocan reacciones en cadena. También se mejoraron el mapa del mundo y Mountain Trials.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Editor de niveles.&lt;/strong&gt; Ahora puedes agrupar y girar sprites, recuperar copias de guardado automático, acercar la cámara, previsualizar cambios y señalar puntos de inicio de campaña. El editor de Ruby incluye resaltado de sintaxis, números de línea y sangría con Tab. El selector distingue los niveles incluidos de las copias del usuario.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Cinemáticas y scripts.&lt;/strong&gt; Una línea de tiempo permite editar tomas de cámara y trayectorias con vistas previas, transiciones suaves, controles de velocidad, pausas y señales de sonido o de script. Las pistas de actores animan posición, giro, escala y opacidad. Ruby incorpora valores persistentes con ámbito, comandos de dibujo, barras de vida de jefes y mensajes localizados con duración.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Repeticiones y exportación de vídeo.&lt;/strong&gt; Puedes grabar niveles personalizados y reproducirlos desde el menú principal o la línea de comandos. Las grabaciones pueden incluir niveles, subniveles y scripts. Es posible inspeccionar las entradas, pausar, reiniciar, avanzar por fotogramas o segundos y exportar vídeo a un tamaño fijo.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Menús y controles.&lt;/strong&gt; Se puede navegar por los menús con el teclado o un mando. Se corrigieron las direcciones de la cruceta en Windows, las zonas muertas analógicas y los cierres al soltar una dirección. Se añadió vibración opcional con SDL3. El tutorial muestra los controles configurados.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Sonido, gráficos y rendimiento.&lt;/strong&gt; Hay música nueva, sonidos para las bayas y narración opcional. Se mejoraron la iluminación, el procesamiento por lotes de partículas, la carga bajo demanda de gráficos y paletas, la recuperación de la caché de texturas y la correspondencia entre la imagen y el puntero.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Partidas guardadas y compatibilidad.&lt;/strong&gt; Se conserva más información del progreso y del mundo, incluidos subniveles, enemigos, jefes, trayectorias, portales, objetos recogibles y plataformas. Se mejoró la recuperación de partidas y mapas antiguos. Una herramienta sin interfaz gráfica actualiza los formatos de nivel del 38 al 48.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Colisiones y gráficos.&lt;/strong&gt; Se mejoraron las colisiones con personajes, proyectiles, cajas, pendientes y plataformas móviles. Si falta un gráfico, se muestra un sustituto que permite pasar. Al reemplazarlo se recupera el tipo de colisión original del sprite.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Compilaciones y paquetes.&lt;/strong&gt; Se mejoró el empaquetado para macOS en Intel y Apple Silicon, Windows de 32 y 64 bits, y Linux con paquetes Debian, AppImage y Flatpak. La automatización de versiones genera los archivos que faltan y actualiza los enlaces y las sumas de verificación.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/Secretchronicles/TSC/blob/v2.2.0-beta3/CHANGELOG&quot;&gt;Consulta el registro de cambios completo de TSC.&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;download&quot;&gt;Descargas&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href=&quot;/es/download/#beta-version&quot;&gt;Descarga los paquetes y sus sumas de verificación&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/releases/tag/v2.2.0-beta3&quot;&gt;Beta 3 en GitHub&lt;/a&gt;. La página de la versión incorporará más compilaciones y sus archivos de sumas de verificación a medida que se publiquen.&lt;/p&gt;
+
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+En nombre del equipo de TSC&lt;/p&gt;
+</content>
+  </entry>
+
   <entry>
     <link href="/en/news/2022/09/04/tsc-for-jammy-and-bullseye-many-cpu-platforms-available/"/>
     <title>TSC .deb packages for Ubuntu 22.04 amd64/arm64/s390x and Debian 11 amd64/i386/arm64/ppc64el/s390 available</title>
