@@ -25,9 +25,10 @@
 <li><a href="/es/support/">Soporte comercial</a></li>
 <li><button class="language-menu" type="button">Idioma</button>
 <ul>
-<li><a href="/en/news/2019/09/21/Windows-Alpha-Packages/" hreflang="en" lang="en">English</a></li>
-<li><a aria-current="page" href="/es/news/2019/09/21/Windows-Alpha-Packages/" hreflang="es" lang="es">Español</a></li>
-<li><a href="/fi/news/2019/09/21/Windows-Alpha-Packages/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/en/news/2019/09/21/Windows-Alpha-Packages/" lang="en" hreflang="en">English</a></li>
+<li><a href="/es/news/2019/09/21/Windows-Alpha-Packages/" lang="es" hreflang="es" aria-current="page">Español</a></li>
+<li><a href="/de/news/2019/09/21/Windows-Alpha-Packages/" lang="de" hreflang="de">Deutsch</a></li>
+<li><a href="/fi/news/2019/09/21/Windows-Alpha-Packages/" lang="fi" hreflang="fi">Suomi</a></li>
 </ul>
 </li>
 </ul>
@@ -72,13 +73,13 @@ Huella SHA256:<br/>3fce83a862036c41adc5666acc24654be29361ac79989fcab42444c9ac0bd
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toLocaleString('es', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p>Derechos de autor © 2022 El equipo de The Secret Chronicles</p>
 <p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
 </div>

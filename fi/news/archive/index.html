@@ -6,7 +6,7 @@
 	
     <title>The Secret Chronicles of Dr. M. | Uutisarkisto</title>
     <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/fi/feed.atom" />
+    <link rel="alternate" type="application/atom+xml" title="Uutissyöte" href="/fi/feed.atom" />
     <meta name="generator" content="nanoc 3.8.0" />
   </head>
   <body>
@@ -30,6 +30,7 @@
     <ul>
       <li><a href="/en/news/archive/" lang="en" hreflang="en">English</a></li>
       <li><a href="/es/news/archive/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/archive/" lang="de" hreflang="de">Deutsch</a></li>
       <li><a href="/fi/news/archive/" lang="fi" hreflang="fi" aria-current="page">Suomi</a></li>
     </ul>
   </li>
@@ -162,6 +163,7 @@
       
 	<li><a href="/fi/news/2021/08/26/tsc-for-hirsute-available/">TSC .deb paketti Ubuntu 21.04 x64:lle saatavilla</a> <span class="snippet-date">(2021-08-26)</span></li>
       
+      <li><a href="/fi/news/2021/05/26/liberachat/">IRC-kanava siirtyi Libera.chatiin</a> <span class="snippet-date">(2021-05-26)</span></li>
     </ul>
   
 
@@ -192,15 +194,15 @@
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'UTC-aika: ' + (new Date()).toLocaleString('fi', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
 
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+  <p>Tekijänoikeus © 2022 The Secret Chronicles -tiimi</p>
+  <p id="sponsor">Palvelintilasta kiitos <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
 </div>
 
   </div>

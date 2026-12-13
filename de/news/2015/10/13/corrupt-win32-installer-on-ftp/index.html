@@ -1,0 +1,79 @@
+<!DOCTYPE HTML>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Beschädigtes Win32-Installationsprogramm auf dem FTP-Server – The Secret Chronicles of Dr. M.</title>
+    <link rel="stylesheet" href="/stylesheets/default.css" />
+    <link rel="alternate" type="application/atom+xml" title="Nachrichtenfeed" href="/de/feed.atom" />
+    <meta name="generator" content="nanoc 3.8.0" />
+    <link rel="alternate" hreflang="en" href="/en/news/2015/10/13/corrupt-win32-installer-on-ftp/" />
+    <link rel="alternate" hreflang="es" href="/es/news/2015/10/13/corrupt-win32-installer-on-ftp/" />
+    <link rel="alternate" hreflang="fi" href="/fi/news/2015/10/13/corrupt-win32-installer-on-ftp/" />
+    <link rel="alternate" hreflang="de" href="/de/news/2015/10/13/corrupt-win32-installer-on-ftp/" />
+  </head>
+  <body>
+  <div id="fullpage">
+   <div id="page">
+
+    <div id="header">
+  <a href="/de/"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr. M." /></a>
+</div>
+<ul id="navbar">
+  <li><a href="/de/">Startseite</a></li>
+  <li><a href="/de/screenshots/">Screenshots</a></li>
+  <li><a href="/de/news/">Neuigkeiten</a></li>
+  <li><a href="/de/download/">Download</a></li>
+  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+  <li><a href="/de/community/">Community und Mitmachen</a></li>
+  <li><a href="/de/documentation/">Dokumentation</a></li>
+  <li><a href="/de/support/">Kommerzieller Support</a></li>
+  <li><button type="button" class="language-menu">Sprache</button>
+    <ul>
+      <li><a href="/en/news/2015/10/13/corrupt-win32-installer-on-ftp/" lang="en" hreflang="en">English</a></li>
+      <li><a href="/es/news/2015/10/13/corrupt-win32-installer-on-ftp/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/2015/10/13/corrupt-win32-installer-on-ftp/" lang="de" hreflang="de" aria-current="page">Deutsch</a></li>
+      <li><a href="/fi/news/2015/10/13/corrupt-win32-installer-on-ftp/" lang="fi" hreflang="fi">Suomi</a></li>
+    </ul>
+  </li>
+</ul>
+
+    <div id="main">
+      <h1>Beschädigtes Win32-Installationsprogramm auf dem FTP-Server</h1>
+
+      <p class="summary"><i>Verfasst von <b>Marvin Gülker (Quintus)</b> · <time datetime="2015-10-13">2015-10-13</time></i></p>
+
+
+<p>Einige Nutzer haben unter Windows beobachtet, dass das Spiel abstürzte, wenn das erste Level der ersten Welt über die Weltkarte geladen wurde. Beim direkten Start über das Levelmenü trat der Absturz nicht auf. Nach Meldungen <a href="/de/community">im Forum</a> und <a href="https://github.com/Secretchronicles/TSC/issues/452">im Bugtracker</a> habe ich den Fehler auf eine beschädigte Datei auf unserem FTP-Server zurückgeführt. Ein neu erstelltes Installationsprogramm aus demselben Quellcode für 2.0.0 zeigte den Fehler nicht mehr. Die Datei wurde vermutlich beim Kopieren zwischen meinen Rechnern oder beim Hochladen auf Alexandria beschädigt. Die genaue Ursache werden wir wohl nie erfahren.</p>
+<p>Auf dem FTP-Server liegt jetzt ein neues Win32-Installationsprogramm als Ersatz. Wer TSC 2.0.0 zwischen dem 17. August und dem 13. Oktober 2015 heruntergeladen und installiert hat, sollte diese Version deinstallieren, <a href="/de/download">das neue Installationsprogramm herunterladen</a> und erneut installieren. Die Downloadseite enthält die aktualisierten Links und MD5- und SHA256-Prüfsummen. Die alte Datei bleibt zur Untersuchung unter <code>tsc-2.0.0-win32.defunct.exe</code> auf dem FTP-Server. Sie ist nicht verlinkt und sollte nicht verwendet werden.</p>
+<p>Wir bedauern die Unannehmlichkeiten und danken den Nutzern für ihre Fehlermeldungen. Da alle Entwickler Linux verwenden, wäre uns die beschädigte Datei ohne diese Hinweise wahrscheinlich nicht aufgefallen.</p>
+<p>Marvin Gülker (<em>Quintus</em>)<br />Im Namen des TSC-Entwicklungsteams</p>
+
+
+
+    </div>
+
+   </div>
+
+    <div id="footer">
+
+  <p id="utc-time"></p>
+
+  <script>
+  (function() {
+    'use strict';
+    function updateUTCTime() {
+      document.getElementById("utc-time").innerHTML = 'Aktuelle UTC-Zeit: ' + (new Date()).toLocaleString('de', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
+    }
+    window.setInterval(updateUTCTime, 1000);
+    updateUTCTime();
+  })();
+  </script>
+
+  <p>Copyright © Das Team von The Secret Chronicles</p>
+  <p id="sponsor">Hosting mit Unterstützung von <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+</div>
+
+
+  </div>
+  </body>
+</html>

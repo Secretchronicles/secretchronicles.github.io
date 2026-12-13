@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <title>Korruptoitunut Win32 asennusohjelma FTP palvelimella | Secretchronicles Blogi</title>
     <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/fi/feed.atom" />
+    <link rel="alternate" type="application/atom+xml" title="Uutissyöte" href="/fi/feed.atom" />
     <meta name="generator" content="nanoc 3.8.0" />
   </head>
   <body>
@@ -28,6 +28,7 @@
     <ul>
       <li><a href="/en/news/2015/10/13/corrupt-win32-installer-on-ftp/" lang="en" hreflang="en">English</a></li>
       <li><a href="/es/news/2015/10/13/corrupt-win32-installer-on-ftp/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/2015/10/13/corrupt-win32-installer-on-ftp/" lang="de" hreflang="de">Deutsch</a></li>
       <li><a href="/fi/news/2015/10/13/corrupt-win32-installer-on-ftp/" lang="fi" hreflang="fi" aria-current="page">Suomi</a></li>
     </ul>
   </li>
@@ -99,15 +100,15 @@ TSC kehitystiimin puolesta.</p>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'UTC-aika: ' + (new Date()).toLocaleString('fi', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
 
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+  <p>Tekijänoikeus © 2022 The Secret Chronicles -tiimi</p>
+  <p id="sponsor">Palvelintilasta kiitos <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
 </div>
 
   </div>

@@ -1,0 +1,1134 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+  <link rel="self" type="application/atom+xml" href="https://secretchronicles.org/de/feed.atom" />
+  <link rel="alternate" type="text/html" href="https://secretchronicles.org/de/" />
+  <title>Neuigkeiten von The Secret Chronicles of Dr. M.</title>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <id>secretchronicles.org;defeed</id>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2026/12/10/tsc-beta3-available/" />
+    <title>TSC v2.2.0-beta3 verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2026/12/10/tsc-beta3-available/</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <summary>Die dritte Beta bringt neue Bewegungsmöglichkeiten, Gegner und Werkzeuge für Zwischensequenzen und Wiederholungen.</summary>
+    <content type="html">&lt;p&gt;Die dritte Beta von The Secret Chronicles of Dr. M. 2.2.0 wurde am 9. Dezember 2026 veröffentlicht. Sie bringt neue Bewegungsmöglichkeiten, Gegner und Werkzeuge für Zwischensequenzen und Wiederholungen.&lt;/p&gt;
+&lt;h2 id="changelog"&gt;Änderungen&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Spielmechanik.&lt;/strong&gt; Alex kann in Strömungen schwimmen, Tauchausrüstung und Luftflaschen benutzen, mit dem Windamulett fliegen und eine batteriebetriebene Taschenlampe tragen. Geflügelte Extras, gerichtete Schwerkraft, Einweghänge, Förderbänder, Ventilatoren und Teleporteffekte bieten mehr Möglichkeiten zur Gestaltung der Bewegung.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gegner und Bosse.&lt;/strong&gt; Neu sind Snappy, Höhlenfledermäuse, Geister, Furbots, Spikepots, Pango, schnappende und fliegende Bücher sowie die Schusspflanze. Mega Larry kommt als neuer Boss hinzu. Der General und die Larry-Varianten haben neue Grafiken. Die Dialoge von Dr. M. und dem Bibliothekar können bearbeitet werden.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Level und Welten.&lt;/strong&gt; Neue Kacheln und Hindernisse umfassen Fabrikkulissen, abgenutzte Bücherregale, hohle Baumstümpfe, animierte und tiefe Lava, Treibsand, schmelzbares Eis, einfrierbare heiße Blöcke, zerbrechliche Kisten, Pressen, Minen und Sprengkisten, die Kettenreaktionen auslösen können. Die Oberwelt und die Bergprüfungen wurden überarbeitet.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Leveleditor.&lt;/strong&gt; Sprites lassen sich gruppieren und drehen. Automatische Sicherungen können wiederhergestellt und Änderungen in einer Vorschau geprüft werden. Die Kamera kann zoomen, und Kampagnen erhalten frei wählbare Startpunkte. Der Ruby-Editor bietet Syntaxhervorhebung, Zeilennummern und Einrückung per Tabulatortaste. Die Levelauswahl unterscheidet mitgelieferte Level von eigenen Kopien.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zwischensequenzen und Skripte.&lt;/strong&gt; Kamerafahrten und Figurenpfade lassen sich auf einer Zeitleiste mit Vorschau, Geschwindigkeitsverläufen, Pausen und Ton- oder Skriptsignalen bearbeiten. Figurenspuren können Position, Drehung, Größe und Deckkraft animieren. Ruby-Skripte erhalten dauerhafte Werte mit Gültigkeitsbereich, Zeichenbefehle, Boss-Lebensanzeigen und übersetzbare zeitgesteuerte Meldungen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Wiederholungen und Videoexport.&lt;/strong&gt; Zeichne eigene Level auf und spiele sie über das Titelmenü oder die Befehlszeile ab. Aufzeichnungen können Level, Unterlevel und Skripte enthalten. Die Wiedergabe zeigt Eingaben an und lässt sich anhalten, neu starten oder bild- und sekundenweise steuern. Videos können in fester Größe exportiert werden.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Menüs und Steuerung.&lt;/strong&gt; Die Menüs lassen sich mit Tastatur und Controller bedienen. Die Beta korrigiert Steuerkreuzrichtungen unter Windows, analoge Totzonen und Abstürze beim Loslassen einer Richtung. SDL3-Controller können optional vibrieren. Das Tutorial zeigt die eingestellte Tastenbelegung.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ton, Grafik und Leistung.&lt;/strong&gt; Neue Musik, Beerengeräusche und optionale Sprachausgabe ergänzen die verbesserte Beleuchtung. Partikel werden gebündelt gezeichnet, Grafiken und Paletten bei Bedarf geladen, der Texturcache kann wiederhergestellt werden und Mausposition und Darstellung stimmen besser überein.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Spielstände und Kompatibilität.&lt;/strong&gt; Spielstände bewahren mehr Fortschritt und Weltzustand, darunter Unterlevel, Gegner, Bosse, Pfade, Teleporter, Sammelobjekte und Plattformen. Ältere Spielstände und Karten werden zuverlässiger verarbeitet. Ein Werkzeug für die Befehlszeile aktualisiert Levelformate von 38 bis 48.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Kollisionen und Grafiken.&lt;/strong&gt; Die Kollisionen von Figuren, Geschossen, Kisten, Schrägen und beweglichen Plattformen wurden verbessert. Für fehlende Grafiken erscheint ein passierbarer Platzhalter. Beim Ersetzen wird der ursprüngliche Kollisionstyp wiederhergestellt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Builds und Pakete.&lt;/strong&gt; Die Paketerstellung für Intel- und Apple-Silicon-Macs, Windows mit 32 und 64 Bit sowie Debian-Pakete, AppImages und Flatpaks wurde verbessert. Die Release-Automatisierung erstellt fehlende Pakete und aktualisiert Downloadlinks und Prüfsummen.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://github.com/Secretchronicles/TSC/blob/v2.2.0-beta3/CHANGELOG"&gt;Vollständiges Änderungsprotokoll von TSC&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/#beta-version"&gt;Pakete und Prüfsummen herunterladen&lt;/a&gt;. &lt;a href="https://github.com/Secretchronicles/TSC/releases/tag/v2.2.0-beta3"&gt;Beta 3 auf GitHub&lt;/a&gt;. Weitere Pakete und Prüfsummen erscheinen nach ihrer Veröffentlichung auf der Veröffentlichungsseite.&lt;/p&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2024/10/27/tsc-beta1-available/" />
+    <title>TSC v2.2.0-beta1 verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2024/10/27/tsc-beta1-available/</id>
+    <updated>2024-10-27T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;xet7 hat TSC v2.2.0-beta1 veröffentlicht. In dieser Version gibt es zwei Neuerungen:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Eine neue CEGUI-Version. Vielen Dank an Quintus.&lt;/li&gt;
+&lt;li&gt;Eine neue spanische Übersetzung. Vielen Dank an LSpadix.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+Im Namen des TSC-Teams&lt;/p&gt;
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/"&gt;Zur Downloadseite&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2022/09/04/tsc-for-jammy-and-bullseye-many-cpu-platforms-available/" />
+    <title>TSC-.deb-Pakete für Ubuntu 22.04 (amd64/arm64/s390x) und Debian 11 (amd64/i386/arm64/ppc64el/s390x) verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2022/09/04/tsc-for-jammy-and-bullseye-many-cpu-platforms-available/</id>
+    <updated>2022-09-04T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;xet7 hat TSC-.deb-Pakete für mehrere Architekturen mit den erforderlichen Abhängigkeiten veröffentlicht:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ubuntu 22.04 Jammy Jellyfish: amd64, arm64 und s390x. Für ppc64el-Rechner mit POWER8 steht Ubuntu 22.04 hier nicht zur Verfügung.&lt;/li&gt;
+&lt;li&gt;Debian 11 Bullseye: amd64, i386, arm64, ppc64el und s390x.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Diese Pakete führen nun auch die zuvor fehlende Abhängigkeit &lt;a href="https://github.com/Secretchronicles/TSC/issues/703"&gt;libboost-chrono1.74.0&lt;/a&gt; auf. Vielen Dank an pirate486743186 für den Hinweis.&lt;/p&gt;
+&lt;p&gt;Die Paketbezeichnungen stehen für folgende Architekturen:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;amd64: PCs mit x86-64&lt;/li&gt;
+&lt;li&gt;i386: ältere 32-Bit-PCs mit x86&lt;/li&gt;
+&lt;li&gt;arm64: Raspberry Pi 3 oder 4 und andere Rechner, die die jeweilige Distribution unterstützen&lt;/li&gt;
+&lt;li&gt;ppc64el: 64-Bit-PowerPC-Rechner im Little-Endian-Modus&lt;/li&gt;
+&lt;li&gt;s390x: IBM-Z-Großrechner&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+Im Namen des TSC-Teams&lt;/p&gt;
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/"&gt;Zur Downloadseite&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2021/09/01/tsc-for-hirsute-and-bullseye-many-cpu-platforms-available/" />
+    <title>TSC-.deb-Pakete für Ubuntu 21.04 (amd64/arm64/ppc64el/s390x) und Debian 11 (amd64/i386/arm64/ppc64el/s390x) verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2021/09/01/tsc-for-hirsute-and-bullseye-many-cpu-platforms-available/</id>
+    <updated>2021-09-01T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;xet7 hat TSC-.deb-Pakete für mehrere Architekturen mit den erforderlichen Abhängigkeiten veröffentlicht:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ubuntu 21.04 Hirsute Hippo: amd64, arm64, ppc64el und s390x.&lt;/li&gt;
+&lt;li&gt;Debian 11 Bullseye: amd64, i386, arm64, ppc64el und s390x.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Die Paketbezeichnungen stehen für folgende Architekturen:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;amd64: PCs mit x86-64&lt;/li&gt;
+&lt;li&gt;i386: ältere 32-Bit-PCs mit x86&lt;/li&gt;
+&lt;li&gt;arm64: Raspberry Pi 3 oder 4 und andere Rechner, die die jeweilige Distribution unterstützen&lt;/li&gt;
+&lt;li&gt;ppc64el: 64-Bit-PowerPC-Rechner im Little-Endian-Modus&lt;/li&gt;
+&lt;li&gt;s390x: IBM-Z-Großrechner&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+Im Namen des TSC-Teams&lt;/p&gt;
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/"&gt;Zur Downloadseite&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2021/08/26/tsc-for-hirsute-available/" />
+    <title>TSC-.deb-Paket für Ubuntu 21.04 (x64) verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2021/08/26/tsc-for-hirsute-available/</id>
+    <updated>2021-08-26T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;xet7 hat ein TSC-.deb-Paket für Ubuntu 21.04 auf x64 veröffentlicht.&lt;/p&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+Im Namen des TSC-Teams&lt;/p&gt;
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/"&gt;Zur Downloadseite&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2021/05/26/liberachat/" />
+    <title>IRC-Kanal zu Libera.chat umgezogen</title>
+    <id>https://secretchronicles.org/de/news/2021/05/26/liberachat/</id>
+    <updated>2021-05-26T00:00:00Z</updated>
+    <author>
+      <name>quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Der IRC-Kanal des TSC-Projekts ist mit sofortiger Wirkung von Freenode zu &lt;a href="https://libera.chat/"&gt;Libera.chat&lt;/a&gt; umgezogen. Du findest das Team unter &lt;code&gt;#secretchronicles&lt;/code&gt; auf &lt;code&gt;irc.libera.chat&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Wer mehr über die Hintergründe erfahren möchte, findet auf &lt;a href="https://lobste.rs/s/1z77ly/libera_chat"&gt;lobste.rs eine Diskussion darüber&lt;/a&gt;.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2020/11/16/tsc-for-s390x-available/" />
+    <title>TSC für s390x verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2020/11/16/tsc-for-s390x-available/</id>
+    <updated>2020-11-16T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;xet7 hatte bereits Zugang zu einem Server in der IBM LinuxOne Community Cloud, um regelmäßig s390x-Versionen der Open-Source-Kanban-Software &lt;a href="https://wekan.github.io"&gt;WeKan&lt;/a&gt; zu veröffentlichen.&lt;/p&gt;
+&lt;p&gt;Das neue .deb-Paket von TSC wurde für Ubuntu 20.10 auf IBM-zSeries-Großrechnern mit s390x gebaut. Auf dem Server läuft RHEL 8. Das Paket entstand in einem LXC-Container mit Ubuntu 20.10. Die Animation zeigt TSC auf dem s390x-Server, angezeigt über den Remmina-RDP-Client und einen SSH-Tunnel.&lt;/p&gt;
+&lt;p&gt;&lt;img width="100%" height="auto" src="/assets/news-images/tsc-s390x.gif" alt="TSC läuft auf s390x" /&gt;&lt;/p&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+Im Namen des TSC-Teams&lt;/p&gt;
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/"&gt;Zur Downloadseite&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2020/11/13/bootable-usb-image-available/" />
+    <title>Bootfähiges USB-Abbild verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2020/11/13/bootable-usb-image-available/</id>
+    <updated>2020-11-13T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;xet7 hat am 13. November 2020 ein bootfähiges USB-Abbild mit TSC 2.1.0 und &lt;a href="http://puppylinux.com"&gt;Puppy Linux Bionic&lt;/a&gt; (32 Bit) veröffentlicht. Das Spiel stammt aus dem .deb-Paket, dessen Dateien entpackt und dessen Abhängigkeiten über den Paketmanager installiert wurden. Linux startet direkt vom USB-Stick. Das Spiel läuft damit flüssig auf Computern mit x86 und x64.&lt;/p&gt;
+&lt;p&gt;Im Desktopmenü findest du das Spiel unter Anwendungen → Spiele → Secret Chronicles of Dr. M.&lt;/p&gt;
+&lt;h2 id="changelog"&gt;Änderungen&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;v0.01, 13. November 2020: Erste Veröffentlichung mit TSC 2.1.0&lt;/li&gt;&lt;/ul&gt;
+&lt;h2 id="requirements"&gt;1. Voraussetzungen&lt;/h2&gt;
+&lt;p&gt;Das Abbild ist 6 GB groß. Du brauchst einen USB-Stick mit mindestens 8 GB Speicher.&lt;/p&gt;
+&lt;p&gt;Ein mit PlayStation 3 kompatibles USB-Gamepad lässt sich in TSC verwenden. Hier ist ein Beispiel:&lt;/p&gt;
+&lt;h3 id="goodbetterbest-ltd-gioteck-vx2-wired-controller"&gt;Goodbetterbest Ltd Gioteck VX2 Wired Controller&lt;/h3&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/gamepad.jpg" width="100%" height="auto" alt="Gamepad" /&gt;&lt;/div&gt;
+&lt;h2 id="download"&gt;2. USB-Abbild herunterladen&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;TSC-2.1.0-usb-i386.7z&lt;/a&gt; (1,1 GB)&lt;/p&gt;
+&lt;p&gt;MD5: &lt;code&gt;68983ef6aac47febd7fc126db2d3c9a4&lt;/code&gt;&lt;br /&gt;SHA256: &lt;code&gt;cb16d88bb150318683c5bc1ee57f92db22341181102d523dce93bcc318c56f74&lt;/code&gt;&lt;/p&gt;
+&lt;h2 id="writeusb"&gt;3. Abbild auf den USB-Stick schreiben&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://etcher.io"&gt;Etcher herunterladen&lt;/a&gt; (Windows, macOS oder Linux).&lt;/p&gt;
+&lt;p&gt;Starte Etcher, wähle das Abbild aus und schreibe es auf den USB-Stick.&lt;/p&gt;
+&lt;h2 id="donotformat"&gt;4. USB-Stick in Windows nicht formatieren&lt;/h2&gt;
+&lt;p&gt;Eine Formatierung löscht den Inhalt. Wähle im Dialog „Abbrechen“.&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;img src="/assets/bootableusb/windows-do-not-format.png" width="60%" height="auto" alt="Windows-Dialog zum Formatieren abbrechen" /&gt;&lt;/p&gt;
+&lt;h2 id="bootingfromusb"&gt;5. Vom USB-Stick starten&lt;/h2&gt;
+&lt;p&gt;Drücke beim Einschalten mehrmals Esc, um das Startmenü aufzurufen. Wähle das USB-Laufwerk mit den Pfeiltasten und bestätige mit der Eingabetaste.&lt;/p&gt;
+&lt;p&gt;Bei einem getesteten Laptop öffnete mehrmaliges Drücken von F2 die BIOS- bzw. UEFI-Einstellungen. Öffne dort mit der Pfeiltaste nach rechts das Startmenü, ändere den Startmodus von UEFI auf Legacy und bestätige die Dialoge mit der Eingabetaste. Verschiebe die USB-Startoptionen nach oben und speichere mit F10. Der Computer startet dann vom USB-Stick.&lt;/p&gt;
+&lt;h2 id="uefimode"&gt;6. Vorher: UEFI-Modus&lt;/h2&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/uefimode.jpg" width="100%" height="auto" alt="UEFI-Modus" /&gt;&lt;/div&gt;
+&lt;h2 id="legacymode"&gt;7. Nachher: Legacy-Modus mit USB an erster Stelle. Speichere und beende mit F10.&lt;/h2&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/legacymode.jpg" width="100%" height="auto" alt="Legacy-Modus" /&gt;&lt;/div&gt;
+&lt;h3 id="alternativeboot"&gt;Weitere Möglichkeiten zum Starten vom USB-Stick&lt;/h3&gt;
+&lt;p&gt;Bei manchen Geräten rufen F1 oder die Eingabetaste die BIOS- oder UEFI-Einstellungen auf. Dort kannst du die Startreihenfolge ändern. Manche Laptops haben dafür einen kleinen Knopf an der linken Seite. Weitere mögliche Tasten sind F2, F10, F11 und F12.&lt;/p&gt;
+&lt;h2 id="linuxbooting"&gt;8. Linux vom USB-Stick starten&lt;/h2&gt;&lt;p&gt;Drücke die Eingabetaste oder warte einige Sekunden, bis der Start fortgesetzt wird.&lt;/p&gt;
+&lt;h2 id="gamepadsettings"&gt;9. Gamepad einstellen&lt;/h2&gt;&lt;p&gt;Die Gamepad-Einstellungen findest du in den Spieloptionen.&lt;/p&gt;
+&lt;h2 id="stoppingtsc"&gt;10. TSC beenden&lt;/h2&gt;&lt;p&gt;Drücke Esc und wähle „Beenden“ mit der Maus oder mit den Pfeiltasten und der Eingabetaste.&lt;/p&gt;
+&lt;h2 id="backtowindows"&gt;11. Zu Windows zurückkehren&lt;/h2&gt;
+&lt;p&gt;Wechsle für den Start von Windows &lt;a href="#uefimode"&gt;vom Legacy-Modus zurück in den UEFI-Modus&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2020/05/18/tsc21-released/" />
+    <title>TSC 2.1.0 veröffentlicht</title>
+    <id>https://secretchronicles.org/de/news/2020/05/18/tsc21-released/</id>
+    <updated>2020-05-18T00:00:00Z</updated>
+    <author>
+      <name>quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Das TSC-Team freut sich, dass nach fünf Jahren Entwicklung die neue stabile Version 2.1.0 von The Secret Chronicles of Dr. M. &lt;a href="https://secretchronicles.org/de/community"&gt;gestern veröffentlicht wurde&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Das ist die erste stabile Version von TSC 2 seit 2.0.0 im Jahr 2015. Ich danke allen, die dazu beigetragen haben. Vieles lässt sich noch verbessern, aber nach fünf Jahren war eine neue Veröffentlichung überfällig. Einige gewünschte Funktionen fehlen noch, etwa ein Ersatz für den in 2.0.0 entfernten Schildkrötenboss. Dennoch bietet die neue Version neue Gegner, einen verbesserten Leveleditor, neue Musik und mehrere Fehlerkorrekturen. Sie ist auch die erste stabile Version, die sich wieder auf aktuellen Linux-Distributionen kompilieren lässt.&lt;/p&gt;
+&lt;p&gt;Für die nächste Version &lt;strong&gt;suchen wir dringend jemanden für die Grafik&lt;/strong&gt;. Im Tracker warten viele Aufgaben auf SVG-Grafiken, aber derzeit haben wir dafür niemanden im Team. Wenn du zeichnest oder jemanden kennst, melde dich auf der &lt;a href="https://secretchronicles.org/de/community"&gt;Mailingliste&lt;/a&gt;, im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; oder im &lt;a href="irc://chat.freenode.net/#secretchronicles"&gt;IRC-Kanal #secretchronicles auf Freenode&lt;/a&gt;. Neue Gegner und andere Grafiken können erst hinzukommen, wenn wir Unterstützung finden.&lt;/p&gt;
+&lt;p&gt;Im Git-Repository ist die Version als v2.1.0 markiert. Sie liegt auf unserem Webserver. Die Downloadlinks stehen unten.&lt;/p&gt;
+&lt;p&gt;Linux-Distributionen können diese stabile Version gern paketieren. Melde Paketierungsprobleme bitte im &lt;a href="https://github.com/Secretchronicles/TSC/issues"&gt;Tracker&lt;/a&gt;, damit wir sie nach Möglichkeit für die nächste Version beheben.&lt;/p&gt;
+&lt;h2 id="future-of-tsc"&gt;Die Zukunft von TSC&lt;/h2&gt;
+&lt;p&gt;Mit 2.1.0 endet die jahrelange Arbeit daran, TSC wieder in einen veröffentlichbaren Zustand zu bringen. Viele Quellcodeänderungen zwischen 2.0.0 und 2.1.0 waren nötig, weil Abhängigkeiten ihre Schnittstellen geändert hatten oder nicht mehr abwärtskompatibel waren. Künftig möchten wir die Zahl der Abhängigkeiten verringern, damit solche Probleme seltener auftreten.&lt;/p&gt;
+&lt;p&gt;Für verbindliche Aussagen ist es zu früh. In den nächsten Jahren erwarten wir jedoch Wartungsversionen und vermutlich kleinere Funktionserweiterungen. Die große Überarbeitung, die eines Tages zu TSC3 führen soll, liegt noch in weiter Ferne.&lt;/p&gt;
+&lt;h2 id="what-has-changed-since-version-200"&gt;Was hat sich seit 2.0.0 geändert?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Mehrere neue Hintergrundmusikstücke&lt;/li&gt;
+&lt;li&gt;Einige SMC-Grafiken durch eigene TSC-Grafiken ersetzt&lt;/li&gt;
+&lt;li&gt;Neue Gegner: Larry und Doom Larry verschmelzen und explodieren bei einem Treffer&lt;/li&gt;
+&lt;li&gt;Verbesserungen an Levelskripten&lt;/li&gt;
+&lt;li&gt;Überarbeitete Oberfläche des Editors&lt;/li&gt;
+&lt;li&gt;Deutlich schnellere Ladezeiten für Level als in 2.0.0&lt;/li&gt;
+&lt;li&gt;Markierungen für geheime Bereiche im Editor&lt;/li&gt;
+&lt;li&gt;Neue Skriptkonsole im Spiel, erreichbar mit F7&lt;/li&gt;
+&lt;li&gt;Mehrere Fehlerkorrekturen&lt;/li&gt;
+&lt;li&gt;CEGUI von 0.7.9 auf 0.8.7 aktualisiert&lt;/li&gt;
+&lt;li&gt;Ein C++11-fähiger Compiler wird unterstützt und vorausgesetzt&lt;/li&gt;
+
+&lt;li&gt;Mehrere Ausgänge pro Level können verschiedene Wege auf der Oberwelt öffnen.&lt;/li&gt;
+&lt;li&gt;Weitere Bau- und Absturzfehler wurden behoben.&lt;/li&gt;
+&lt;li&gt;Die Skript-API- und Builddokumentation wurden korrigiert.&lt;/li&gt;
+&lt;li&gt;TSC lässt sich wieder auf modernen Linux-Distributionen kompilieren.&lt;/li&gt;
+&lt;li&gt;Neue Wüstenlevel von datahead wurden Welt 3 der Kampagne hinzugefügt.&lt;/li&gt;
+&lt;li&gt;Die Generierung der Skriptdokumentation wurde überarbeitet und benötigt RubyGems nicht mehr.&lt;/li&gt;
+&lt;li&gt;Die Levelmusik stoppt sofort, wenn die Spielfigur stirbt.&lt;/li&gt;
+&lt;li&gt;refi64 hat neue Titelmusik beigesteuert.&lt;/li&gt;
+&lt;li&gt;Skripterweiterungen werden wieder unterstützt.&lt;/li&gt;
+&lt;li&gt;Experimentelle Builds für FreeBSD und OpenBSD werden unterstützt.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Auf den Umstieg von CEGUI 0.7.9 auf 0.8.7 möchten wir besonders hinweisen. CEGUI 0.8.x änderte seine API, und die alte Version 0.7.9 war für immer weniger Menschen verfügbar. Das notwendige Upgrade band so viele Ressourcen, dass 2.1.0 weniger neue Funktionen enthält als geplant. Dafür lässt sich TSC jetzt auf modernen Linux-Distributionen leichter kompilieren als die stabile Version 2.0.0.&lt;/p&gt;
+&lt;p&gt;Eine durchgehende Handlung hat es leider nicht in 2.1.0 geschafft. Für die Zukunft haben wir einen &lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/18-001.pdf"&gt;endgültigen Entwurf&lt;/a&gt; angenommen.&lt;/p&gt;
+&lt;p&gt;Die meisten Level aus 2.0.0 sind auch in 2.1.0 enthalten. Einige wurden leicht geändert, und ein paar neue kamen hinzu. Reiche gute Level gern auf der &lt;a href="https://secretchronicles.org/de/community"&gt;Mailingliste&lt;/a&gt; oder im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; ein. Besonders willkommen sind Level, die Teile der Handlung umsetzen.&lt;/p&gt;
+
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;h3 id="source-code"&gt;Quellcode&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Quellcode: &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;PGP-Signatur: &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;MD5-Prüfsumme: &lt;code&gt;1f598a39667ff979d1b9075e173eac9b&lt;/code&gt;&lt;/li&gt;&lt;li&gt;SHA256-Prüfsumme: &lt;code&gt;6a16765b4951e3d5d1ea2b84e6da8f67b0271460f0c570b53ccdab80d7396261&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;h3 id="binary-downloads"&gt;Fertige Pakete&lt;/h3&gt;
+&lt;h4 id="windows"&gt;Windows&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Installationsprogramm für Windows 7 und neuer (64 Bit)&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Installationsprogramm für Windows 7 und neuer (32 Bit)&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="linux"&gt;Linux&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;amd64-.deb-Paket für Ubuntu 18.04 und Linux Mint&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;i386-.deb-Paket für Ubuntu 18.04 und Linux Mint&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;armhf-.deb-Paket für Raspbian auf Raspberry Pi 3 und 4&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Quintus&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2020/05/10/updated-tsc-2/" />
+    <title>Aktualisierte Pakete für TSC 2.1.0-rc2 veröffentlicht</title>
+    <id>https://secretchronicles.org/de/news/2020/05/10/updated-tsc-2/</id>
+    <updated>2020-05-10T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;In RC2 &lt;a href="https://github.com/Secretchronicles/TSC/issues/683"&gt;fehlte die Abhängigkeit libboost-chrono&lt;/a&gt;. Sie wurde in allen RC2-.deb-Paketen ergänzt. Danke an agrr für die Meldung und an xet7 für die aktualisierten Pakete.&lt;/p&gt;
+&lt;p&gt;Die RC2-Installationsprogramme für Windows mussten nicht geändert werden.&lt;/p&gt;
+&lt;h3 id="binary-downloads"&gt;Fertige Pakete&lt;/h3&gt;&lt;p&gt;Die .deb-Pakete und Windows-Installationsprogramme findest du auf der &lt;a href="https://secretchronicles.org/de/download/#unstable-versions"&gt;Downloadseite&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="about-second-release-candidate-of-210"&gt;Zum zweiten Veröffentlichungskandidaten von 2.1.0&lt;/h2&gt;
+&lt;p&gt;Quintus hat RC2 am 26. April 2020 auf der &lt;a href="https://secretchronicles.org/de/community"&gt;Mailingliste&lt;/a&gt; angekündigt. xet7 hat die Ankündigung unten übernommen.&lt;/p&gt;
+&lt;p&gt;xet7&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+&lt;h2 id="second-release-candidate-of-210-released"&gt;Zweiter Veröffentlichungskandidat von 2.1.0 verfügbar&lt;/h2&gt;
+&lt;p&gt;Von Quintus:&lt;/p&gt;
+&lt;p&gt;Als Projektleiter von The Secret Chronicles of Dr. M. (TSC) freue ich mich, den zweiten Veröffentlichungskandidaten (RC2) der kommenden Version 2.1.0 bekannt zu geben. Er ist im Git-Repository als v2.1.0-rc2 markiert und auf dem Webserver verfügbar.&lt;/p&gt;
+
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;h3 id="source-code"&gt;Quellcode&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Quellcode: &lt;a href="https://secretchronicles.org/de/download"&gt;TSC-2.1.0.rc2.tar.gz&lt;/a&gt;&lt;/li&gt;&lt;li&gt;PGP-Signatur: &lt;a href="https://secretchronicles.org/de/download"&gt;TSC-2.1.0.rc2.tar.gz.sig&lt;/a&gt;&lt;/li&gt;&lt;li&gt;MD5-Prüfsumme: &lt;code&gt;2b81a441cd963428bff46f19c2604150&lt;/code&gt;&lt;/li&gt;&lt;li&gt;SHA256-Prüfsumme: &lt;code&gt;377600c13c4a16b249a3879d6d9169ca75ae476d97824218f29a91fe482a2fb1&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;Das TGZ-Archiv ist etwas größer als 240 MiB. Berücksichtige das vor dem Download.&lt;/p&gt;
+&lt;p&gt;Wir bedauern die Verzögerung seit dem letzten Kandidaten. Entwicklung in der Freizeit ist nicht einfach zu koordinieren.&lt;/p&gt;
+&lt;h2 id="what-has-changed-since-rc1"&gt;Was hat sich seit RC1 geändert?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ein Problem mit den Reitern im Optionsmenü auf HiDPI-Bildschirmen wurde wahrscheinlich behoben (Ticket #681, gemeldet von Öyvind Sæther).&lt;/li&gt;
+&lt;li&gt;Ein Zeichenkodierungsfehler in übersetzten HUD-Meldungen wurde behoben.&lt;/li&gt;
+&lt;li&gt;Das Level &lt;code&gt;desert_fortress&lt;/code&gt; ist neu.&lt;/li&gt;
+&lt;li&gt;Welt 3 enthält drei weitere Level, darunter &lt;code&gt;desert_fortress&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Das sind mehr Änderungen als für einen Veröffentlichungskandidaten üblich. Wir hielten sie aber für klein genug, um sie direkt aufzunehmen. Deshalb habe ich mich für einen zweiten Kandidaten entschieden.&lt;/p&gt;
+
+&lt;h2 id="when-can-we-expect-the-final-release"&gt;Wann erscheint die endgültige Version?&lt;/h2&gt;
+&lt;p&gt;Dies ist Veröffentlichungskandidat 2. Wenn bis zum 3. Mai 2020 keine schwerwiegenden Probleme entdeckt werden, erscheint Version 2.1.0 kurz danach.&lt;/p&gt;
+&lt;h2 id="what-happens-in-the-rc-phase"&gt;Was passiert in der RC-Phase?&lt;/h2&gt;
+&lt;p&gt;Der Code für die kommende Veröffentlichung gilt als fertig. Jetzt können noch schwerwiegende Fehler gesucht und behoben werden. Kleinere Fehlerkorrekturen und sonstige Änderungen sind für diese Veröffentlichung nicht mehr vorgesehen. Wir rechnen nicht mit größeren Problemen.&lt;/p&gt;
+&lt;h2 id="can-i-help-tsc-as-a-user-now"&gt;Wie kann ich TSC unterstützen?&lt;/h2&gt;
+&lt;p&gt;Teste RC2 und melde Probleme, die das Spielen verhindern, über die &lt;a href="https://secretchronicles.org/de/community"&gt;Community-Kanäle&lt;/a&gt; oder den &lt;a href="https://github.com/Secretchronicles/TSC/issues"&gt;Bugtracker&lt;/a&gt; (GitHub-Konto erforderlich).&lt;/p&gt;
+&lt;p&gt;In der Betaphase wurden leider kaum neue Level eingereicht. Deshalb unterscheiden sich die Level in 2.1.0 nur wenig von denen in 2.0.0. Nach der Veröffentlichung freuen wir uns über gute Level für eine spätere Version.&lt;/p&gt;
+&lt;p&gt;Quintus&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2020/04/02/tsc-2/" />
+    <title>TSC 2.1.0-rc1 veröffentlicht</title>
+    <id>https://secretchronicles.org/de/news/2020/04/02/tsc-2/</id>
+    <updated>2020-04-02T00:00:00Z</updated>
+    <author>
+      <name>quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Einige Monate nach der &lt;a href="https://secretchronicles.org/de/news/2020/01/28/tsc-2/"&gt;zweiten Beta&lt;/a&gt; stellt das TSC-Team den ersten Veröffentlichungskandidaten für 2.1.0 bereit. Die Verzögerung liegt an der begrenzten Freizeit der Entwickler. Der Kandidat ist im Git-Repository als v2.1.0-rc1 markiert und auf unserem Webserver verfügbar.&lt;/p&gt;
+&lt;h2 id="what-has-changed-since-beta-2"&gt;Was hat sich seit Beta 2 geändert?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Kleine Fehler im Buildsystem und in der Builddokumentation wurden behoben.&lt;/li&gt;
+&lt;li&gt;Experimentelle Builds für FreeBSD und OpenBSD wurden ergänzt (&lt;a href="https://github.com/Secretchronicles/TSC/pull/678"&gt;#678&lt;/a&gt; von devnexen).&lt;/li&gt;
+&lt;li&gt;Das neue Titelstück ist fertig (&lt;a href="https://github.com/Secretchronicles/TSC/pull/679"&gt;#679&lt;/a&gt; von refi64).&lt;/li&gt;
+&lt;li&gt;Das Stück &lt;code&gt;battle.ogg&lt;/code&gt; wurde auf Wunsch des Autors entfernt (&lt;a href="https://github.com/Secretchronicles/TSC/pull/679"&gt;#679&lt;/a&gt; von refi64).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="why-is-210-taking-so-long"&gt;Warum dauert 2.1.0 so lange?&lt;/h2&gt;
+&lt;p&gt;TSC wird von Freiwilligen in ihrer Freizeit entwickelt. Freizeit ist knapp. Da TSC auf Secret Maryo Chronicles (SMC) aufbaut, ist die umfangreiche C++-Codebasis über mehr als zehn Jahre gewachsen. Der geerbte Code ist an vielen Stellen schwer zu bearbeiten.&lt;/p&gt;
+&lt;h2 id="when-can-we-expect-the-final-release"&gt;Wann erscheint die endgültige Version?&lt;/h2&gt;
+&lt;p&gt;Dies ist Veröffentlichungskandidat 1. Wenn bis zum 11. April 2020 keine schwerwiegenden Probleme entdeckt werden, erscheint Version 2.1.0 kurz danach.&lt;/p&gt;
+&lt;h2 id="what-happens-in-the-rc-phase"&gt;Was passiert in der RC-Phase?&lt;/h2&gt;
+&lt;p&gt;Der Code für die kommende Veröffentlichung gilt als fertig. Jetzt können noch schwerwiegende Fehler gesucht und behoben werden. Kleinere Fehlerkorrekturen und sonstige Änderungen sind für diese Veröffentlichung nicht mehr vorgesehen. Wir rechnen nicht mit größeren Problemen.&lt;/p&gt;
+&lt;h2 id="can-i-help-tsc-as-a-user-now"&gt;Wie kann ich TSC unterstützen?&lt;/h2&gt;
+&lt;p&gt;Teste RC1 und melde Probleme, die das Spielen verhindern, über die &lt;a href="https://secretchronicles.org/de/community"&gt;Community-Kanäle&lt;/a&gt; oder den &lt;a href="https://github.com/Secretchronicles/TSC/issues"&gt;Bugtracker&lt;/a&gt; (GitHub-Konto erforderlich).&lt;/p&gt;
+&lt;p&gt;In der Betaphase wurden leider kaum neue Level eingereicht. Deshalb unterscheiden sich die Level in 2.1.0 nur wenig von denen in 2.0.0. Nach der Veröffentlichung freuen wir uns über gute Level für eine spätere Version.&lt;/p&gt;
+
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;h3 id="source-code"&gt;Quellcode&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Quellcode: &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;PGP-Signatur: &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;MD5-Prüfsumme: &lt;code&gt;5debf6d2cebd55f5e4e5717ca2c816c4&lt;/code&gt;&lt;/li&gt;&lt;li&gt;SHA256-Prüfsumme: &lt;code&gt;5b2454e04e0214d8c2e336ca1ad8024877331eae99359244baba2a9e6ce44f18&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;h3 id="binary-downloads"&gt;Fertige Pakete&lt;/h3&gt;
+&lt;h4 id="windows"&gt;Windows&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Installationsprogramm für Windows 7 und neuer (64 Bit)&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Installationsprogramm für Windows 7 und neuer (32 Bit)&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="linux"&gt;Linux&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;amd64-.deb-Paket für Ubuntu 18.04 und Linux Mint&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;i386-.deb-Paket für Ubuntu 18.04 und Linux Mint&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;armhf-.deb-Paket für Raspbian auf Raspberry Pi 3 und 4&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Quintus&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2020/01/28/tsc-2/" />
+    <title>TSC 2.1.0-beta2 veröffentlicht</title>
+    <id>https://secretchronicles.org/de/news/2020/01/28/tsc-2/</id>
+    <updated>2020-01-28T00:00:00Z</updated>
+    <author>
+      <name>quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Ungefähr einen Monat nach der &lt;a href="https://secretchronicles.org/de/news/2019/12/23/tsc-2/"&gt;ersten Beta&lt;/a&gt; stellt das TSC-Team die zweite Beta der kommenden Version 2.1.0 bereit. Sie ist im Git-Repository als v2.1.0-beta2 markiert und auf unserem Webserver verfügbar.&lt;/p&gt;
+&lt;h2 id="what-has-changed-since-beta-1"&gt;Was hat sich seit Beta 1 geändert?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ein Windows-Buildfehler wurde behoben (&lt;a href="https://github.com/Secretchronicles/TSC/issues/674"&gt;#674&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Das mitgelieferte mruby wird jetzt im Release-Modus gebaut, wenn auch TSC in diesem Modus gebaut wird.&lt;/li&gt;
+&lt;li&gt;Ein Fehler im Parser der Skriptdokumentation wurde behoben.&lt;/li&gt;
+&lt;li&gt;Die Levelmusik stoppt beim Ableben der Spielfigur sofort (&lt;a href="https://github.com/Secretchronicles/TSC/issues/672"&gt;#672&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Das neue Titelstück &lt;em&gt;Journey of the Chronicles&lt;/em&gt; (&lt;code&gt;theme_2.ogg&lt;/code&gt;) stammt von refi64 und ersetzt das bisherige. Bis zur endgültigen Version sind weitere kleine Änderungen möglich.&lt;/li&gt;
+&lt;li&gt;Veraltete Abschnitte der Skript-API-Dokumentation wurden korrigiert.&lt;/li&gt;
+&lt;li&gt;Skripterweiterungen werden wieder unterstützt. Von Nutzern bereitgestellte Bibliotheken werden aus &lt;code&gt;$TSC_USER_DIR/scripting&lt;/code&gt; geladen.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="why-is-210-taking-so-long"&gt;Warum dauert 2.1.0 so lange?&lt;/h2&gt;
+&lt;p&gt;TSC wird von Freiwilligen in ihrer Freizeit entwickelt. Freizeit ist knapp. Da TSC auf Secret Maryo Chronicles (SMC) aufbaut, ist die umfangreiche C++-Codebasis über mehr als zehn Jahre gewachsen. Der geerbte Code ist an vielen Stellen schwer zu bearbeiten.&lt;/p&gt;
+&lt;h2 id="when-can-we-expect-the-final-release"&gt;Wann erscheint die endgültige Version?&lt;/h2&gt;
+&lt;p&gt;Wir planen, die endgültige Version 2.1.0 Anfang 2020 zu veröffentlichen.&lt;/p&gt;
+&lt;h2 id="what-happens-in-the-beta-phase"&gt;Was passiert in der Betaphase?&lt;/h2&gt;
+&lt;p&gt;In der Betaphase beheben wir Fehler und nehmen keine neuen Spielfunktionen mehr auf. Folgende Änderungen sind weiterhin möglich:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Neue Musikstücke und statische Grafiken&lt;/li&gt;&lt;li&gt;Weitere Übersetzungen&lt;/li&gt;&lt;li&gt;Neue Level&lt;/li&gt;&lt;li&gt;Änderungen am Buildsystem, die im Spiel nicht sichtbar sind&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Dringend notwendige weitere Änderungen bleiben vorbehalten.&lt;/p&gt;
+&lt;h2 id="can-i-help-tsc-as-a-user-now"&gt;Wie kann ich TSC unterstützen?&lt;/h2&gt;
+&lt;p&gt;Lade TSC herunter und spiele es. Fehler kannst du auf der &lt;a href="https://secretchronicles.org/de/community"&gt;Mailingliste&lt;/a&gt;, im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; oder im &lt;a href="https://github.com/Secretchronicles/TSC/issues"&gt;Bugtracker&lt;/a&gt; melden (GitHub-Konto erforderlich).&lt;/p&gt;
+&lt;p&gt;Erstelle eigene Level und reiche sie im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; oder auf der &lt;a href="https://secretchronicles.org/de/community"&gt;Mailingliste&lt;/a&gt; für TSC 2.1.0 ein. Bislang sind die Level in TSC 2.1.0 und 2.0.0 fast identisch. Da uns die Arbeit am C++-Code wenig Zeit für neue Level lässt, sind wir auf Beiträge der Spielenden angewiesen. Besonders willkommen sind Level, die Teile des &lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/18-001.pdf"&gt;Handlungsentwurfs&lt;/a&gt; umsetzen.&lt;/p&gt;
+
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;h3 id="source-code"&gt;Quellcode&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Quellcode: &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;PGP-Signatur: &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;MD5-Prüfsumme: &lt;code&gt;9e8e21e7faf643b190b6467bc1f4aadc&lt;/code&gt;&lt;/li&gt;&lt;li&gt;SHA256-Prüfsumme: &lt;code&gt;ab4ad741f7a696cbfba1d71c2078581a34f5f80432b7a94ef87f077f083be509&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;h3 id="binary-downloads"&gt;Fertige Pakete&lt;/h3&gt;
+&lt;h4 id="windows"&gt;Windows&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Installationsprogramm für Windows 7 und neuer (64 Bit)&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Installationsprogramm für Windows 7 und neuer (32 Bit)&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="linux"&gt;Linux&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;amd64-.deb-Paket für Ubuntu 18.04 und Linux Mint&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;i386-.deb-Paket für Ubuntu 18.04 und Linux Mint&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;armhf-.deb-Paket für Raspbian auf Raspberry Pi 3 und 4&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Quintus&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2019/12/23/tsc-2/" />
+    <title>TSC 2.1.0-beta1 veröffentlicht</title>
+    <id>https://secretchronicles.org/de/news/2019/12/23/tsc-2/</id>
+    <updated>2019-12-23T00:00:00Z</updated>
+    <author>
+      <name>quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Nach mehreren Jahren Entwicklung freut sich das TSC-Team, die erste Beta der kommenden Version 2.1.0 zum Download anzubieten. Sie ist im Git-Repository als v2.1.0-beta1 markiert und auf unserem Webserver verfügbar.&lt;/p&gt;
+&lt;h2 id="why-did-this-take-so-long"&gt;Warum hat das so lange gedauert?&lt;/h2&gt;
+&lt;p&gt;TSC wird von Freiwilligen in ihrer Freizeit entwickelt. Freizeit ist knapp. Da TSC auf Secret Maryo Chronicles (SMC) aufbaut, ist die umfangreiche C++-Codebasis über mehr als zehn Jahre gewachsen. Der geerbte Code ist an vielen Stellen schwer zu bearbeiten.&lt;/p&gt;
+&lt;h2 id="what-has-changed"&gt;Was hat sich geändert?&lt;/h2&gt;
+&lt;p&gt;Unsere letzte stabile Version war 2.0.0 im Jahr 2015. Seither haben wir das Spiel an vielen Stellen verbessert. Eine ausführliche, wenn auch nicht vollständige Liste steht im &lt;a href="https://github.com/Secretchronicles/TSC/blob/v2.1.0-beta1/CHANGELOG"&gt;Änderungsprotokoll&lt;/a&gt; des Quellarchivs. Die wichtigsten Änderungen:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Mehrere neue Hintergrundmusikstücke&lt;/li&gt;
+&lt;li&gt;Einige SMC-Grafiken durch eigene TSC-Grafiken ersetzt&lt;/li&gt;
+&lt;li&gt;Neue Gegner: Larry und Doom Larry verschmelzen und explodieren bei einem Treffer&lt;/li&gt;
+&lt;li&gt;Verbesserungen an Levelskripten&lt;/li&gt;
+&lt;li&gt;Überarbeitete Oberfläche des Editors&lt;/li&gt;
+&lt;li&gt;Deutlich schnellere Ladezeiten für Level als in 2.0.0&lt;/li&gt;
+&lt;li&gt;Markierungen für geheime Bereiche im Editor&lt;/li&gt;
+&lt;li&gt;Neue Skriptkonsole im Spiel, erreichbar mit F7&lt;/li&gt;
+&lt;li&gt;Mehrere Fehlerkorrekturen&lt;/li&gt;
+&lt;li&gt;CEGUI von 0.7.9 auf 0.8.7 aktualisiert&lt;/li&gt;
+&lt;li&gt;Ein C++11-fähiger Compiler wird unterstützt und vorausgesetzt&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;Auf den Umstieg von CEGUI 0.7.9 auf 0.8.7 möchten wir besonders hinweisen. CEGUI 0.8.x änderte seine API, und die alte Version 0.7.9 war für immer weniger Menschen verfügbar. Das notwendige Upgrade band so viele Ressourcen, dass 2.1.0 weniger neue Funktionen enthält als geplant. Dafür lässt sich TSC jetzt auf modernen Linux-Distributionen leichter kompilieren als die stabile Version 2.0.0.&lt;/p&gt;
+&lt;p&gt;Eine durchgehende Handlung schafft es leider noch nicht in 2.1.0. Für die weitere Entwicklung haben wir aber einen &lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/18-001.pdf"&gt;endgültigen Entwurf der Geschichte&lt;/a&gt; angenommen.&lt;/p&gt;
+
+&lt;h2 id="when-can-we-expect-the-final-release"&gt;Wann erscheint die endgültige Version?&lt;/h2&gt;
+&lt;p&gt;Wir planen, die endgültige Version 2.1.0 Anfang 2020 zu veröffentlichen.&lt;/p&gt;
+&lt;h2 id="what-happens-in-the-beta-phase"&gt;Was passiert in der Betaphase?&lt;/h2&gt;
+&lt;p&gt;In der Betaphase beheben wir Fehler und nehmen keine neuen Spielfunktionen mehr auf. Folgende Änderungen sind weiterhin möglich:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Neue Musikstücke und statische Grafiken&lt;/li&gt;&lt;li&gt;Weitere Übersetzungen&lt;/li&gt;&lt;li&gt;Neue Level&lt;/li&gt;&lt;li&gt;Änderungen am Buildsystem, die im Spiel nicht sichtbar sind&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Dringend notwendige weitere Änderungen bleiben vorbehalten.&lt;/p&gt;
+&lt;h2 id="can-i-help-tsc-as-a-user-now"&gt;Wie kann ich TSC unterstützen?&lt;/h2&gt;
+&lt;p&gt;Lade TSC herunter und spiele es. Fehler kannst du auf der &lt;a href="https://secretchronicles.org/de/community"&gt;Mailingliste&lt;/a&gt;, im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; oder im &lt;a href="https://github.com/Secretchronicles/TSC/issues"&gt;Bugtracker&lt;/a&gt; melden (GitHub-Konto erforderlich).&lt;/p&gt;
+&lt;p&gt;Erstelle eigene Level und reiche sie im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; oder auf der &lt;a href="https://secretchronicles.org/de/community"&gt;Mailingliste&lt;/a&gt; für TSC 2.1.0 ein. Bislang sind die Level in TSC 2.1.0 und 2.0.0 fast identisch. Da uns die Arbeit am C++-Code wenig Zeit für neue Level lässt, sind wir auf Beiträge der Spielenden angewiesen. Besonders willkommen sind Level, die Teile des &lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/18-001.pdf"&gt;Handlungsentwurfs&lt;/a&gt; umsetzen.&lt;/p&gt;
+
+&lt;h2 id="download"&gt;Download&lt;/h2&gt;
+&lt;h3 id="source-code"&gt;Quellcode&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Quellcode: &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;PGP-Signatur: &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;MD5-Prüfsumme: &lt;code&gt;6cad7277f34864ac09cd36f95a03885&lt;/code&gt;&lt;/li&gt;&lt;li&gt;SHA256-Prüfsumme: &lt;code&gt;eb142df2c65f270d517771e72a9d60d167022c98d40fc0eea61894ca2b3e2a9b&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;h3 id="binary-downloads"&gt;Fertige Pakete&lt;/h3&gt;
+&lt;h4 id="windows"&gt;Windows&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Installationsprogramm für Windows 7 und neuer (64 Bit)&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Installationsprogramm für Windows 7 und neuer (32 Bit)&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="linux"&gt;Linux&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;amd64-.deb-Paket für Ubuntu 18.04 und Linux Mint&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;i386-.deb-Paket für Ubuntu 18.04 und Linux Mint&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;armhf-.deb-Paket für Raspbian auf Raspberry Pi 3 und 4&lt;/a&gt; (&lt;a href="https://secretchronicles.org/de/download"&gt;MD5&lt;/a&gt;, &lt;a href="https://secretchronicles.org/de/download"&gt;SHA256&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Quintus&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2019/11/30/Updated-Windows-Packages/" />
+    <title>Aktualisierte Alpha-Pakete für Windows verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2019/11/30/Updated-Windows-Packages/</id>
+    <updated>2019-11-30T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Dank Quintus sind noch mehr Texte in TSC übersetzbar. Außerdem hat Quintus Fehler beim &lt;a href="https://github.com/Secretchronicles/TSC/commit/a481165eef417411bf5c01ca18605315f803f04e"&gt;Speichern von Leveln im Editor&lt;/a&gt;, bei &lt;a href="https://github.com/Secretchronicles/TSC/commit/b6656295046786bd9cc87b340731831f0fa4c243"&gt;&lt;code&gt;Level.display_info_message&lt;/code&gt;&lt;/a&gt; und bei &lt;a href="https://github.com/Secretchronicles/TSC/commit/0b1f261e9cf13458253cb403e5b601761283a6ac"&gt;unsichtbaren Optionsfeldern im Reiter „Auswahl“ des Editors&lt;/a&gt; behoben. xet7 hat die Windows-Alpha-Pakete aktualisiert.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Downloads&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/#unstable-versions"&gt;Zur Downloadseite&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Weitere Übersetzungen sind willkommen&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Wir freuen uns über &lt;a href="https://github.com/Secretchronicles/TSC/blob/devel/tsc/docs/pages/translating.md"&gt;weitere TSC-Übersetzungen&lt;/a&gt;. Fragen zu TSC kannst du im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; stellen. Danke!&lt;/p&gt;
+&lt;p&gt;xet7&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2019/11/21/Updated-Windows-Packages/" />
+    <title>Aktualisierte Alpha-Pakete für Windows verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2019/11/21/Updated-Windows-Packages/</id>
+    <updated>2019-11-21T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Dank &lt;a href="https://github.com/Secretchronicles/TSC/commit/838c72398e4e3e69cfd94d9fa9d7fd6e127f5bc1"&gt;dieser Änderung von Quintus&lt;/a&gt; lässt sich ein deutlich größerer Teil von TSC übersetzen, darunter der Großteil des Level-Editors. Quintus hat die neuen Texte ins Deutsche übersetzt, xet7 ins Finnische. xet7 hat außerdem aktualisierte Windows-Alpha-Pakete erstellt.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Downloads&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/#unstable-versions"&gt;Zur Downloadseite&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Weitere Übersetzungen sind willkommen&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Wir freuen uns über &lt;a href="https://github.com/Secretchronicles/TSC/blob/devel/tsc/docs/pages/translating.md"&gt;weitere TSC-Übersetzungen&lt;/a&gt;. Fragen zu TSC kannst du im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; stellen. Danke!&lt;/p&gt;
+&lt;p&gt;xet7&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2019/10/24/Updated-Windows-and-Ubuntu-18/" />
+    <title>Aktualisierte Alpha-Pakete für Windows und Ubuntu 18.04 verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2019/10/24/Updated-Windows-and-Ubuntu-18/</id>
+    <updated>2019-10-24T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Es gab früher bereits eine Windows-Version von TSC. Nach vielen Änderungen am Quellcode ließ sie sich jedoch mehrere Jahre lang nicht mehr bauen.&lt;/p&gt;
+&lt;p&gt;Dank der Änderungen von hgdagon und Quintus und der Windows-Builds von xet7 gibt es wieder vorgefertigte Alpha-Installationspakete für Windows.&lt;/p&gt;
+
+&lt;p&gt;Das Alpha-Installationsprogramm wurde am 24. Oktober 2019 aktualisiert. Du findest es auf der &lt;a href="https://secretchronicles.org/de/download/#unstable-versions"&gt;Downloadseite&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ubuntu 18.04&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Dank Mario (Boospy) aus dem GitHub-Bugtracker gibt es ein vorgefertigtes 64-Bit-Alpha-Paket für Ubuntu 18.04. Das aktuelle Paket findest du auf der &lt;a href="https://secretchronicles.org/de/download/#unstable-versions"&gt;Downloadseite&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Wechsle zur Installation im Terminal zunächst mit cd in das Verzeichnis, in das du das Paket heruntergeladen hast:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;cd Downloads/&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Führe dann aus:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;sudo apt install ./tsc_2.1.0+packagename.deb&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Apt installiert das Paket und alle erforderlichen Abhängigkeiten. Anschließend kannst du &lt;code&gt;The Secret Chronicles of Dr. M.&lt;/code&gt; über das Anwendungsmenü oder mit &lt;code&gt;tsc&lt;/code&gt; im Terminal starten.&lt;/p&gt;
+&lt;p&gt;Verwende apt zur Installation. Ältere Versionen von apt-get können lokale .deb-Dateien nicht zusammen mit ihren Abhängigkeiten installieren. Alternativ kannst du &lt;code&gt;dpkg -i&lt;/code&gt; verwenden und fehlende Abhängigkeiten anschließend mit &lt;code&gt;apt-get install -f&lt;/code&gt; nachinstallieren.&lt;/p&gt;
+
+&lt;p&gt;Das Alpha-Installationsprogramm wurde am 15. Oktober 2019 aktualisiert.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Downloads&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/#unstable-versions"&gt;Zur Downloadseite&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;xet7&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2019/09/21/Windows-Alpha-Packages/" />
+    <title>Alpha-Pakete für Windows verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2019/09/21/Windows-Alpha-Packages/</id>
+    <updated>2019-09-21T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Es gab früher bereits eine Windows-Version von TSC. Nach vielen Änderungen am Quellcode ließ sie sich jedoch mehrere Jahre lang nicht mehr bauen.&lt;/p&gt;
+&lt;p&gt;Dank der Änderungen von hgdagon und Quintus und der Windows-Builds von xet7 gibt es wieder vorgefertigte Alpha-Installationspakete für Windows.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Windows 7 und neuer, 64 Bit:&lt;/strong&gt;&lt;/p&gt;
+&lt;dl&gt;&lt;dt&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;tsc_2.1.0_git20191024_amd64.exe&lt;/a&gt;&lt;/dt&gt;
+&lt;dd&gt;MD5: &lt;code&gt;672dc286d81188df4d4f17e4da4d6d7c&lt;/code&gt;&lt;br /&gt;SHA256: &lt;code&gt;78c2b5d193ed172fc9182fe18d6b74ffb89b9731a714fc2ad98a69607b967af6&lt;/code&gt;&lt;/dd&gt;&lt;/dl&gt;
+&lt;p&gt;&lt;strong&gt;Windows 7 und neuer, 32 Bit:&lt;/strong&gt;&lt;/p&gt;
+&lt;dl&gt;&lt;dt&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;tsc_2.1.0_git20191024_win32.exe&lt;/a&gt;&lt;/dt&gt;
+&lt;dd&gt;MD5: &lt;code&gt;0c0e9463fd56a65c0df1bfcc68b0438c&lt;/code&gt;&lt;br /&gt;SHA256: &lt;code&gt;3fce83a862036c41adc5666acc24654be29361ac79989fcab42444c9ac0bd510&lt;/code&gt;&lt;/dd&gt;&lt;/dl&gt;
+&lt;p&gt;xet7&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2019/07/30/wiki-back-online/" />
+    <title>Das Wiki ist wieder online!</title>
+    <id>https://secretchronicles.org/de/news/2019/07/30/wiki-back-online/</id>
+    <updated>2019-07-30T00:00:00Z</updated>
+    <author>
+      <name>quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Vor Kurzem haben die &lt;a href="https://secretchronicles.org/de/community"&gt;Vorbereitungen&lt;/a&gt; für TSC 2.1.0 begonnen. Als vorläufiger Termin ist Anfang November vorgesehen. In diesem Zusammenhang wurde das &lt;a href="https://secretchronicles.org/de/community"&gt;TSC-Wiki&lt;/a&gt; reaktiviert. Es bestand jahrelang aus statischen Seiten, weil Spam-Bots die frühere Lösung stark missbraucht hatten. Die neue Lösung basiert wieder auf &lt;a href="https://moinmo.in/"&gt;MoinMoin&lt;/a&gt; und soll Spam-Bots besser abwehren.&lt;/p&gt;
+&lt;p&gt;Zum Bearbeiten des Wikis ist ein Konto nötig. Die Registrierung erfolgt über das &lt;a href="https://secretchronicles.org/de/community"&gt;Forum und Web-Interface der Mailingliste&lt;/a&gt;. Dasselbe TSC-Konto gilt für Forum und Wiki.&lt;/p&gt;
+&lt;p&gt;Alle sind eingeladen, Inhalte rund um TSC zum Wiki beizutragen. Fragen kannst du im Forum stellen.&lt;/p&gt;
+&lt;p&gt;Quintus&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2019/03/25/server-outage-aftermath/" />
+    <title>Nach dem Serverausfall</title>
+    <id>https://secretchronicles.org/de/news/2019/03/25/server-outage-aftermath/</id>
+    <updated>2019-03-25T00:00:00Z</updated>
+    <author>
+      <name>quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Wie im &lt;a href="https://github.com/Secretchronicles/TSC/issues/649"&gt;Bugtracker&lt;/a&gt; gemeldet, fiel unser Server Alexandria am 12. März 2019 aus. Inzwischen sind der Server und alle Dienste wieder verfügbar. Wenn du die Weboberfläche auf lists.secretchronicles.org oder die Mailingliste tsc-devel nutzt, lies bitte den Abschnitt &lt;a href="#current-state"&gt;Aktueller Stand&lt;/a&gt;. Unter Umständen musst du dein Konto erneut einrichten.&lt;/p&gt;
+&lt;h2 id="what-happened"&gt;Was ist passiert?&lt;/h2&gt;
+&lt;p&gt;Am 12. März reagierte &lt;code&gt;alexandria.secretchronicles.org&lt;/code&gt; nicht mehr. Weder Webseiten noch SSH waren erreichbar, da TCP-Verbindungen in ein Zeitlimit liefen. Alexandria war ein virtueller Server auf einem OpenVZ-Host, den die deutsche &lt;a href="https://www.first-root.com/"&gt;First-Root UG&lt;/a&gt; bereitstellte. Quintus eröffnete noch am selben Tag ein Supportticket. Der Anbieter stellte fest, dass der Server hängen geblieben war und sich nicht wiederherstellen ließ. Am 13. März bot First-Root als Ersatz einen KVM-Server an. Wir gingen vom Verlust der Serverdaten aus und prüften die Sicherungen.&lt;/p&gt;
+&lt;p&gt;Einige Monate zuvor hatten wir Debian 8 auf Debian 9 aktualisiert. Vor dem Upgrade gab es automatische Backups. Wegen Zeitmangels waren sie auf Debian 9 noch nicht eingerichtet. Nach Murphys Gesetz war die letzte verfügbare Sicherung vom Oktober 2018. Weil das Projekt seitdem wenig Aktivität hatte, hielt sich der Verlust in Grenzen. Der TSC-Quellcode war vollständig unberührt: Er liegt in Git, alle Entwickler hatten eine aktuelle Kopie, und er ist &lt;a href="https://github.com/Secretchronicles/TSC"&gt;auf GitHub&lt;/a&gt; verfügbar. &lt;strong&gt;Es ging kein Quellcode verloren.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Um doppelte Arbeit zu vermeiden, richteten wir den alten VPS nicht erneut ein, sondern warteten auf den zugesagten KVM-Server. Solange waren die Dienste auf secretchronicles.org nicht erreichbar. Da tsc-devel ausgefallen war, &lt;a href="https://github.com/Secretchronicles/TSC/issues/649"&gt;meldete Quintus das Problem&lt;/a&gt; am 13. März öffentlich im GitHub-Bugtracker.&lt;/p&gt;
+&lt;p&gt;Das Team kommunizierte währenddessen hauptsächlich im IRC-Kanal &lt;code&gt;#secretchronicles&lt;/code&gt; auf Freenode. Der IRC-Bot furbot lief ebenfalls auf dem ausgefallenen Server. Daher gibt es für diese Zeit keine öffentlichen Protokolle auf &lt;a href="https://secretchronicles.org/de/community"&gt;chatlogs.secretchronicles.org&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;First-Root antwortete nach dem 13. März trotz Rückfragen nicht mehr auf das Supportticket und stellte den zugesagten KVM-Server nicht bereit. Am 24. März waren wir seit fast zwei Wochen offline und suchten eine andere Lösung. xet7 arbeitet am Open-Source-Kanban-Board &lt;a href="https://wekan.github.io/"&gt;WeKan&lt;/a&gt;. Für dessen &lt;a href="https://blog.wekan.team/2018/01/wekan-progress-on-x64-and-arm/index.html"&gt;Portierung auf arm64&lt;/a&gt; gibt es einen Server, den xet7 auch für TSC zur Verfügung stellte. Der Rechner mit aarch64 ist leistungsfähig und deckt unseren Bedarf. Da er direkt auf Hardware läuft, lassen sich Serverprobleme voraussichtlich leichter lösen als auf einem VPS.&lt;/p&gt;
+&lt;p&gt;Am 24. März wurde der neue Server eingerichtet und die DNS-Einträge wurden aktualisiert. Der alte VPS wird nicht mehr verwendet.&lt;/p&gt;
+&lt;h2 id="current-state"&gt;Aktueller Stand&lt;/h2&gt;
+&lt;p&gt;Seit dem Mittag des 25. März 2019 sind alle Dienste wiederhergestellt. Auch der IRC-Bot protokolliert wieder auf &lt;a href="https://secretchronicles.org/de/community"&gt;chatlogs.secretchronicles.org&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Auf dem neuen Server des WeKan-Projekts läuft Ubuntu 18.04 statt Debian 9. Um den Wartungsaufwand zu senken, verwenden wir Mailman 3 jetzt aus den Ubuntu-Paketquellen statt aus einer eigenen Installation. Wegen der unterschiedlichen Versionen konnten wir die Datenbank nicht direkt aus der Sicherung vom 28. Oktober 2018 übernehmen. Das hat folgende Auswirkungen:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Wenn du dich nach dem 28. Oktober 2018 für die Weboberfläche registriert oder tsc-devel abonniert hast, ging das Konto oder Abonnement verloren. Registriere dich oder abonniere die Liste erneut.&lt;/li&gt;
+&lt;li&gt;Wenn du schon vor dem 28. Oktober 2018 abonniert hattest und tsc-devel nur per E-Mail nutzt, brauchst du nichts zu tun. Dein Abonnement wurde übernommen.&lt;/li&gt;
+&lt;li&gt;Wenn du vor dem 28. Oktober 2018 ein Konto für das &lt;a href="https://secretchronicles.org/de/community"&gt;Webforum&lt;/a&gt; hattest, wurde dein Abonnement aus technischen Gründen auf E-Mail umgestellt. Das Forumskonto ging verloren. Registriere dich erneut mit der E-Mail-Adresse, unter der du Nachrichten erhältst. Das Forum verknüpft die Adresse automatisch mit deinem Konto. Nach der Anmeldung kannst du rechts oben unter „Manage Lists“ die Benachrichtigungen verwalten (&lt;a href="https://secretchronicles.org/de/community"&gt;auch direkt nach der Anmeldung&lt;/a&gt;). Die rote Schaltfläche „Unsubscribe“ auf der Seite von tsc-devel beendet den E-Mail-Empfang. Über die Weboberfläche kannst du weiterhin schreiben.&lt;/li&gt;
+&lt;li&gt;Wenn du dein Abonnement ohne Forumskonto kündigen möchtest, wende dich im IRC-Kanal &lt;code&gt;#secretchronicles&lt;/code&gt; auf chat.freenode.net an uns.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Die kaum genutzte Mailingliste tsc-users wurde nicht wiederhergestellt. Diskussionen und Beiträge wie neue Level gehören jetzt auf tsc-devel. Alle Abonnements von tsc-users wurden aufgehoben.&lt;/p&gt;
+&lt;p&gt;Wir bedauern die Unannehmlichkeiten durch den Wechsel der Mailman-Version.&lt;/p&gt;
+&lt;h2 id="future"&gt;Ausblick&lt;/h2&gt;
+&lt;p&gt;Wir überprüfen unsere Backup-Strategie und richten zeitnah automatische Sicherungen auf dem neuen Server ein.&lt;/p&gt;
+&lt;p&gt;Neben der Wiederherstellung der bisherigen Dienste denken wir über zusätzliche Infrastruktur nach. Das wegen Spam stillgelegte Wiki könnte wieder aktiviert werden. Wir diskutieren über kontinuierliche Integration und automatische nächtliche Builds. kirbyfan hat vorgeschlagen, die Rails-basierte Forensoftware Discourse zu installieren.&lt;/p&gt;
+&lt;p&gt;Quintus&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2019/03/10/Ubuntu-18/" />
+    <title>Alpha-Paket für Ubuntu 18.04 verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2019/03/10/Ubuntu-18/</id>
+    <updated>2019-03-10T00:00:00Z</updated>
+    <author>
+      <name>Sydney</name>
+    </author>
+    <content type="html">&lt;p&gt;Dank Mario (Boospy) aus dem GitHub-Bugtracker gibt es ein vorgefertigtes 64-Bit-Alpha-Paket für Ubuntu 18.04. Das aktuelle Paket findest du auf der &lt;a href="https://secretchronicles.org/de/download/#unstable-versions"&gt;Downloadseite&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Wechsle zur Installation im Terminal zunächst mit cd in das Verzeichnis, in das du das Paket heruntergeladen hast:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;cd Downloads/&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Führe dann aus:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;sudo apt install ./tsc_2.1.0+packagename.deb&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Apt installiert das Paket und alle erforderlichen Abhängigkeiten. Anschließend kannst du &lt;code&gt;The Secret Chronicles of Dr. M.&lt;/code&gt; über das Anwendungsmenü oder mit &lt;code&gt;tsc&lt;/code&gt; im Terminal starten.&lt;/p&gt;
+&lt;p&gt;Verwende apt zur Installation. Ältere Versionen von apt-get können lokale .deb-Dateien nicht zusammen mit ihren Abhängigkeiten installieren. Alternativ kannst du &lt;code&gt;dpkg -i&lt;/code&gt; verwenden und fehlende Abhängigkeiten anschließend mit &lt;code&gt;apt-get install -f&lt;/code&gt; nachinstallieren.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2018/06/16/bootable-usb-image-available/" />
+    <title>Bootfähiges USB-Abbild verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2018/06/16/bootable-usb-image-available/</id>
+    <updated>2018-06-16T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;xet7 hat heute, am 16. Juni 2018, ein bootfähiges USB-Abbild veröffentlicht. Es enthält &lt;a href="https://www.debian.org"&gt;Debian 9&lt;/a&gt; (64 Bit) mit LXDE und der TSC-Alpha-Version aus dem Entwicklungszweig &lt;code&gt;devel&lt;/code&gt;. Linux startet direkt vom USB-Stick. Das Spiel läuft damit flüssig.&lt;/p&gt;
+&lt;h2 id="changelog"&gt;Änderungen&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;v0.02, 17. Juni 2018: WLAN-Treiber sowie Programme für Grafik, Audio, Passwörter und weitere Aufgaben ergänzt&lt;/li&gt;&lt;li&gt;v0.01, 16. Juni 2018: Erste Veröffentlichung&lt;/li&gt;&lt;/ul&gt;
+&lt;h2 id="longplay"&gt;Eineinhalb Stunden TSC im Video&lt;/h2&gt;
+&lt;div class="embed-container"&gt;&lt;iframe src="https://www.youtube.com/embed/Dj7Ih5EBI6E" frameborder="0" allowfullscreen title="TSC im Video"&gt;&lt;/iframe&gt;&lt;/div&gt;
+&lt;h2 id="requirements"&gt;1. Voraussetzungen&lt;/h2&gt;
+&lt;p&gt;Du brauchst wahrscheinlich einen USB-Stick mit mehr als 8 GB. Das Abbild stammt von einem 8-GB-Stick. Die tatsächliche Kapazität hängt vom Modell ab. Du kannst ausprobieren, ob das Abbild auf deinen 8-GB-Stick passt.&lt;/p&gt;
+&lt;p&gt;Mit TSC kannst du ein PlayStation-3-kompatibles USB-Gamepad verwenden. Hier ist ein Beispiel:&lt;/p&gt;
+&lt;h3 id="goodbetterbest-ltd-gioteck-vx2-wired-controller"&gt;Goodbetterbest Ltd Gioteck VX2 Wired Controller&lt;/h3&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/gamepad.jpg" width="100%" height="auto" alt="Gamepad" /&gt;&lt;/div&gt;
+&lt;h2 id="download"&gt;2. USB-Abbild herunterladen&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;tsc-usb-2018-06-17.img.gz&lt;/a&gt; (2,4 GB)&lt;/p&gt;
+&lt;p&gt;SHA256: &lt;code&gt;dd6b64ac6b5f31c8f2783d8542f7d4cc1d39a9d0b3257513e09e68cc294ba2cc&lt;/code&gt;&lt;/p&gt;
+&lt;h2 id="writeusb"&gt;3. Abbild auf den USB-Stick schreiben&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://etcher.io"&gt;Etcher herunterladen&lt;/a&gt; (Windows, macOS oder Linux).&lt;/p&gt;
+&lt;p&gt;Starte Etcher, wähle die Abbilddatei aus und schreibe sie auf den USB-Stick.&lt;/p&gt;
+&lt;h2 id="donotformat"&gt;4. USB-Stick in Windows nicht formatieren&lt;/h2&gt;
+&lt;p&gt;Eine Formatierung löscht den Inhalt. Wähle im Dialog „Abbrechen“.&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;img src="/assets/bootableusb/windows-do-not-format.png" width="60%" height="auto" alt="Windows-Dialog zum Formatieren abbrechen" /&gt;&lt;/p&gt;
+&lt;h2 id="bootingfromusb"&gt;5. Vom USB-Stick starten&lt;/h2&gt;
+&lt;p&gt;Drücke beim Einschalten mehrmals Esc, um das Startmenü aufzurufen. Wähle mit den Pfeiltasten das USB-Laufwerk und drücke die Eingabetaste.&lt;/p&gt;
+&lt;p&gt;Bei einem Laptop öffnete mehrmaliges Drücken von F2 die BIOS- bzw. UEFI-Einstellungen. Navigiere mit der rechten Pfeiltaste zum Startmenü, ändere den Startmodus von UEFI auf Legacy und bestätige mit der Eingabetaste. Verschiebe alle USB-Startoptionen nach oben. Speichere und beende mit F10. Das Gerät startet dann vom USB-Stick.&lt;/p&gt;
+&lt;h2 id="uefimode"&gt;6. Vorher: UEFI-Modus&lt;/h2&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/uefimode.jpg" width="100%" height="auto" alt="UEFI-Modus" /&gt;&lt;/div&gt;
+&lt;h2 id="legacymode"&gt;7. Nachher: Legacy-Modus, USB an erster Stelle. Speichere und beende mit F10.&lt;/h2&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/legacymode.jpg" width="100%" height="auto" alt="Legacy-Modus" /&gt;&lt;/div&gt;
+&lt;h3 id="alternativeboot"&gt;Weitere Möglichkeiten zum Starten vom USB-Stick&lt;/h3&gt;
+&lt;p&gt;Andere Geräte öffnen das Startmenü oder die BIOS-/UEFI-Einstellungen mit F1 oder der Eingabetaste. Dort lässt sich die Startreihenfolge ändern. Manche Laptops haben dafür einen kleinen Knopf links am Gehäuse. Weitere mögliche Tasten sind F2, F10, F11 und F12.&lt;/p&gt;
+&lt;h2 id="linuxbooting"&gt;8. Linux vom USB-Stick starten&lt;/h2&gt;
+&lt;p&gt;Drücke die Eingabetaste oder warte einige Sekunden, bis der Start fortgesetzt wird.&lt;/p&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/boot.png" width="100%" height="auto" alt="Linux startet vom USB-Stick" /&gt;&lt;/div&gt;
+&lt;h2 id="enablefirewall"&gt;9. Firewall aktivieren&lt;/h2&gt;
+&lt;p&gt;Im Abbild läuft standardmäßig ein SSH-Server. Um den Fernzugriff zu sperren, öffne über das Startmenü (Vogelsymbol) unter „Järjestelmätyökalut“ (Systemwerkzeuge) ein LXTerminal und führe &lt;code&gt;sudo ufw enable&lt;/code&gt; aus.&lt;/p&gt;
+&lt;p&gt;Die IP-Adresse des eigenen Systems findest du unter „Tietoja“ (Informationen) im Kontextmenü des Netzwerksymbols unten rechts. Das Abbild verwendet das voreingestellte lokale Konto und Passwort &lt;code&gt;peli&lt;/code&gt;. Ändere das Passwort, bevor du den SSH-Dienst deines Systems im Netzwerk verfügbar machst.&lt;/p&gt;
+&lt;p&gt;&lt;img src="/assets/bootableusb/wlan.png" align="right" alt="Netzwerkeinstellungen" /&gt;&lt;/p&gt;
+&lt;h2 id="networksettings"&gt;10. Netzwerkeinstellungen&lt;/h2&gt;
+&lt;p&gt;Zum Testen der Verbindung öffne Firefox über Startmenü → Internet und rufe eine Webadresse auf.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LAN:&lt;/strong&gt; Mit angeschlossenem Ethernet-Kabel sollte die Verbindung automatisch zustande kommen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;WLAN:&lt;/strong&gt; Klicke unten rechts auf das Netzwerksymbol, wähle dein WLAN und gib das WLAN-Passwort ein.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Android über USB:&lt;/strong&gt; Verbinde das Gerät per USB. Öffne auf Android die Einstellungen für Tethering oder den mobilen Hotspot und aktiviere USB-Tethering. Wenn noch keine Verbindung besteht, konfiguriere die mobile Verbindung über das Netzwerksymbol auf dem Desktop. Dialoge des Dateimanagers zum Telefonspeicher kannst du schließen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Symbian über USB:&lt;/strong&gt; Verbinde das Telefon per USB und wähle den Nokia-Suite-Modus. Bei Bedarf konfiguriere die mobile Verbindung über das Netzwerksymbol unten rechts und schließe Dialoge zum Telefonspeicher.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;USB-Modem (2G/3G/4G/5G):&lt;/strong&gt; Schließe das Modem an. Bei Bedarf konfiguriere die mobile Verbindung über das Netzwerksymbol und schließe nicht benötigte Dialoge des Dateimanagers.&lt;/p&gt;
+&lt;h2 id="screenmode"&gt;11. Bildschirmmodus&lt;/h2&gt;
+&lt;p&gt;Öffne über das Startmenü (Vogelsymbol) „Asetukset“ (Einstellungen) → „Näytön asetukset“ (Anzeigeeinstellungen). Wähle den eingebauten Bildschirm, einen externen Monitor („Ulkoinen näyttö“) oder teste die angebotenen Einstellungen.&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;img src="/assets/bootableusb/display-settings1.png" width="100%" height="auto" alt="Anzeigeeinstellungen 1" /&gt;&lt;br /&gt;&lt;br /&gt;&lt;img src="/assets/bootableusb/display-settings2.png" width="100%" height="auto" alt="Anzeigeeinstellungen 2" /&gt;&lt;br /&gt;&lt;br /&gt;&lt;img src="/assets/bootableusb/display-settings3.png" width="100%" height="auto" alt="Anzeigeeinstellungen 3" /&gt;&lt;/p&gt;
+&lt;h2 id="startingtsc"&gt;12. TSC starten&lt;/h2&gt;
+&lt;p&gt;Klicke doppelt auf die TSC-Verknüpfung auf dem Desktop und wähle „Suorita“ (Ausführen). Das Skript startet das Spiel.&lt;/p&gt;
+&lt;p style="text-align: center;"&gt;&lt;img src="/assets/bootableusb/run-tsc-start-script.png" width="100%" height="auto" alt="TSC-Startskript ausführen" /&gt;&lt;/p&gt;
+&lt;h2 id="mainmenu"&gt;13. Hauptmenü&lt;/h2&gt;&lt;p&gt;Bewege dich mit der Maus oder den Pfeiltasten durch das Menü.&lt;/p&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/mainmenu.png" width="100%" height="auto" alt="TSC-Hauptmenü" /&gt;&lt;/div&gt;
+&lt;h2 id="gamepadsettings"&gt;14. Gamepad einstellen&lt;/h2&gt;&lt;p&gt;Die Einstellungen findest du im Optionsmenü.&lt;/p&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/gamepad-settings.png" width="100%" height="auto" alt="Gamepad-Einstellungen" /&gt;&lt;/div&gt;
+&lt;h2 id="stoppingtsc"&gt;15. TSC beenden&lt;/h2&gt;&lt;p&gt;Drücke Esc und wähle „Beenden“ mit Maus oder Pfeiltasten und Eingabetaste.&lt;/p&gt;
+&lt;h2 id="shutdownlinux"&gt;16. Linux herunterfahren&lt;/h2&gt;&lt;p&gt;Wähle im Startmenü „Kirjaudu ulos“ (Abmelden) → „Sammuta“ (Herunterfahren).&lt;/p&gt;
+&lt;div class="embed-container"&gt;&lt;img src="/assets/bootableusb/shutdown-sammuta.png" width="100%" height="auto" alt="System herunterfahren" /&gt;&lt;/div&gt;
+&lt;h2 id="backtowindows"&gt;17. Zu Windows zurückkehren&lt;/h2&gt;&lt;p&gt;Wechsle dazu &lt;a href="#uefimode"&gt;vom Legacy-Modus zurück in den UEFI-Modus&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="linuxupdates"&gt;Optional: Linux-Sicherheitsupdates installieren&lt;/h2&gt;
+&lt;p&gt;Öffne LXTerminal im Startmenü unter „Järjestelmätyökalut“ (Systemwerkzeuge). Führe diesen Befehl aus:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;sudo apt update &amp;amp;&amp;amp; sudo apt -y dist-upgrade&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Starte danach neu: Startmenü → „Kirjaudu ulos“ → „Käynnistä uudelleen“ (Neu starten).&lt;/p&gt;
+&lt;p&gt;Um Platz freizugeben, öffne danach erneut LXTerminal und führe die Befehle aus:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;sudo apt clean &amp;amp;&amp;amp; sudo apt autoclean &amp;amp;&amp;amp; sudo apt autoremove
+exit&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id="updatetsc"&gt;Optional: TSC aktualisieren&lt;/h2&gt;
+&lt;p&gt;Öffne LXTerminal und führe die folgenden Befehle nacheinander aus:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;cd /home/peli/repos/Secretchronicles/TSC
+git pull
+./build-and-run.sh
+exit&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id="optional-change-language"&gt;Optional: Sprache wechseln&lt;/h2&gt;
+&lt;p&gt;Das Abbild wurde ursprünglich für einen Freund in Finnland erstellt. Desktop und Tastatur verwenden Finnisch. Du kannst &lt;a href="https://wiki.debian.org/ChangeLanguage"&gt;die Sprache ändern&lt;/a&gt;. Auch TSC startet auf Finnisch. Die Einstellung „Kieli“ findest du in den Spieloptionen.&lt;/p&gt;
+&lt;h2 id="optional-enlarge-disk-space"&gt;Optional: Speicherplatz vergrößern&lt;/h2&gt;
+&lt;p&gt;Das Abbild enthält eine 7,5 GB große btrfs-Systempartition und 0,5 GB Auslagerungsspeicher. Wenn du es auf einen größeren USB-Stick schreibst, kannst du etwa mit GParted in einem in VirtualBox gestarteten Puppy Linux und angeschlossenem Stick die Auslagerungs- und erweiterte Partition entfernen, die Systempartition vergrößern und die erweiterte Partition samt Auslagerungsspeicher neu anlegen. Übernimm die neue UUID der Auslagerungspartition aus GParted als Administrator in &lt;code&gt;/etc/fstab&lt;/code&gt; der Systempartition. Hänge den Stick anschließend aus und starte davon.&lt;/p&gt;
+&lt;p&gt;Es gibt auch einen &lt;a href="https://github.com/maharmstone/btrfs"&gt;experimentellen btrfs-Treiber für Windows&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="development-adding-changes-to-usb-image-file"&gt;Entwicklung: USB-Abbild bearbeiten&lt;/h2&gt;
+&lt;p&gt;Zum Entwickeln lässt sich das Linux-Abbild in VirtualBox verwenden. Zum Spielen ist VirtualBox zu langsam. Entpacke das Archiv mit &lt;code&gt;unar&lt;/code&gt;:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;sudo apt install unar zip unzip p7zip-full xmount
+unar tsc-usb-*.img.gz&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;xmount stellt die IMG-Datei als VDI bereit und schreibt Änderungen in eine separate Cachedatei. Installiere in VirtualBox über Datei → Einstellungen → Erweiterungen das Erweiterungspaket von &lt;a href="https://virtualbox.org"&gt;virtualbox.org&lt;/a&gt;. Richte eine 64-Bit-VM für Debian 9 mit mindestens 2 GB RAM ein und verwende die VDI-Datei unter &lt;code&gt;/mnt&lt;/code&gt; als Festplatte.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;sudo xmount --in raw ./tsc-usb-2018-06-16.img --out vdi --cache ./disk.cache /mnt&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Zum Zurückschreiben der Änderungen in ein neues Archiv brauchst du ein zweites VDI-Abbild zum Starten der VM:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;sudo mkdir /mnt2
+sudo xmount --in raw ./tsc-usb-2018-06-16.img --out vdi --cache ./disk2.cache /mnt2&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Erstelle eine zweite 64-Bit-VM für Debian 9 mit mindestens 2 GB RAM. Binde am SATA-Controller zuerst die VDI unter &lt;code&gt;/mnt2&lt;/code&gt;, dann ein leeres CD-ROM-Laufwerk und danach die geänderte VDI unter &lt;code&gt;/mnt&lt;/code&gt; ein. Richte einen automatisch eingebundenen gemeinsamen Ordner ein und starte die VM. Öffne den Dateimanager („Tiedostonhallinta“) im Startmenü unter „Järjestelmätyökalut“. Prüfe, welches Gerät der geänderten Partition entspricht. Installiere über das VirtualBox-Menü die Gasterweiterungen und hänge die geänderte Partition aus. Prüfe in LXTerminal mit &lt;code&gt;df -h&lt;/code&gt;, wo der gemeinsame Ordner eingebunden ist.&lt;/p&gt;
+&lt;p&gt;Erstelle dann das komprimierte Abbild. Ersetze &lt;code&gt;/dev/sdb&lt;/code&gt; durch das zuvor ermittelte Gerät und verwende den Pfad zum gemeinsamen Ordner:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;sudo dd if=/dev/sdb conv=sync,noerror status=progress | gzip -c &amp;gt; /YOUR-SHARED-FOLDER/tsc-usb-YEAR-MONTH-DATE.img.gz&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2017/12/10/virtualbox-appliance-available/" />
+    <title>Virtuelle Maschine für VirtualBox verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2017/12/10/virtualbox-appliance-available/</id>
+    <updated>2017-12-10T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;p&gt;xet7 hat heute, am 10. Dezember 2017, eine virtuelle Maschine mit TSC für VirtualBox veröffentlicht. Enthalten sind &lt;a href="https://system76.com/pop"&gt;Pop!_OS&lt;/a&gt; (64-Bit-Linux) und die TSC-Alpha-Version 2.1.0-dev aus dem Entwicklungszweig &lt;code&gt;devel&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/download/"&gt;Download&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2017/10/26/infrastructure/" />
+    <title>Update der Server-Infrastruktur</title>
+    <id>https://secretchronicles.org/de/news/2017/10/26/infrastructure/</id>
+    <updated>2017-10-26T00:00:00Z</updated>
+    <author>
+      <name>Quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Dieser Artikel enthält wichtige Informationen für Nutzer der Mailinglisten und des Forums. Bitte lies ihn aufmerksam.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Am Sonntag, dem 15. Oktober 2017, fiel im Rechenzentrum unseres Sponsors der Strom aus. Dabei wurde die SQL-Datenbank unseres Hauptservers &lt;code&gt;alexandria&lt;/code&gt; beschädigt. Dank der Datensicherung konnten wir alle wichtigen Daten bis auf die jüngsten Beiträge im Chessboard-Forum wiederherstellen.&lt;/p&gt;
+&lt;p&gt;Wir nutzten den Ausfall, um das veraltete Debian 7 auf Debian 9 zu aktualisieren. Die Umstellung ist abgeschlossen. Wir bedauern die Unannehmlichkeiten, insbesondere den vorübergehenden Ausfall von Forum und Mailinglisten. Der frühere Projektleiter Quintus (Marvin) möchte wieder Zeit in die Neuentwicklung von TSC für Version 3.0.0 investieren. Damit er sich darauf konzentrieren kann, haben wir die Chessboard-Instanz auf forum.secretchronicles.org abgeschaltet. &lt;a href="https://github.com/Quintus/chessboard"&gt;Chessboard stammt von Quintus selbst&lt;/a&gt; und hätte bei Sicherheitsproblemen weiterhin Änderungen am Code erfordert.&lt;/p&gt;
+&lt;p&gt;Die bisherigen Beiträge auf &lt;a href="https://secretchronicles.org/de/community"&gt;forum.secretchronicles.org&lt;/a&gt; bleiben als statische HTML-Kopie verfügbar, die mit &lt;a href="http://www.httrack.com/"&gt;HTTrack&lt;/a&gt; erstellt wurde und keine aktive Wartung erfordert. Die Anmeldung auf der archivierten Website ist nicht mehr möglich. &lt;em&gt;Alle Benutzerkonten dort wurden aufgehoben.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Chessboard war die Weboberfläche für die Mailinglisten tsc-users@lists.secretchronicles.org und tsc-devel@lists.secretchronicles.org. Die Listen liefen mit &lt;a href="http://mlmmj.org/"&gt;mlmmj&lt;/a&gt;, das keine Weboberfläche hatte. Inzwischen hat &lt;a href="http://list.org/"&gt;GNU Mailman&lt;/a&gt; seine bisherige Oberfläche Pipermail durch das moderne HyperKitty ersetzt. Daher sind die Mailinglisten von mlmmj zu Mailman umgezogen. Bei der Umstellung wurden wie im Forum auch &lt;em&gt;alle Abonnements von tsc-devel und tsc-users aufgehoben&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Die zentrale Anlaufstelle ist jetzt &lt;a href="https://secretchronicles.org/de/community"&gt;lists.secretchronicles.org&lt;/a&gt;. Über die moderne HyperKitty-Oberfläche kannst du ohne E-Mail an Diskussionen teilnehmen. Wenn du E-Mail bevorzugst, kannst du eine Liste abonnieren. Beides lässt sich kombinieren. Registriere dich dafür zuerst für die Weboberfläche und abonniere anschließend die Liste.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Wenn du weiter an der TSC-Community teilnehmen möchtest,&lt;/strong&gt; besuche &lt;a href="https://secretchronicles.org/de/community"&gt;lists.secretchronicles.org&lt;/a&gt; und &lt;strong&gt;abonniere die gewünschten Listen per E-Mail oder erstelle ein Konto für die Weboberfläche.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Da die Infrastruktur neu eingerichtet wurde, können Fehler auftreten. Melde sie am besten auf tsc-users, per E-Mail oder über HyperKitty.&lt;/p&gt;
+&lt;p&gt;Auch unser IRC-Bot &lt;a href="https://github.com/Secretchronicles/furbot"&gt;furbot&lt;/a&gt; wurde aktualisiert. Die neuen Chatprotokolle auf &lt;a href="https://secretchronicles.org/de/community"&gt;chatlogs.secretchronicles.org&lt;/a&gt; sind besser lesbar. Alte Protokolle blieben unverändert. Der Fehler, durch den furbot nach einer IRC-Unterbrechung mehrere Nachrichten wiederholte, wurde behoben.&lt;/p&gt;
+&lt;p&gt;Der Umzug des Ticketsystems nach &lt;code&gt;alexandria&lt;/code&gt; ist aus Zeitgründen aufgeschoben. Die Umstellung auf Mailman, die Abschaltung von Chessboard und das Betriebssystem-Upgrade haben viel Zeit gekostet. Der Umzug bleibt geplant.&lt;/p&gt;
+&lt;p&gt;Vielen Dank an Lauri (xet7) für das Betriebssystem-Upgrade, an Quintus für den Umzug von Chessboard und mlmmj zu Mailman und an &lt;a href="http://first-root.com/"&gt;First-Root UG&lt;/a&gt; für die weitere Unterstützung mit dem Server &lt;code&gt;alexandria&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Marvin (Quintus)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2017/07/10/new-main-and-assistant-leaders/" />
+    <title>Neue Projektleitung und Stellvertretung</title>
+    <id>https://secretchronicles.org/de/news/2017/07/10/new-main-and-assistant-leaders/</id>
+    <updated>2017-07-10T00:00:00Z</updated>
+    <author>
+      <name>Sydney</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hallo zusammen,&lt;br /&gt;ich wünsche euch eine schöne Jahresmitte.&lt;/p&gt;
+&lt;p&gt;Wir bedauern, dass &lt;a href="https://secretchronicles.org/de/community"&gt;Quintus&lt;/a&gt; und &lt;a href="https://secretchronicles.org/de/community"&gt;Datahead&lt;/a&gt; in den vergangenen Monaten aus Zeitgründen von ihren Leitungsaufgaben zurückgetreten sind. Vielen Dank für alles, was ihr geleistet habt. Wir hoffen, dass ihr wiederkommt, sobald es euch möglich ist!&lt;/p&gt;
+&lt;p&gt;Zwei neue Projektleiter haben sich gemeldet. Unser bisheriger und weiterhin aktiver Serveradministrator xet7 übernimmt die Projektleitung. Für die Stellvertretung haben wir das gesamte Team per E-Mail gefragt. KirbyFan64sos hat sich dafür gemeldet.&lt;/p&gt;
+&lt;p&gt;Danke, dass ihr beide diese Aufgaben freiwillig übernehmt. Wir wissen euren Einsatz zu schätzen und freuen uns auf die weitere Entwicklung des Projekts.&lt;/p&gt;
+&lt;p&gt;Einen schönen Sommer!&lt;/p&gt;
+&lt;p&gt;Sydney (sydney_untangle)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2016/12/23/new-domain/" />
+    <title>Neue Domain</title>
+    <id>https://secretchronicles.org/de/news/2016/12/23/new-domain/</id>
+    <updated>2016-12-23T00:00:00Z</updated>
+    <author>
+      <name>Sydney</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hallo zusammen, ich wünsche euch schöne Feiertage!&lt;/p&gt;
+&lt;p&gt;Im Namen des Secretchronicles-Teams freue ich mich, den Kauf der Domain secretchronicles.org bekannt zu geben. Die Umstellung ist weitgehend abgeschlossen. Die bisherige Domain secretchronicles.de behalten wir noch eine Weile. Dank xet7 leitet sie bereits auf die neue Domain um.&lt;/p&gt;
+&lt;p&gt;Im Zuge der Umstellung haben wir HTTPS für die Website und alle ihre Inhalte aktiviert.&lt;/p&gt;
+&lt;p&gt;Wenn du per E-Mail an das Forum oder die Mailingliste schreibst, aktualisiere bitte dein Adressbuch von &lt;code&gt;secretchronicles.de&lt;/code&gt; auf &lt;code&gt;secretchronicles.org&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Bei Problemen erreichst du uns über die auf der &lt;a href="https://secretchronicles.org/de/community/"&gt;Community-Seite&lt;/a&gt; genannten Wege.&lt;/p&gt;
+&lt;p&gt;Schöne Feiertage!&lt;/p&gt;
+&lt;p&gt;Sydney (sydney_untangle)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2016/11/06/upcoming-infra-upgrades/" />
+    <title>Bevorstehende Infrastruktur-Updates</title>
+    <id>https://secretchronicles.org/de/news/2016/11/06/upcoming-infra-upgrades/</id>
+    <updated>2016-11-06T00:00:00Z</updated>
+    <author>
+      <name>xet7</name>
+    </author>
+    <content type="html">
+&lt;h2 id="upgrades"&gt;Geplante Aktualisierungen&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Redmine für Fehlermeldungen und Git-Repositorys&lt;/li&gt;&lt;li&gt;Zentrale Anmeldung&lt;/li&gt;&lt;li&gt;TLS-Zertifikate von Let’s Encrypt&lt;/li&gt;&lt;li&gt;Automatisierte Neuinstallation mit Konfigurationsverwaltung&lt;/li&gt;&lt;li&gt;Prozessüberwachung&lt;/li&gt;&lt;li&gt;Automatische Aktualisierungen&lt;/li&gt;&lt;li&gt;Aktualisierung oder Wechsel der Distribution&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="could-change"&gt;Mögliche Änderungen&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Backup-Software&lt;/li&gt;&lt;li&gt;Software zum Senden und Empfangen von Nachrichten für die Mailingliste&lt;/li&gt;&lt;/ul&gt;
+&lt;h2 id="stays-same"&gt;Unverändert&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Chessboard-Forum&lt;/li&gt;&lt;/ul&gt;
+&lt;h2 id="no-eta"&gt;Termin offen&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;xet7 führt die Arbeiten durch, sobald er Zeit dafür hat.&lt;/li&gt;&lt;li&gt;Wir halten die Ausfallzeiten möglichst kurz.&lt;/li&gt;&lt;li&gt;Die Pläne können bei Bedarf angepasst werden.&lt;/li&gt;&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2016/08/18/2/" />
+    <title>Kompilierprobleme bei 2.0.0 unter Linux</title>
+    <id>https://secretchronicles.org/de/news/2016/08/18/2/</id>
+    <updated>2016-08-18T00:00:00Z</updated>
+    <author>
+      <name>Sydney</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Viele haben uns gemeldet, dass sich das Quellarchiv von Version 2.0.0 auf neueren Distributionen und auf Systemen, deren Software mit &lt;code&gt;-std=c++11&lt;/code&gt; kompiliert wurde, nicht korrekt bauen lässt. Version 2.0.0 erschien kurz vor der Umstellung vieler Distributionen.&lt;/p&gt;
+&lt;p&gt;Beim Kompilieren mit CEGUI 0.7.9 kam es außerdem zu &lt;a href="https://github.com/Secretchronicles/TSC/issues/500"&gt;einem schwarzen Bildschirm beim Spielstart (#500)&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Diese und weitere Fehler sind im Entwicklungszweig behoben. Auch die daraus erstellten &lt;a href="https://secretchronicles.org/de/news/2016/08/17/alpha-builds-available/"&gt;Alpha-Builds&lt;/a&gt; enthalten die Korrekturen. Teste das Spiel gern und melde uns weitere Probleme.&lt;/p&gt;
+&lt;p&gt;Sydney (sydney_untangle)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2016/08/17/alpha-builds-available/" />
+    <title>Alpha-Builds verfügbar</title>
+    <id>https://secretchronicles.org/de/news/2016/08/17/alpha-builds-available/</id>
+    <updated>2016-08-17T00:00:00Z</updated>
+    <author>
+      <name>Sydney</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Im vergangenen Jahr hat Muammar aus dem Debian-Paketteam viel Arbeit in die Kompilierung von TSC für Debian gesteckt. Dank seiner Arbeit und einiger Änderungen an den Abhängigkeiten von TSC gibt es nun funktionierende .deb-Pakete. Damit lässt sich TSC unter Debian und darauf basierenden Systemen installieren, ohne es selbst zu kompilieren.&lt;/p&gt;
+&lt;p&gt;Die .deb-Pakete findest du auf der &lt;a href="https://secretchronicles.org/de/download"&gt;Downloadseite&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Die Pakete werden direkt aus unserem Entwicklungszweig &lt;code&gt;devel&lt;/code&gt; erstellt. Die Builds können Fehler enthalten und funktionieren möglicherweise nicht überall.&lt;/p&gt;
+&lt;p&gt;Die Installation ist normalerweise mit &lt;code&gt;dpkg -i "paketname"&lt;/code&gt; möglich. Weitere Hinweise stehen im Handbuch von dpkg. Die Pakete sollten auch unter Ubuntu und seinen Ablegern laufen, dafür können wir jedoch keine Garantie geben.&lt;/p&gt;
+&lt;p&gt;Außerdem freuen wir uns, dass TSC jetzt in den Paketquellen von Debian Unstable enthalten ist.&lt;/p&gt;
+&lt;p&gt;Bitte melde Fehler im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; oder auf &lt;a href="https://github.com/Secretchronicles/TSC/issues"&gt;GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Viel Spaß!&lt;/p&gt;
+&lt;p&gt;Sydney (sydney_untangle)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2016/04/10/results-of-the-2nd-gd/" />
+    <title>Ergebnisse der zweiten allgemeinen Besprechung</title>
+    <id>https://secretchronicles.org/de/news/2016/04/10/results-of-the-2nd-gd/</id>
+    <updated>2016-04-10T00:00:00Z</updated>
+    <author>
+      <name>Quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Gestern traf sich ein Großteil des TSC-Entwicklungsteams im IRC zur zweiten allgemeinen Besprechung (&lt;a href="https://secretchronicles.org/de/community"&gt;ursprüngliche Tagesordnung&lt;/a&gt;). Dieser Artikel fasst zusammen, was besprochen und beschlossen wurde und welche Fragen offen sind.&lt;/p&gt;
+&lt;p&gt;Den genauen Verlauf kannst du im &lt;a href="https://secretchronicles.org/de/community"&gt;vollständigen Chatprotokoll&lt;/a&gt; nachlesen.&lt;/p&gt;
+&lt;h2 id="voting-rules-changes"&gt;Änderung der Abstimmungsordnung&lt;/h2&gt;
+&lt;p&gt;Das Team stimmte über folgenden Änderungsvorschlag ab:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;Art. 1
+
+§ 2 Abs. 2 wird geändert: „Für die Aufnahme einer neuen Person
+in das Team müssen zwei Drittel der abstimmenden Teammitglieder
+zustimmen.“
+
+§ 3 Abs. 1 Nr. 3 Satz 2 wird geändert: „Dafür ist eine
+Zweidrittelmehrheit der Abstimmenden erforderlich. Das Mitglied,
+über dessen Ausschluss abgestimmt wird, darf nicht mitstimmen.“
+
+In § 20 werden die Wörter „der Teammitglieder“ durch „aller
+bestehenden Teammitglieder“ ersetzt.
+
+Art. 2
+
+Nach § 5 wird folgender § 5a eingefügt:
+
+§ 5a Ankündigung von IRC-Abstimmungen
+
+(1) Bei Abstimmungen im IRC genügt es abweichend von § 5 Abs. 2
+Nr. 3, vor der Stimmabgabe alle Wahlmöglichkeiten im IRC
+anzukündigen.
+
+(2) Sind mindestens drei Teammitglieder im IRC anwesend und aktiv,
+kann die zweiwöchige Vorbereitungsfrist entfallen. Alle aktiven
+Teammitglieder im Kanal müssen dem zustimmen.
+
+(3) Jedes Teammitglied kann innerhalb von zwei Wochen nach
+Bekanntgabe des Ergebnisses eine Abstimmung nach Abs. 2 bei der
+Projektleitung anfechten. Wird sie angefochten, gilt sie als
+gescheitert (§ 12).
+
+Art. 3
+
+Die Änderungen treten unmittelbar nach Bekanntgabe des Ergebnisses
+der Abstimmung über ihre Annahme in Kraft. Auf laufende Abstimmungen
+wird ab diesem Zeitpunkt die neue Fassung angewendet.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Von acht stimmberechtigten Teammitgliedern stimmten sieben ab. Alle sieben waren dafür. Die erforderliche Zweidrittelmehrheit wurde erreicht, und die Änderungen sind damit in Kraft.&lt;/p&gt;
+&lt;p&gt;Die neue Fassung der Abstimmungsordnung ist im &lt;a href="https://github.com/Secretchronicles/documents/raw/master/votingrules/votingrules-2016-04-09.pdf"&gt;Dokumenten-Repository&lt;/a&gt; verfügbar.&lt;/p&gt;
+&lt;h2 id="team-additions"&gt;Neue Teammitglieder&lt;/h2&gt;
+&lt;p&gt;Nach den neuen Regeln stimmte das Team über die Aufnahme von kirbyfan und skarfester ab. &lt;a href="https://github.com/Secretchronicles/documents/blob/master/votes/004.md"&gt;Beide&lt;/a&gt; &lt;a href="https://github.com/Secretchronicles/documents/blob/master/votes/005.md"&gt;Abstimmungen&lt;/a&gt; waren erfolgreich. Beide müssen noch ihre Mitgliedschaft auf GitHub annehmen.&lt;/p&gt;
+&lt;h2 id="bugtracker-software"&gt;Software für Fehlermeldungen&lt;/h2&gt;
+&lt;p&gt;Nach &lt;a href="https://secretchronicles.org/de/community"&gt;längerer Diskussion&lt;/a&gt; einigte sich das Team auf &lt;a href="https://www.redmine.org/"&gt;Redmine&lt;/a&gt; als künftigen Bugtracker. Nützlich sind etwa die als Metadaten hinterlegten Abhängigkeiten zwischen Aufgaben und die Übersicht in übergeordneten Tickets. Redmine ist in Ruby geschrieben, das viele von uns gern verwenden. Daher können wir die Software bei Bedarf selbst anpassen.&lt;/p&gt;
+&lt;h2 id="translation-software"&gt;Übersetzungssoftware&lt;/h2&gt;
+&lt;p&gt;Dieses wiederkehrende Thema sollte auf der Besprechung endgültig geklärt werden. Beide Abstimmungen endeten jedoch unentschieden. Nach § 12 der Abstimmungsordnung gilt eine solche Abstimmung als gescheitert und kann wiederholt werden.&lt;/p&gt;
+&lt;p&gt;Das &lt;a href="https://secretchronicles.org/de/community"&gt;Chatprotokoll&lt;/a&gt; zeigt den Verlauf. Vermutlich war die Beteiligung zu gering: Nur fünf Teammitglieder (62,5 Prozent) nahmen teil, eines davon enthielt sich. Wir wollen die Abstimmung auf der Mailingliste wiederholen.&lt;/p&gt;
+&lt;h2 id="audience-story-et-al"&gt;Zielgruppe, Handlung und weitere Themen&lt;/h2&gt;
+&lt;p&gt;Auch über Zielgruppe und Grundsätze der Handlung konnte noch nicht entschieden werden. Bugsbane, der leitende Künstler des Projekts, konnte nicht teilnehmen und war per E-Mail nicht erreichbar. Er soll bei dieser Entscheidung mitreden. Die bisherigen Überlegungen stehen im &lt;a href="https://secretchronicles.org/de/community"&gt;Chatprotokoll&lt;/a&gt;. Zu den Themen waren bereits mehrere Dokumente eingereicht worden. Da die Entscheidung vertagt wurde, bleiben diese Unterlagen für die weitere Arbeit relevant:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/16-001.pdf"&gt;Dok. 16/1: Inoffizieller Handlungsentwurf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/16-002.pdf"&gt;Dok. 16/2: Grundsätze und Entscheidungen zur Handlung von The Secret Chronicles of Dr. M.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/16-003.pdf"&gt;Dok. 16/3: Handlungsentwurf für The Secret Chronicles of Dr. M., Version 2&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/16-004.pdf"&gt;Dok. 16/4: Vorschlag für eine TSC-Handlung&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/16-006.pdf"&gt;Dok. 16/6: Beiträge zu den Besprechungsthemen&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Die Tagesordnungspunkte 6 bis 10 wurden daher verschoben.&lt;/p&gt;
+&lt;h2 id="life-energy-system"&gt;Lebensenergie&lt;/h2&gt;
+&lt;p&gt;Über Lebensenergie und ihre Rolle im Spielverlauf wurde &lt;a href="https://secretchronicles.org/de/community"&gt;mit mehr Erfolg diskutiert&lt;/a&gt;. kirbyfan und Luiji, die den ersten Teil verpasst hatten und zu diesem Punkt dazukamen, trugen ihre Überlegungen bei.&lt;/p&gt;
+&lt;p&gt;Das Team einigte sich darauf, das bisherige System aus ein oder zwei Treffern, Leben, Spielständen und Spielende durch ein System im Stil von Rayman zu ersetzen. Die Spielfigur erhält eine bestimmte Zahl an Lebenspunkten (LP). Leveldesigner verteilen Kontrollpunkte in den Leveln. Bei null LP geht es am letzten erreichten Kontrollpunkt weiter. Manuelles Speichern, einzelne Leben und ein endgültiges Spielende entfallen. Dadurch kann man nicht mehr durch wiederholte Sprünge auf Army unbegrenzt Punkte zum Speichern sammeln, und es gibt keine widersprüchlichen Möglichkeiten zum Wiederherstellen des Spielfortschritts.&lt;/p&gt;
+&lt;p&gt;Extras sollen beim ersten Treffer erhalten bleiben. Wann sie stattdessen verloren gehen, wurde noch nicht entschieden.&lt;/p&gt;
+&lt;p&gt;Das System bietet einen Mittelweg zwischen dem Verzicht auf tödliche Abgründe und frustrierenden Sprungpassagen mit zu vielen Abgründen. Abgründe können bleiben: Sie setzen die LP auf null und bringen die Figur zum letzten Kontrollpunkt zurück. Gesonderte Wiedereinstiegspunkte an Abgründen sind damit nicht mehr nötig.&lt;/p&gt;
+&lt;h2 id="cegui-vs-sfgui"&gt;CEGUI oder SFGUI&lt;/h2&gt;
+&lt;p&gt;Beim letzten Tagesordnungspunkt &lt;a href="https://secretchronicles.org/de/community"&gt;entschied sich das Team&lt;/a&gt; für CEGUI. Quintus hatte bereits viel Arbeit in die Portierung investiert. SFGUI wird noch stark weiterentwickelt. Für das Spiel brauchen wir eine stabile Schnittstelle.&lt;/p&gt;
+&lt;h2 id="conclusion"&gt;Fazit&lt;/h2&gt;
+&lt;p&gt;Wieder kam der größte Teil des TSC-Teams im IRC zusammen. So konnten wir mit Leuten sprechen, die sonst hauptsächlich im Tracker oder Forum aktiv sind. Das Team wuchs um zwei Mitglieder und entschied sich für Redmine. Die Handlung blieb offen. Für die Spielfigur wurde ein Lebensenergiesystem nach dem Vorbild von Rayman beschlossen, ohne einzelne Leben, endgültiges Spielende oder manuelles Speichern.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2016/03/05/second-general-discussion/" />
+    <title>Ankündigung der zweiten allgemeinen TSC-Besprechung</title>
+    <id>https://secretchronicles.org/de/news/2016/03/05/second-general-discussion/</id>
+    <updated>2016-03-05T00:00:00Z</updated>
+    <author>
+      <name>Sydney D (sydney_untangle)</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hallo zusammen,&lt;br /&gt;wir bereiten unsere zweite allgemeine Besprechung vor. Nach bisheriger Absprache soll sie am 9. April im IRC stattfinden. Der Termin steht jedoch noch zur Diskussion.&lt;/p&gt;
+&lt;p&gt;Bisher wurden diese Themen vorgeschlagen:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Publikum und Zielalter&lt;/li&gt;
+&lt;li&gt;Tiefe der Spielhandlung&lt;/li&gt;
+&lt;li&gt;Themen des Spiels&lt;/li&gt;
+&lt;li&gt;Wie niedlich das Spiel sein soll&lt;/li&gt;
+&lt;li&gt;Erzählweise, Szenen und Handlungstexte&lt;/li&gt;
+&lt;li&gt;Beiträge zur Handlung&lt;/li&gt;
+&lt;li&gt;Übersetzungsportale&lt;/li&gt;
+&lt;li&gt;Software für Fehlermeldungen&lt;/li&gt;
+&lt;li&gt;Ein System für Lebensenergie&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Die Liste ist ein Ausgangspunkt und kann ergänzt werden. Wende dich über IRC, die Mailingliste oder das Forum an uns, wenn du Einwände oder Vorschläge hast.&lt;/p&gt;
+&lt;p&gt;Wir freuen uns auf viele Teilnehmerinnen und Teilnehmer. Wenn du Zeit hast, komm dazu! Verschiedene Sichtweisen helfen uns meistens weiter.&lt;/p&gt;
+&lt;p&gt;Hier sind zwei passende Diskussionen im Forum oder auf der Mailingliste:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/community"&gt;Terminfindung für die Besprechung&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/community"&gt;Tagesordnung der zweiten allgemeinen Besprechung&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Das müsste alles sein. Bei Fragen kannst du dich gerne an uns wenden.&lt;/p&gt;
+&lt;p&gt;Hab einen schönen Tag!&lt;/p&gt;
+&lt;p&gt;Sydney (&lt;em&gt;sydney_untangle&lt;/em&gt;)&lt;br /&gt;Im Namen des TSC-Teams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2015/10/13/corrupt-win32-installer-on-ftp/" />
+    <title>Beschädigtes Win32-Installationsprogramm auf dem FTP-Server</title>
+    <id>https://secretchronicles.org/de/news/2015/10/13/corrupt-win32-installer-on-ftp/</id>
+    <updated>2015-10-13T00:00:00Z</updated>
+    <author>
+      <name>Marvin Gülker (Quintus)</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Einige Nutzer haben unter Windows beobachtet, dass das Spiel abstürzte, wenn das erste Level der ersten Welt über die Weltkarte geladen wurde. Beim direkten Start über das Levelmenü trat der Absturz nicht auf. Nach Meldungen &lt;a href="https://secretchronicles.org/de/community"&gt;im Forum&lt;/a&gt; und &lt;a href="https://github.com/Secretchronicles/TSC/issues/452"&gt;im Bugtracker&lt;/a&gt; habe ich den Fehler auf eine beschädigte Datei auf unserem FTP-Server zurückgeführt. Ein neu erstelltes Installationsprogramm aus demselben Quellcode für 2.0.0 zeigte den Fehler nicht mehr. Die Datei wurde vermutlich beim Kopieren zwischen meinen Rechnern oder beim Hochladen auf Alexandria beschädigt. Die genaue Ursache werden wir wohl nie erfahren.&lt;/p&gt;
+&lt;p&gt;Auf dem FTP-Server liegt jetzt ein neues Win32-Installationsprogramm als Ersatz. Wer TSC 2.0.0 zwischen dem 17. August und dem 13. Oktober 2015 heruntergeladen und installiert hat, sollte diese Version deinstallieren, &lt;a href="https://secretchronicles.org/de/download"&gt;das neue Installationsprogramm herunterladen&lt;/a&gt; und erneut installieren. Die Downloadseite enthält die aktualisierten Links und MD5- und SHA256-Prüfsummen. Die alte Datei bleibt zur Untersuchung unter &lt;code&gt;tsc-2.0.0-win32.defunct.exe&lt;/code&gt; auf dem FTP-Server. Sie ist nicht verlinkt und sollte nicht verwendet werden.&lt;/p&gt;
+&lt;p&gt;Wir bedauern die Unannehmlichkeiten und danken den Nutzern für ihre Fehlermeldungen. Da alle Entwickler Linux verwenden, wäre uns die beschädigte Datei ohne diese Hinweise wahrscheinlich nicht aufgefallen.&lt;/p&gt;
+&lt;p&gt;Marvin Gülker (&lt;em&gt;Quintus&lt;/em&gt;)&lt;br /&gt;Im Namen des TSC-Entwicklungsteams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2015/08/17/2/" />
+    <title>TSC 2.0.0 veröffentlicht</title>
+    <id>https://secretchronicles.org/de/news/2015/08/17/2/</id>
+    <updated>2015-08-17T00:00:00Z</updated>
+    <author>
+      <name>Quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Das TSC-Entwicklungsteam freut sich: Genau sechs Jahre nach SMC 1.9 und zwei Jahre nachdem ich, Marvin Gülker alias &lt;em&gt;Quintus&lt;/em&gt;, das Spiel als TSC abgespalten habe, erscheint nach Monaten der Entwicklung und mehreren Rückschlägen heute die stabile Version 2.0.0. Während ich dies schreibe, werden das Quellarchiv und das Windows-Installationsprogramm auf unseren Server Alexandria geladen. Was hat sich geändert?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Das Spiel enthält eine leistungsfähige Skript-Engine auf Basis von mruby, einer kompakten Implementierung der Programmiersprache Ruby. Damit können Levelautoren fast alles umsetzen, insbesondere Schalter mit beliebigen Wirkungen.&lt;/li&gt;
+&lt;li&gt;Neue Gegner: Larry die Bombe, Pip der Wurm und die Käferkanone.&lt;/li&gt;
+&lt;li&gt;Bewegliche Kisten wurden als dynamische Objekte für Hindernisse ergänzt.&lt;/li&gt;
+&lt;li&gt;Alle von Mario inspirierten Musikstücke und die meisten entsprechenden Grafiken sind entfernt. Insbesondere wurden alle Grafiken der Extras ausgetauscht.&lt;/li&gt;
+&lt;li&gt;Es gibt mehrere neue Musikstücke und Level.&lt;/li&gt;
+&lt;li&gt;Das Spiel enthält jetzt offiziell eine Tutorial-Kampagne.&lt;/li&gt;
+&lt;li&gt;Viele weitere Texte sind übersetzbar. Deutsch und Finnisch sind für alle übersetzbaren Texte vollständig. Manche Texte erscheinen weiterhin auf Englisch, da sie noch nicht übersetzbar sind.&lt;/li&gt;
+&lt;li&gt;Der zehn Jahre alte C++-Code wurde umfassend überarbeitet. Er ist übersichtlicher, und die Windows-Version lässt sich unter Linux ohne Microsofts proprietären Compiler bauen.&lt;/li&gt;
+&lt;li&gt;Die Abhängigkeit von CEGUIs NullRenderer entfällt. Das gesamte Buildsystem verwendet nun CMake. Wenn die benötigte ältere CEGUI-Version nicht installiert ist, wird sie statisch eingebunden. Wir arbeiten an der Aktualisierung der Abhängigkeiten.&lt;/li&gt;
+&lt;li&gt;Weitere Fehlerkorrekturen und kleinere Funktionen stehen im Git-Protokoll.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Vor The Secret Chronicles of Dr. M. war das Projekt Secret Maryo Chronicles (SMC) praktisch zum Erliegen gekommen. Der frühere Hauptentwickler Florian Richter (&lt;em&gt;FluXy&lt;/em&gt;) hatte es ungefähr 2012 aufgegeben. Die einst aktiven Foren leerten sich und wurden von Spam-Bots überrannt. Als ich 2013 einstieg, sahen nur noch wenige hinein. Zunächst wollte ich nur die lange gewünschte Skript-Engine beisteuern. Als ich die erste Version, damals in Lua, veröffentlichte, merkte ich bald, dass sie niemand übernehmen würde, wenn ich sie einfach liegen ließe. Zuvor hatte ich mit dem früheren stellvertretenden SMC-Leiter &lt;em&gt;Luiji&lt;/em&gt; Kontakt aufgenommen. Ihm gilt mein besonderer Dank. Ohne ihn gäbe es TSC heute nicht. Er hat mich, vielleicht ohne es selbst zu merken, davon überzeugt, dass das Spiel eine Zukunft hat. Bis heute hat er mich als stellvertretender Leiter bei vielen Verwaltungsaufgaben unterstützt. Er erinnert sich sicher daran, wie wir uns bei der Arbeit am inzwischen überholten Programm &lt;code&gt;smc-get&lt;/code&gt; kennenlernten.&lt;/p&gt;
+&lt;p&gt;Ich spaltete den SMC-Quellcode auf GitHub ab, ergänzte Funktionen und behob alte Fehler. Meine Berichte in den alten Foren weckten Interesse. Einige frühere Nutzer kehrten zurück und ermutigten mich. Schließlich beschloss ich, meine Rolle als vorläufiger Projektleiter dauerhaft zu übernehmen. Nach mehreren Versuchen, Herrn Richter zu erreichen, erklärten wir TSC offiziell zur Abspaltung von SMC. Die deutsche Firma &lt;a href="http://www.first-root.com"&gt;First Root UG&lt;/a&gt; unterstützte unsere kleine Infrastruktur. So konnten wir diese Website, ein Wiki, ein inzwischen erstaunlich aktives Forum und die Entwickler-Mailingliste einrichten. Vielen Dank für die Unterstützung.&lt;/p&gt;
+&lt;p&gt;Mit mehr Funktionen und mehr Mitwirkenden wurde klar, dass wir SMC zwar gern spielen, aber ein anderes Ziel brauchen. SMC blieb weitgehend ein Mario-Klon mit anderen Grafiken und nur leicht veränderter Spielmechanik und wurde auch so wahrgenommen. In einer &lt;a href="https://github.com/Secretchronicles/TSC/issues/92"&gt;langen, lebhaften Diskussion&lt;/a&gt; beschlossen wir den Namen „The Secret Chronicles of Dr. M.“ und wollten die Anleihen bei Mario aus Grafik und Spielablauf entfernen. Die Arbeit ist noch nicht abgeschlossen, doch in der stabilen Version 2.0.0 sind erste Ergebnisse sichtbar.&lt;/p&gt;
+&lt;p&gt;Fehler und äußere Umstände haben 2.0.0 um etwa ein Jahr gegenüber dem geplanten Termin verzögert. Unsere Zeitplanung war unbefriedigend, und bei den nächsten Veröffentlichungen wollen wir es besser machen. Vor den Downloadlinks möchte ich noch weiteren Menschen danken. Chris Jacobsen (&lt;em&gt;datahead&lt;/em&gt;) hat trotz seines Studiums dauerhaft zur Entwicklung beigetragen. Brian Vanderburg II (&lt;em&gt;simpletoon&lt;/em&gt;) hat nach mir vermutlich den meisten Code beigesteuert. Justin Rissler (&lt;em&gt;DarkAceZ&lt;/em&gt;) hat das Spiel als einer der Ersten getestet. Sydney Dykstra (&lt;em&gt;sydneyjd&lt;/em&gt;) hat bei unzähligen Aufgaben geholfen, von Grafiken über Spieltests bis zur Serververwaltung. &lt;em&gt;Bugsbane&lt;/em&gt; hat wertvolle Grafiken beigesteuert. Arik Burns (&lt;em&gt;aakburns&lt;/em&gt;) und Johan Brod (&lt;em&gt;jobromedia&lt;/em&gt;) haben Musik beigetragen. Lauri Ojansivu (&lt;em&gt;xet7&lt;/em&gt;) hat das Spiel erstmals in eine andere Sprache übersetzt (Finnisch) und diese Website erstellt und gepflegt. Vielen Dank euch und allen weiteren Helferinnen und Helfern, die ich hier nicht einzeln nennen kann.&lt;/p&gt;
+&lt;p&gt;Hier sind die Downloads für die &lt;strong&gt;stabile Version 2.0.0&lt;/strong&gt;. Die Links funktionieren, sobald die Dateien vollständig hochgeladen sind:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Quellcode&lt;/a&gt; (MD5: 54688db473103299d867b0e52c39f51e, &lt;a href="https://secretchronicles.org/de/download"&gt;GPG-Signatur&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Windows-Installationsprogramm&lt;/a&gt; (MD5: e20d66fdf171e0b6d5f065803fcfcd02, &lt;a href="https://secretchronicles.org/de/download"&gt;GPG-Signatur&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Marvin Gülker (&lt;em&gt;Quintus&lt;/em&gt;)&lt;br /&gt;Im Namen des TSC-Entwicklungsteams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2015/07/27/2/" />
+    <title>TSC 2.0.0-rc1 veröffentlicht</title>
+    <id>https://secretchronicles.org/de/news/2015/07/27/2/</id>
+    <updated>2015-07-27T00:00:00Z</updated>
+    <author>
+      <name>Quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Wir freuen uns, den ersten Veröffentlichungskandidaten für die kommende Version 2.0.0 bekannt zu geben: 2.0.0-rc1. Seit Beta 8 gab es nur eine größere Änderung: Fehler &lt;a href="https://github.com/Secretchronicles/TSC/issues/431"&gt;#431&lt;/a&gt; wurde behoben.&lt;/p&gt;
+&lt;p&gt;Die RC-Phase ist der letzte Schritt vor der endgültigen Veröffentlichung. Nach jedem Kandidaten beobachten wir zwei Wochen lang, ob im Bugtracker neue Probleme gemeldet werden. Bei einem wichtigen Fehler beheben wir ihn so schnell wie möglich und veröffentlichen umgehend einen neuen Kandidaten. Dann beginnen die zwei Wochen von vorn.&lt;/p&gt;
+&lt;p&gt;Wenn in dieser Frist keine Fehler gemeldet werden, geben wir die endgültige Version frei.&lt;/p&gt;
+&lt;p&gt;Das ist die letzte Gelegenheit, Fehler zu finden und zu melden. Hilf mit, damit die Veröffentlichung von 2.0.0 gelingt.&lt;/p&gt;
+&lt;p&gt;Downloads:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Quellcode&lt;/a&gt; (MD5: 2642ac8013f10cb4bd53a47241435194, &lt;a href="https://secretchronicles.org/de/download"&gt;GPG-Signatur&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://secretchronicles.org/de/download"&gt;Windows-Installationsprogramm&lt;/a&gt; (MD5: 89e18675d2b44a4388da0210fb35a92d, &lt;a href="https://secretchronicles.org/de/download"&gt;GPG-Signatur&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Marvin Gülker (&lt;em&gt;Quintus&lt;/em&gt;)&lt;br /&gt;Im Namen des TSC-Entwicklungsteams&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2015/03/22/results-of-first-general-discussion/" />
+    <title>Ergebnisse der ersten allgemeinen Besprechung</title>
+    <id>https://secretchronicles.org/de/news/2015/03/22/results-of-first-general-discussion/</id>
+    <updated>2015-03-22T00:00:00Z</updated>
+    <author>
+      <name>Quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Gestern fand die &lt;a href="https://secretchronicles.org/de/news/2015/03/12/first-general-discussion/"&gt;erste allgemeine Besprechung&lt;/a&gt; im IRC statt. Wer nicht teilnehmen konnte, kann im IRC-Protokoll unseres freundlichen &lt;em&gt;furbot&lt;/em&gt; nachlesen:&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://secretchronicles.org/de/community"&gt;Chatprotokolle&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hier sind die Beschlüsse der Besprechung zusammengefasst.&lt;/p&gt;
+&lt;h2 id="voting-process"&gt;Abstimmungsverfahren&lt;/h2&gt;
+&lt;p&gt;Das von &lt;em&gt;Quintus&lt;/em&gt; vorgeschlagene Verfahren wurde mit kleinen Änderungen angenommen. Bei künftigen allgemeinen Besprechungen gehen wir wie folgt vor:&lt;/p&gt;
+&lt;blockquote&gt;&lt;ol&gt;&lt;li&gt;Zuerst suchen wir eine Lösung, der alle zustimmen.&lt;/li&gt;&lt;li&gt;Ist das nicht möglich, stimmen wir ab.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Jedes Mitglied des TSC-Teams kann „Ich stimme für XYZ“ oder „Ich enthalte mich“ schreiben. Das ist eine offene Abstimmung. Wer sein Votum geheim halten möchte, kann eine geheime Abstimmung beantragen. Vor der Abstimmung frage ich, ob das jemand wünscht.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;Alle Mitglieder des TSC-Teams sind stimmberechtigt. Zum Team gehören die Mitglieder der &lt;a href="https://github.com/orgs/Secretchronicles/people"&gt;&lt;em&gt;Secretchronicles&lt;/em&gt;-Organisation auf GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Bei einigen Personen muss die Mitgliedschaft geklärt werden. &lt;em&gt;sauer2&lt;/em&gt; soll ins Team eingeladen werden. Die bisherigen Mitglieder sollen ihre Mitgliedschaft öffentlich machen. Außerdem legen wir fest, nach welcher Zeit inaktive Mitglieder entfernt werden. Vorgeschlagen wurde ein halbes Jahr.&lt;/p&gt;
+&lt;h3 id="tasks"&gt;Aufgaben&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Teammitgliedschaften öffentlich machen&lt;/li&gt;&lt;li&gt;&lt;em&gt;sauer2&lt;/em&gt; einladen&lt;/li&gt;&lt;li&gt;Frist für inaktive Mitglieder festlegen&lt;/li&gt;&lt;/ul&gt;
+&lt;h3 id="decision-result"&gt;Abstimmungsergebnis&lt;/h3&gt;
+&lt;p&gt;Teilnehmende Teammitglieder: 6&lt;br /&gt;Dafür: 6&lt;br /&gt;Dagegen: 0&lt;br /&gt;Enthaltungen: 0&lt;/p&gt;
+&lt;h2 id="turtle-boss-and-moon"&gt;Schildkrötenboss und Mond&lt;/h2&gt;
+&lt;p&gt;Der Schildkrötenboss entfällt in 2.0.0, da es keinen Ersatz gibt. Sydneys Mondkeks ersetzt den bisherigen Mond.&lt;/p&gt;
+&lt;p&gt;Auch jobromedias Musik für Titel und Abspann entfällt in 2.0.0, sofern er uns die Lizenz nicht bestätigt. Übergangsweise wird die Musik &lt;code&gt;hyper_1&lt;/code&gt; wieder aufgenommen.&lt;/p&gt;
+&lt;p&gt;Schildkrötenboss und beide Musikstücke sollen möglichst schon in der 2.x-Reihe wiederkehren.&lt;/p&gt;
+&lt;p&gt;Auf der Weltkarte ersetzt &lt;em&gt;Mountain Trials&lt;/em&gt; das Level mit dem Schildkrötenboss.&lt;/p&gt;
+&lt;p&gt;Der Ersatz der von Mario inspirierten Musik wurde angesprochen, konnte aus Zeitgründen aber nicht mehr besprochen werden. Dafür wird ein neues Ticket angelegt.&lt;/p&gt;
+&lt;h3 id="tasks-1"&gt;Aufgaben&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Ticket zur Überprüfung der von Mario inspirierten Musik in bestehenden Leveln anlegen&lt;/li&gt;&lt;li&gt;Schildkrötenboss-Level ersetzen&lt;/li&gt;&lt;li&gt;Titel- und Abspannmusik ersetzen&lt;/li&gt;&lt;li&gt;Schildkrötenboss entfernen&lt;/li&gt;&lt;li&gt;Mondkeks aufnehmen&lt;/li&gt;&lt;/ul&gt;
+&lt;h3 id="decision-result-1"&gt;Abstimmungsergebnis&lt;/h3&gt;
+&lt;p&gt;Teilnehmende Teammitglieder: 6&lt;br /&gt;Dafür: 6&lt;br /&gt;Dagegen: 0&lt;br /&gt;Enthaltungen: 0&lt;/p&gt;
+&lt;h2 id="x-and-3x-series"&gt;Die Reihen 2.x und 3.x&lt;/h2&gt;
+&lt;p&gt;Dieses Thema wurde lebhaft diskutiert. Überraschenderweise einigten sich alle auf eine Lösung. Die Einzelheiten stehen im IRC-Protokoll. Kurz gefasst:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Der Schildkrötenboss und Ersatzmusik kommen in 2.x, wenn im Tracker entsprechende Vorschläge eingehen.&lt;/li&gt;
+&lt;li&gt;Die 2.x-Reihe soll kurzlebig sein. Kurz vor 3.0.0 wird ein festes Enddatum für 2.x festgelegt. Bis 3.0.0 darf 2.x neue Funktionen erhalten. Änderungen, die die Kompatibilität brechen, werden direkt in 3.x umgesetzt. Beide Reihen werden bis zur möglichst baldigen Veröffentlichung von 3.0.0 parallel entwickelt.&lt;/li&gt;
+&lt;li&gt;Die Lebensdauer von 2.x wird auf ein halbes bis höchstens ein Jahr geschätzt.&lt;/li&gt;
+&lt;li&gt;Nach 3.0.0 erhält 2.x bis zum festgelegten Ende nur noch kritische Fehlerkorrekturen.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="decision-result-2"&gt;Abstimmungsergebnis&lt;/h3&gt;
+&lt;p&gt;Teilnehmende Teammitglieder: 6&lt;br /&gt;Dafür: 6&lt;br /&gt;Dagegen: 0&lt;br /&gt;Enthaltungen: 0&lt;/p&gt;
+&lt;h2 id="release-date"&gt;Veröffentlichungstermin für 2.0.0&lt;/h2&gt;
+&lt;p&gt;Der 26. April 2015 wurde als vorläufiger Termin für die endgültige Version 2.0.0 festgelegt. Wir versuchen, ihn einzuhalten, verschieben ihn bei Bedarf aber etwas. Die offenen Aufgaben für diese Version stehen &lt;a href="https://github.com/Secretchronicles/TSC/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Version+2.0.0%22"&gt;im Tracker&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Teilnehmende Teammitglieder: 6&lt;br /&gt;Dafür: 6&lt;br /&gt;Dagegen: 0&lt;br /&gt;Enthaltungen: 0&lt;/p&gt;
+&lt;h2 id="eyes-hedge-replacement-and-the-story"&gt;Augen, Heckenersatz und Handlung&lt;/h2&gt;
+&lt;p&gt;Die Themen 6 und 7 der Tagesordnung wurden zusammengelegt und später wieder getrennt.&lt;/p&gt;
+&lt;p&gt;Zu Thema 7 gibt es zwei umfangreiche Entwürfe der Handlung, die vor einer Entscheidung gelesen werden müssen. Die Entscheidung wurde daher vertagt.&lt;/p&gt;
+&lt;p&gt;Auch über Augen und Hecken wurde lange und heftig diskutiert. Es gab keinen Konsens, und mit &lt;em&gt;sydney&lt;/em&gt; und &lt;em&gt;Bugsbane&lt;/em&gt; fehlten die beiden Künstler, die das Thema am stärksten betraf. Die Entscheidung über die Anzahl der Augen im Spiel wurde auf unbestimmte Zeit verschoben, bis &lt;em&gt;Bugsbane&lt;/em&gt; wieder dabei ist. Als Zwischenlösung gilt:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;em&gt;sydney&lt;/em&gt;s Ersatzgrafik für Hecken bleibt in 2.0.0.&lt;/li&gt;&lt;li&gt;Die Augen werden aus den Hintergrundgrafiken entfernt.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3 id="tasks-2"&gt;Aufgaben&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Die Handlungsentwürfe von &lt;a href="https://secretchronicles.org/de/community"&gt;datahead&lt;/a&gt; und &lt;a href="http://www.mediafire.com/view/igovgwcf4pizc8b/TSC-DF64.odt"&gt;danfun64&lt;/a&gt; lesen&lt;/li&gt;&lt;li&gt;Augen aus Hintergrundgrafiken entfernen&lt;/li&gt;&lt;/ul&gt;
+&lt;h2 id="level-format"&gt;Levelformat&lt;/h2&gt;
+&lt;p&gt;Thema 8 wurde übersprungen, weil die wichtigsten Punkte bereits bei 2.x und 3.x behandelt wurden. Die Entwicklung von 3.x beginnt mit der Veröffentlichung von 2.0.0 und darf das Levelformat nach Bedarf ändern. Mit 3.0.0 geht 2.x in den Wartungsmodus und wird bald danach eingestellt.&lt;/p&gt;
+&lt;h2 id="and-the-other-topics"&gt;Was ist mit den anderen Themen?&lt;/h2&gt;
+&lt;p&gt;Die Besprechung war auf zwei Stunden veranschlagt. Bis hierher waren schon dreieinhalb Stunden vergangen. Da immer mehr Leute gehen mussten, ließen wir die Themen 9 bis 12 aus. Für Thema 10 brauchen wir außerdem eine Rückmeldung von &lt;em&gt;Luiji&lt;/em&gt;, der nicht teilnehmen konnte.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2015/03/12/first-general-discussion/" />
+    <title>Erste allgemeine Besprechung</title>
+    <id>https://secretchronicles.org/de/news/2015/03/12/first-general-discussion/</id>
+    <updated>2015-03-12T00:00:00Z</updated>
+    <author>
+      <name>Quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Alle sind eingeladen!&lt;/p&gt;
+&lt;p&gt;Heute wurde die erste allgemeine Besprechung des gesamten TSC-Teams offiziell angekündigt. Sie findet am 21. März 2015 um 20:00 Uhr UTC im IRC-Netzwerk Freenode statt. Viele Teammitglieder haben bereits zugesagt. Da wir mehrere wichtige Fragen besprechen und voraussichtlich auch entscheiden, laden wir alle ein, ihre Gedanken beizutragen.&lt;/p&gt;
+&lt;p&gt;Alle Einzelheiten stehen in der &lt;a href="https://secretchronicles.org/de/community"&gt;vollständigen Ankündigung&lt;/a&gt;. Die Ankündigung wird aktualisiert, sobald weitere Themen oder Redebeiträge vorgeschlagen werden.&lt;/p&gt;
+&lt;p&gt;Quintus&lt;br /&gt;TSC-Projektleiter&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2014/10/01/new-name-and-mailinglist/" />
+    <title>Neuer Name und neue Mailingliste</title>
+    <id>https://secretchronicles.org/de/news/2014/10/01/new-name-and-mailinglist/</id>
+    <updated>2014-10-01T00:00:00Z</updated>
+    <author>
+      <name>Quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Heute ist ein großer Tag. Nach wochenlanger Diskussion in &lt;a href="https://github.com/Secretchronicles/TSC/issues/92"&gt;Ticket #92&lt;/a&gt; haben wir uns auf einen Namen geeinigt. Unsere Ziele unterscheiden sich bereits von denen des &lt;a href="http://secretmaryo.org"&gt;SMC-Projekts&lt;/a&gt;, doch das Spiel meldete sich bisher noch unter diesem Namen. Ab heute heißen wir:&lt;/p&gt;
+&lt;h3 id="the-secret-chronicles-of-dr-m"&gt;The Secret Chronicles of Dr. M.&lt;/h3&gt;
+&lt;p&gt;Dr. M., dessen vollständiger Name noch nicht feststeht, wird der Bösewicht einer neuen, düstereren Geschichte. Sie dreht sich voraussichtlich um Bibliotheken und alte Ruinen. Den Entwurf von datahead findest du &lt;a href="https://secretchronicles.org/de/community"&gt;in unserem Wiki&lt;/a&gt;. Wir freuen uns über Beiträge zur Geschichte. Schau im &lt;a href="https://secretchronicles.org/de/community"&gt;Forum&lt;/a&gt; oder im IRC-Kanal &lt;code&gt;#secretchronicles&lt;/code&gt; auf Freenode vorbei.&lt;/p&gt;
+&lt;p&gt;Jetzt, da der Name feststeht, brauchen wir auch ein neues Logo. Das alte SMC-Logo können wir nicht weiterverwenden. Im &lt;a href="https://github.com/Secretchronicles/TSC/issues/203"&gt;Ticket für das neue Logo&lt;/a&gt; sind alle Vorschläge willkommen.&lt;/p&gt;
+&lt;p&gt;Wir brauchen außerdem viele weitere künstlerische Beiträge. Wenn du Grafiken oder Musik erstellen möchtest, kannst du im Bugtracker nach &lt;a href="https://github.com/Secretchronicles/TSC/issues?q=is%3Aopen+is%3Aissue+label%3AGraphics"&gt;Grafik&lt;/a&gt; oder &lt;a href="https://github.com/Secretchronicles/TSC/issues?q=is%3Aopen+is%3Aissue+label%3A%22Music+%26+Sounds%22"&gt;Musik und Sound&lt;/a&gt; filtern. Es gibt viel zu tun. Neue Beiträge gelangen wahrscheinlich schnell ins Spiel, da wir uns von SMC abheben möchten. Besonders wichtig ist das &lt;a href="https://github.com/Secretchronicles/TSC/issues/103"&gt;Ersetzen der von Mario inspirierten Musik&lt;/a&gt;. Bisher gibt es noch nicht genug neue Hintergrundmusik, um die Remixe zu entfernen, ohne für Leveldesigner und Spielende eine große Lücke zu hinterlassen.&lt;/p&gt;
+&lt;p&gt;Parallel zu diesem Artikel erscheint die vierte Betaversion unter dem neuen Namen. Sie wird bald auf der &lt;a href="https://secretchronicles.org/de/download/"&gt;Downloadseite&lt;/a&gt; verfügbar sein. Jeder Test hilft uns, eine stabile Version 2.0.0 zu veröffentlichen.&lt;/p&gt;
+&lt;p&gt;Außerdem haben wir eine Mailingliste für die Entwicklung eingerichtet. Online-Archive gibt es noch nicht, sie sind aber in Arbeit. Du kannst die Liste &lt;code&gt;tsc-devel@lists.secretchronicles.org&lt;/code&gt; abonnieren, indem du eine leere E-Mail mit beliebigem Betreff an &lt;code&gt;tsc-devel+subscribe@lists.secretchronicles.org&lt;/code&gt; schickst. Folge den Anweisungen in der Bestätigungsmail, um die öffentliche Liste zu lesen und dort zu schreiben.&lt;/p&gt;
+&lt;p&gt;Hilf uns, das Spiel weiterzuentwickeln.&lt;/p&gt;
+&lt;p&gt;Viele Grüße&lt;br /&gt;Quintus&lt;/p&gt;
+&lt;h2 id="update-2014-10-02"&gt;Aktualisierung vom 2. Oktober 2014&lt;/h2&gt;
+&lt;p&gt;Die vierte Beta ist erschienen. Bitte &lt;a href="https://secretchronicles.org/de/download/"&gt;lade sie herunter&lt;/a&gt; und teste sie.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <link href="https://secretchronicles.org/de/news/2014/09/13/new-server-and-website/" />
+    <title>Neuer Server und neue Website</title>
+    <id>https://secretchronicles.org/de/news/2014/09/13/new-server-and-website/</id>
+    <updated>2014-09-13T00:00:00Z</updated>
+    <author>
+      <name>Quintus</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Nach langen Diskussionen im IRC und in den alten SMC-Foren haben wir beschlossen, dieses Projekt offiziell vom &lt;a href="http://www.secretmaryo.org"&gt;Secretmaryo-Chronicles-Projekt&lt;/a&gt; abzuspalten. Wir führen es als eigenständiges Projekt mit eigenen Zielen und hoffentlich bald einem eigenen Namen weiter. Auf dieser Website steht derzeit &lt;em&gt;Secretchronicles&lt;/em&gt;. Wie auf der Startseite beschrieben, ist der Name vorläufig und kann sich ändern, da wir das Kürzel „SMC“ ablegen möchten. Du kannst im &lt;a href="https://github.com/Secretchronicles/TSC/issues/92"&gt;Ticket #92&lt;/a&gt; oder im IRC mitdiskutieren. Den Kanal &lt;code&gt;#secretchronicles&lt;/code&gt; auf &lt;code&gt;freenode.net&lt;/code&gt; gibt es bereits seit einiger Zeit.&lt;/p&gt;
+&lt;div class="img-right"&gt;&lt;img src="/assets/news-images/2014-09-13-new-server-and-website_firstroot.png" alt="Logo von First Root" /&gt;&lt;p&gt;First Root unterstützt uns. Vielen Dank!&lt;/p&gt;&lt;/div&gt;
+&lt;p&gt;Wir stellen unsere Infrastruktur um. Die deutsche Firma &lt;a href="http://www.first-root.com"&gt;First Root UG&lt;/a&gt; hat uns freundlicherweise einen kostenlosen virtuellen Server zur Verfügung gestellt. Dafür bedanke ich mich ausdrücklich. Außerdem habe ich die Domain &lt;code&gt;secretchronicles.org&lt;/code&gt; gekauft. So können wir die gesamte Infrastruktur auf einem Server und unter einer Domain bündeln.&lt;/p&gt;
+&lt;p&gt;Die bisher auf meiner privaten Domain &lt;code&gt;quintilianus.eu&lt;/code&gt; verteilten Websites zu Secretchronicles ziehen schrittweise nach &lt;code&gt;secretchronicles.org&lt;/code&gt; um. Auch die Seiten auf meinem privaten Server und meinem Raspberry Pi ziehen auf den neuen Server. Der Umzug dauert eine Weile. In diesem Blog halte ich euch auf dem Laufenden. Bereits umgezogen sind:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Das Skriptforum ist von &lt;code&gt;smc.quintilianus.eu&lt;/code&gt; nach &lt;code&gt;forum.secretchronicles.org&lt;/code&gt; umgezogen.&lt;/li&gt;
+&lt;li&gt;Die Chatprotokolle liegen jetzt auf &lt;code&gt;chatlogs.secretchronicles.org&lt;/code&gt; statt &lt;code&gt;secretmaryo.quintilianus.eu&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Unser hilfsbereiter IRC-Bot &lt;em&gt;furbot&lt;/em&gt; läuft jetzt auf dem neuen Server namens &lt;code&gt;alexandria&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Diese neue Website ist unter &lt;code&gt;secretchronicles.org&lt;/code&gt; erreichbar.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Hilf mit, der Abspaltung Schwung zu geben, damit aus dem alten SMC ein lebendiges Projekt mit neuen Zielen wird. Die Veröffentlichung von 2.0.0 steht bevor. Aktuell ist 2.0.0-beta3. Teste diese Version und gib uns Rückmeldung.&lt;/p&gt;
+&lt;p&gt;Viele Grüße&lt;br /&gt;Quintus&lt;/p&gt;
+</content>
+  </entry>
+</feed>

@@ -25,9 +25,10 @@
 <li><a href="/es/support/">Soporte comercial</a></li>
 <li><button class="language-menu" type="button">Idioma</button>
 <ul>
-<li><a href="/en/news/2015/03/12/first-general-discussion/" hreflang="en" lang="en">English</a></li>
-<li><a aria-current="page" href="/es/news/2015/03/12/first-general-discussion/" hreflang="es" lang="es">Español</a></li>
-<li><a href="/fi/news/2015/03/12/first-general-discussion/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/en/news/2015/03/12/first-general-discussion/" lang="en" hreflang="en">English</a></li>
+<li><a href="/es/news/2015/03/12/first-general-discussion/" lang="es" hreflang="es" aria-current="page">Español</a></li>
+<li><a href="/de/news/2015/03/12/first-general-discussion/" lang="de" hreflang="de">Deutsch</a></li>
+<li><a href="/fi/news/2015/03/12/first-general-discussion/" lang="fi" hreflang="fi">Suomi</a></li>
 </ul>
 </li>
 </ul>
@@ -54,13 +55,13 @@
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toLocaleString('es', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
-<p>Copyright © 2022 El equipo de The Secret Chronicles</p>
+<p>Derechos de autor © 2022 El equipo de The Secret Chronicles</p>
 <p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
 </div>
 </div>

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <title>TSC v2.2.0-beta1 saatavilla | Secretchronicles Blogi</title>
     <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/fi/feed.atom" />
+    <link rel="alternate" type="application/atom+xml" title="Uutissyöte" href="/fi/feed.atom" />
     <meta name="generator" content="nanoc 3.8.0" />
   </head>
   <body>
@@ -26,8 +26,9 @@
   <li><a href="/fi/support">Kaupallinen tuki</a></li>
   <li><button type="button" class="language-menu">Kieli</button>
     <ul>
-      <li><a href="/en/news/2024/10/27/tsc-beta1-available/" lang="en" hreflang="en">English</a></li>
+      <li><a href="/fi/news/2024/10/27/tsc-beta1-available/" lang="en" hreflang="en">English</a></li>
       <li><a href="/es/news/2024/10/27/tsc-beta1-available/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/2024/10/27/tsc-beta1-available/" lang="de" hreflang="de">Deutsch</a></li>
       <li><a href="/fi/news/2024/10/27/tsc-beta1-available/" lang="fi" hreflang="fi" aria-current="page">Suomi</a></li>
     </ul>
   </li>
@@ -85,15 +86,15 @@ TSC tiimin puolesta</p>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'UTC-aika: ' + (new Date()).toLocaleString('fi', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
 
-  <p>Copyright © The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+  <p>Tekijänoikeus © The Secret Chronicles -tiimi</p>
+  <p id="sponsor">Palvelintilasta kiitos <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
 </div>
 
   </div>

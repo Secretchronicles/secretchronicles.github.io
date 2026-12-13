@@ -6,7 +6,7 @@
 	
     <title>The Secret Chronicles of Dr. M. | Uutiset</title>
     <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/fi/feed.atom" />
+    <link rel="alternate" type="application/atom+xml" title="Uutissyöte" href="/fi/feed.atom" />
     <meta name="generator" content="nanoc 3.8.0" />
   </head>
   <body>
@@ -30,6 +30,7 @@
     <ul>
       <li><a href="/en/news/" lang="en" hreflang="en">English</a></li>
       <li><a href="/es/news/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/" lang="de" hreflang="de">Deutsch</a></li>
       <li><a href="/fi/news/" lang="fi" hreflang="fi" aria-current="page">Suomi</a></li>
     </ul>
   </li>
@@ -46,7 +47,7 @@
 </div>
 
 <div class="post-snippet">
-  <h3><a href="/en/news/2024/10/27/tsc-beta1-available/">
+  <h3><a href="/fi/news/2024/10/27/tsc-beta1-available/">
   TSC v2.2.0-beta1 saatavilla</a> <span class="snippet-date">(2024-10-27)</span></h3>
   TSC v2.2.0-beta1 saatavilla. Sisältää uuden CEGUI Quintus:ilta ja uuden espanjankielisen käännöksen LSpadix:ilta.
 </div>
@@ -68,6 +69,11 @@
   TSC .deb paketti Ubuntu 21.04 x64:lle saatavilla
 </div>
 
+
+<div class="post-snippet">
+  <h3><a href="/fi/news/2021/05/26/liberachat/">IRC-kanava siirtyi Libera.chatiin</a> <span class="snippet-date">(2021-05-26)</span></h3>
+  IRC-kanavamme on siirtynyt Freenodesta Libera.chatiin.
+</div>
 
   <div class="post-snippet">
   <h3><a href="/fi/news/2020/11/16/tsc-for-s390x-available/">TSC s390x mainframeille saatavilla</a> <span class="snippet-date">(2020-11-16)</span></h3>
@@ -126,15 +132,15 @@
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'UTC-aika: ' + (new Date()).toLocaleString('fi', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
 
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+  <p>Tekijänoikeus © 2022 The Secret Chronicles -tiimi</p>
+  <p id="sponsor">Palvelintilasta kiitos <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
 </div>
 
   </div>

@@ -1,0 +1,120 @@
+<!DOCTYPE HTML>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>TSC 2.1.0-beta1 veröffentlicht – The Secret Chronicles of Dr. M.</title>
+    <link rel="stylesheet" href="/stylesheets/default.css" />
+    <link rel="alternate" type="application/atom+xml" title="Nachrichtenfeed" href="/de/feed.atom" />
+    <meta name="generator" content="nanoc 3.8.0" />
+    <link rel="alternate" hreflang="en" href="/en/news/2019/12/23/tsc-2/" />
+    <link rel="alternate" hreflang="es" href="/es/news/2019/12/23/tsc-2/" />
+    <link rel="alternate" hreflang="fi" href="/fi/news/2019/12/23/tsc-2/" />
+    <link rel="alternate" hreflang="de" href="/de/news/2019/12/23/tsc-2/" />
+  </head>
+  <body>
+  <div id="fullpage">
+   <div id="page">
+
+    <div id="header">
+  <a href="/de/"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr. M." /></a>
+</div>
+<ul id="navbar">
+  <li><a href="/de/">Startseite</a></li>
+  <li><a href="/de/screenshots/">Screenshots</a></li>
+  <li><a href="/de/news/">Neuigkeiten</a></li>
+  <li><a href="/de/download/">Download</a></li>
+  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+  <li><a href="/de/community/">Community und Mitmachen</a></li>
+  <li><a href="/de/documentation/">Dokumentation</a></li>
+  <li><a href="/de/support/">Kommerzieller Support</a></li>
+  <li><button type="button" class="language-menu">Sprache</button>
+    <ul>
+      <li><a href="/en/news/2019/12/23/tsc-2/" lang="en" hreflang="en">English</a></li>
+      <li><a href="/es/news/2019/12/23/tsc-2/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/2019/12/23/tsc-2/" lang="de" hreflang="de" aria-current="page">Deutsch</a></li>
+      <li><a href="/fi/news/2019/12/23/tsc-2/" lang="fi" hreflang="fi">Suomi</a></li>
+    </ul>
+  </li>
+</ul>
+
+    <div id="main">
+      <h1>TSC 2.1.0-beta1 veröffentlicht</h1>
+
+      <p class="summary"><i>Verfasst von <b>quintus</b> · <time datetime="2019-12-23">2019-12-23</time></i></p>
+
+
+<p>Nach mehreren Jahren Entwicklung freut sich das TSC-Team, die erste Beta der kommenden Version 2.1.0 zum Download anzubieten. Sie ist im Git-Repository als v2.1.0-beta1 markiert und auf unserem Webserver verfügbar.</p>
+<h2 id="why-did-this-take-so-long">Warum hat das so lange gedauert?</h2>
+<p>TSC wird von Freiwilligen in ihrer Freizeit entwickelt. Freizeit ist knapp. Da TSC auf Secret Maryo Chronicles (SMC) aufbaut, ist die umfangreiche C++-Codebasis über mehr als zehn Jahre gewachsen. Der geerbte Code ist an vielen Stellen schwer zu bearbeiten.</p>
+<h2 id="what-has-changed">Was hat sich geändert?</h2>
+<p>Unsere letzte stabile Version war 2.0.0 im Jahr 2015. Seither haben wir das Spiel an vielen Stellen verbessert. Eine ausführliche, wenn auch nicht vollständige Liste steht im <a href="https://github.com/Secretchronicles/TSC/blob/v2.1.0-beta1/CHANGELOG">Änderungsprotokoll</a> des Quellarchivs. Die wichtigsten Änderungen:</p>
+<ul>
+<li>Mehrere neue Hintergrundmusikstücke</li>
+<li>Einige SMC-Grafiken durch eigene TSC-Grafiken ersetzt</li>
+<li>Neue Gegner: Larry und Doom Larry verschmelzen und explodieren bei einem Treffer</li>
+<li>Verbesserungen an Levelskripten</li>
+<li>Überarbeitete Oberfläche des Editors</li>
+<li>Deutlich schnellere Ladezeiten für Level als in 2.0.0</li>
+<li>Markierungen für geheime Bereiche im Editor</li>
+<li>Neue Skriptkonsole im Spiel, erreichbar mit F7</li>
+<li>Mehrere Fehlerkorrekturen</li>
+<li>CEGUI von 0.7.9 auf 0.8.7 aktualisiert</li>
+<li>Ein C++11-fähiger Compiler wird unterstützt und vorausgesetzt</li>
+</ul><p>Auf den Umstieg von CEGUI 0.7.9 auf 0.8.7 möchten wir besonders hinweisen. CEGUI 0.8.x änderte seine API, und die alte Version 0.7.9 war für immer weniger Menschen verfügbar. Das notwendige Upgrade band so viele Ressourcen, dass 2.1.0 weniger neue Funktionen enthält als geplant. Dafür lässt sich TSC jetzt auf modernen Linux-Distributionen leichter kompilieren als die stabile Version 2.0.0.</p>
+<p>Eine durchgehende Handlung schafft es leider noch nicht in 2.1.0. Für die weitere Entwicklung haben wir aber einen <a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/18-001.pdf">endgültigen Entwurf der Geschichte</a> angenommen.</p>
+
+<h2 id="when-can-we-expect-the-final-release">Wann erscheint die endgültige Version?</h2>
+<p>Wir planen, die endgültige Version 2.1.0 Anfang 2020 zu veröffentlichen.</p>
+<h2 id="what-happens-in-the-beta-phase">Was passiert in der Betaphase?</h2>
+<p>In der Betaphase beheben wir Fehler und nehmen keine neuen Spielfunktionen mehr auf. Folgende Änderungen sind weiterhin möglich:</p>
+<ul><li>Neue Musikstücke und statische Grafiken</li><li>Weitere Übersetzungen</li><li>Neue Level</li><li>Änderungen am Buildsystem, die im Spiel nicht sichtbar sind</li></ul>
+<p>Dringend notwendige weitere Änderungen bleiben vorbehalten.</p>
+<h2 id="can-i-help-tsc-as-a-user-now">Wie kann ich TSC unterstützen?</h2>
+<p>Lade TSC herunter und spiele es. Fehler kannst du auf der <a href="/de/community">Mailingliste</a>, im <a href="/de/community">Forum</a> oder im <a href="https://github.com/Secretchronicles/TSC/issues">Bugtracker</a> melden (GitHub-Konto erforderlich).</p>
+<p>Erstelle eigene Level und reiche sie im <a href="/de/community">Forum</a> oder auf der <a href="/de/community">Mailingliste</a> für TSC 2.1.0 ein. Bislang sind die Level in TSC 2.1.0 und 2.0.0 fast identisch. Da uns die Arbeit am C++-Code wenig Zeit für neue Level lässt, sind wir auf Beiträge der Spielenden angewiesen. Besonders willkommen sind Level, die Teile des <a href="https://github.com/Secretchronicles/documents/raw/master/gd/documents/pdf/18-001.pdf">Handlungsentwurfs</a> umsetzen.</p>
+
+<h2 id="download">Download</h2>
+<h3 id="source-code">Quellcode</h3>
+<ul><li>Quellcode: <a href="/de/download">Downloadseite</a></li><li>PGP-Signatur: <a href="/de/download">Downloadseite</a></li><li>MD5-Prüfsumme: <code>6cad7277f34864ac09cd36f95a03885</code></li><li>SHA256-Prüfsumme: <code>eb142df2c65f270d517771e72a9d60d167022c98d40fc0eea61894ca2b3e2a9b</code></li></ul>
+<h3 id="binary-downloads">Fertige Pakete</h3>
+<h4 id="windows">Windows</h4>
+<ul>
+<li><a href="/de/download">Installationsprogramm für Windows 7 und neuer (64 Bit)</a> (<a href="/de/download">MD5</a>, <a href="/de/download">SHA256</a>)</li>
+<li><a href="/de/download">Installationsprogramm für Windows 7 und neuer (32 Bit)</a> (<a href="/de/download">MD5</a>, <a href="/de/download">SHA256</a>)</li>
+</ul>
+<h4 id="linux">Linux</h4>
+<ul>
+<li><a href="/de/download">amd64-.deb-Paket für Ubuntu 18.04 und Linux Mint</a> (<a href="/de/download">MD5</a>, <a href="/de/download">SHA256</a>)</li>
+<li><a href="/de/download">i386-.deb-Paket für Ubuntu 18.04 und Linux Mint</a> (<a href="/de/download">MD5</a>, <a href="/de/download">SHA256</a>)</li>
+<li><a href="/de/download">armhf-.deb-Paket für Raspbian auf Raspberry Pi 3 und 4</a> (<a href="/de/download">MD5</a>, <a href="/de/download">SHA256</a>)</li>
+</ul>
+<p>Quintus<br />Im Namen des TSC-Teams</p>
+
+
+    </div>
+
+   </div>
+
+    <div id="footer">
+
+  <p id="utc-time"></p>
+
+  <script>
+  (function() {
+    'use strict';
+    function updateUTCTime() {
+      document.getElementById("utc-time").innerHTML = 'Aktuelle UTC-Zeit: ' + (new Date()).toLocaleString('de', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
+    }
+    window.setInterval(updateUTCTime, 1000);
+    updateUTCTime();
+  })();
+  </script>
+
+  <p>Copyright © Das Team von The Secret Chronicles</p>
+  <p id="sponsor">Hosting mit Unterstützung von <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+</div>
+
+
+  </div>
+  </body>
+</html>

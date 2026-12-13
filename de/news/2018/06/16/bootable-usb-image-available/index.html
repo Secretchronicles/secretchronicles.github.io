@@ -1,0 +1,161 @@
+<!DOCTYPE HTML>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Bootfähiges USB-Abbild verfügbar – The Secret Chronicles of Dr. M.</title>
+    <link rel="stylesheet" href="/stylesheets/default.css" />
+    <link rel="alternate" type="application/atom+xml" title="Nachrichtenfeed" href="/de/feed.atom" />
+    <meta name="generator" content="nanoc 3.8.0" />
+    <link rel="alternate" hreflang="en" href="/en/news/2018/06/16/bootable-usb-image-available/" />
+    <link rel="alternate" hreflang="es" href="/es/news/2018/06/16/bootable-usb-image-available/" />
+    <link rel="alternate" hreflang="fi" href="/fi/news/2018/06/16/bootable-usb-image-available/" />
+    <link rel="alternate" hreflang="de" href="/de/news/2018/06/16/bootable-usb-image-available/" />
+  </head>
+  <body>
+  <div id="fullpage">
+   <div id="page">
+
+    <div id="header">
+  <a href="/de/"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr. M." /></a>
+</div>
+<ul id="navbar">
+  <li><a href="/de/">Startseite</a></li>
+  <li><a href="/de/screenshots/">Screenshots</a></li>
+  <li><a href="/de/news/">Neuigkeiten</a></li>
+  <li><a href="/de/download/">Download</a></li>
+  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+  <li><a href="/de/community/">Community und Mitmachen</a></li>
+  <li><a href="/de/documentation/">Dokumentation</a></li>
+  <li><a href="/de/support/">Kommerzieller Support</a></li>
+  <li><button type="button" class="language-menu">Sprache</button>
+    <ul>
+      <li><a href="/en/news/2018/06/16/bootable-usb-image-available/" lang="en" hreflang="en">English</a></li>
+      <li><a href="/es/news/2018/06/16/bootable-usb-image-available/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/2018/06/16/bootable-usb-image-available/" lang="de" hreflang="de" aria-current="page">Deutsch</a></li>
+      <li><a href="/fi/news/2018/06/16/bootable-usb-image-available/" lang="fi" hreflang="fi">Suomi</a></li>
+    </ul>
+  </li>
+</ul>
+
+    <div id="main">
+      <h1>Bootfähiges USB-Abbild verfügbar</h1>
+
+      <p class="summary"><i>Verfasst von <b>xet7</b> · <time datetime="2018-06-16">2018-06-16</time></i></p>
+
+
+<p>xet7 hat heute, am 16. Juni 2018, ein bootfähiges USB-Abbild veröffentlicht. Es enthält <a href="https://www.debian.org">Debian 9</a> (64 Bit) mit LXDE und der TSC-Alpha-Version aus dem Entwicklungszweig <code>devel</code>. Linux startet direkt vom USB-Stick. Das Spiel läuft damit flüssig.</p>
+<h2 id="changelog">Änderungen</h2><ul><li>v0.02, 17. Juni 2018: WLAN-Treiber sowie Programme für Grafik, Audio, Passwörter und weitere Aufgaben ergänzt</li><li>v0.01, 16. Juni 2018: Erste Veröffentlichung</li></ul>
+<h2 id="longplay">Eineinhalb Stunden TSC im Video</h2>
+<div class="embed-container"><iframe src="https://www.youtube.com/embed/Dj7Ih5EBI6E" frameborder="0" allowfullscreen title="TSC im Video"></iframe></div>
+<h2 id="requirements">1. Voraussetzungen</h2>
+<p>Du brauchst wahrscheinlich einen USB-Stick mit mehr als 8 GB. Das Abbild stammt von einem 8-GB-Stick. Die tatsächliche Kapazität hängt vom Modell ab. Du kannst ausprobieren, ob das Abbild auf deinen 8-GB-Stick passt.</p>
+<p>Mit TSC kannst du ein PlayStation-3-kompatibles USB-Gamepad verwenden. Hier ist ein Beispiel:</p>
+<h3 id="goodbetterbest-ltd-gioteck-vx2-wired-controller">Goodbetterbest Ltd Gioteck VX2 Wired Controller</h3>
+<div class="embed-container"><img src="/assets/bootableusb/gamepad.jpg" width="100%" height="auto" alt="Gamepad" /></div>
+<h2 id="download">2. USB-Abbild herunterladen</h2>
+<p><a href="/de/download">tsc-usb-2018-06-17.img.gz</a> (2,4 GB)</p>
+<p>SHA256: <code>dd6b64ac6b5f31c8f2783d8542f7d4cc1d39a9d0b3257513e09e68cc294ba2cc</code></p>
+<h2 id="writeusb">3. Abbild auf den USB-Stick schreiben</h2>
+<p><a href="https://etcher.io">Etcher herunterladen</a> (Windows, macOS oder Linux).</p>
+<p>Starte Etcher, wähle die Abbilddatei aus und schreibe sie auf den USB-Stick.</p>
+<h2 id="donotformat">4. USB-Stick in Windows nicht formatieren</h2>
+<p>Eine Formatierung löscht den Inhalt. Wähle im Dialog „Abbrechen“.</p>
+<p style="text-align: center;"><img src="/assets/bootableusb/windows-do-not-format.png" width="60%" height="auto" alt="Windows-Dialog zum Formatieren abbrechen" /></p>
+<h2 id="bootingfromusb">5. Vom USB-Stick starten</h2>
+<p>Drücke beim Einschalten mehrmals Esc, um das Startmenü aufzurufen. Wähle mit den Pfeiltasten das USB-Laufwerk und drücke die Eingabetaste.</p>
+<p>Bei einem Laptop öffnete mehrmaliges Drücken von F2 die BIOS- bzw. UEFI-Einstellungen. Navigiere mit der rechten Pfeiltaste zum Startmenü, ändere den Startmodus von UEFI auf Legacy und bestätige mit der Eingabetaste. Verschiebe alle USB-Startoptionen nach oben. Speichere und beende mit F10. Das Gerät startet dann vom USB-Stick.</p>
+<h2 id="uefimode">6. Vorher: UEFI-Modus</h2>
+<div class="embed-container"><img src="/assets/bootableusb/uefimode.jpg" width="100%" height="auto" alt="UEFI-Modus" /></div>
+<h2 id="legacymode">7. Nachher: Legacy-Modus, USB an erster Stelle. Speichere und beende mit F10.</h2>
+<div class="embed-container"><img src="/assets/bootableusb/legacymode.jpg" width="100%" height="auto" alt="Legacy-Modus" /></div>
+<h3 id="alternativeboot">Weitere Möglichkeiten zum Starten vom USB-Stick</h3>
+<p>Andere Geräte öffnen das Startmenü oder die BIOS-/UEFI-Einstellungen mit F1 oder der Eingabetaste. Dort lässt sich die Startreihenfolge ändern. Manche Laptops haben dafür einen kleinen Knopf links am Gehäuse. Weitere mögliche Tasten sind F2, F10, F11 und F12.</p>
+<h2 id="linuxbooting">8. Linux vom USB-Stick starten</h2>
+<p>Drücke die Eingabetaste oder warte einige Sekunden, bis der Start fortgesetzt wird.</p>
+<div class="embed-container"><img src="/assets/bootableusb/boot.png" width="100%" height="auto" alt="Linux startet vom USB-Stick" /></div>
+<h2 id="enablefirewall">9. Firewall aktivieren</h2>
+<p>Im Abbild läuft standardmäßig ein SSH-Server. Um den Fernzugriff zu sperren, öffne über das Startmenü (Vogelsymbol) unter „Järjestelmätyökalut“ (Systemwerkzeuge) ein LXTerminal und führe <code>sudo ufw enable</code> aus.</p>
+<p>Die IP-Adresse des eigenen Systems findest du unter „Tietoja“ (Informationen) im Kontextmenü des Netzwerksymbols unten rechts. Das Abbild verwendet das voreingestellte lokale Konto und Passwort <code>peli</code>. Ändere das Passwort, bevor du den SSH-Dienst deines Systems im Netzwerk verfügbar machst.</p>
+<p><img src="/assets/bootableusb/wlan.png" align="right" alt="Netzwerkeinstellungen" /></p>
+<h2 id="networksettings">10. Netzwerkeinstellungen</h2>
+<p>Zum Testen der Verbindung öffne Firefox über Startmenü → Internet und rufe eine Webadresse auf.</p>
+<p><strong>LAN:</strong> Mit angeschlossenem Ethernet-Kabel sollte die Verbindung automatisch zustande kommen.</p>
+<p><strong>WLAN:</strong> Klicke unten rechts auf das Netzwerksymbol, wähle dein WLAN und gib das WLAN-Passwort ein.</p>
+<p><strong>Android über USB:</strong> Verbinde das Gerät per USB. Öffne auf Android die Einstellungen für Tethering oder den mobilen Hotspot und aktiviere USB-Tethering. Wenn noch keine Verbindung besteht, konfiguriere die mobile Verbindung über das Netzwerksymbol auf dem Desktop. Dialoge des Dateimanagers zum Telefonspeicher kannst du schließen.</p>
+<p><strong>Symbian über USB:</strong> Verbinde das Telefon per USB und wähle den Nokia-Suite-Modus. Bei Bedarf konfiguriere die mobile Verbindung über das Netzwerksymbol unten rechts und schließe Dialoge zum Telefonspeicher.</p>
+<p><strong>USB-Modem (2G/3G/4G/5G):</strong> Schließe das Modem an. Bei Bedarf konfiguriere die mobile Verbindung über das Netzwerksymbol und schließe nicht benötigte Dialoge des Dateimanagers.</p>
+<h2 id="screenmode">11. Bildschirmmodus</h2>
+<p>Öffne über das Startmenü (Vogelsymbol) „Asetukset“ (Einstellungen) → „Näytön asetukset“ (Anzeigeeinstellungen). Wähle den eingebauten Bildschirm, einen externen Monitor („Ulkoinen näyttö“) oder teste die angebotenen Einstellungen.</p>
+<p style="text-align: center;"><img src="/assets/bootableusb/display-settings1.png" width="100%" height="auto" alt="Anzeigeeinstellungen 1" /><br /><br /><img src="/assets/bootableusb/display-settings2.png" width="100%" height="auto" alt="Anzeigeeinstellungen 2" /><br /><br /><img src="/assets/bootableusb/display-settings3.png" width="100%" height="auto" alt="Anzeigeeinstellungen 3" /></p>
+<h2 id="startingtsc">12. TSC starten</h2>
+<p>Klicke doppelt auf die TSC-Verknüpfung auf dem Desktop und wähle „Suorita“ (Ausführen). Das Skript startet das Spiel.</p>
+<p style="text-align: center;"><img src="/assets/bootableusb/run-tsc-start-script.png" width="100%" height="auto" alt="TSC-Startskript ausführen" /></p>
+<h2 id="mainmenu">13. Hauptmenü</h2><p>Bewege dich mit der Maus oder den Pfeiltasten durch das Menü.</p>
+<div class="embed-container"><img src="/assets/bootableusb/mainmenu.png" width="100%" height="auto" alt="TSC-Hauptmenü" /></div>
+<h2 id="gamepadsettings">14. Gamepad einstellen</h2><p>Die Einstellungen findest du im Optionsmenü.</p>
+<div class="embed-container"><img src="/assets/bootableusb/gamepad-settings.png" width="100%" height="auto" alt="Gamepad-Einstellungen" /></div>
+<h2 id="stoppingtsc">15. TSC beenden</h2><p>Drücke Esc und wähle „Beenden“ mit Maus oder Pfeiltasten und Eingabetaste.</p>
+<h2 id="shutdownlinux">16. Linux herunterfahren</h2><p>Wähle im Startmenü „Kirjaudu ulos“ (Abmelden) → „Sammuta“ (Herunterfahren).</p>
+<div class="embed-container"><img src="/assets/bootableusb/shutdown-sammuta.png" width="100%" height="auto" alt="System herunterfahren" /></div>
+<h2 id="backtowindows">17. Zu Windows zurückkehren</h2><p>Wechsle dazu <a href="#uefimode">vom Legacy-Modus zurück in den UEFI-Modus</a>.</p>
+<h2 id="linuxupdates">Optional: Linux-Sicherheitsupdates installieren</h2>
+<p>Öffne LXTerminal im Startmenü unter „Järjestelmätyökalut“ (Systemwerkzeuge). Führe diesen Befehl aus:</p>
+<pre><code>sudo apt update &amp;&amp; sudo apt -y dist-upgrade</code></pre>
+<p>Starte danach neu: Startmenü → „Kirjaudu ulos“ → „Käynnistä uudelleen“ (Neu starten).</p>
+<p>Um Platz freizugeben, öffne danach erneut LXTerminal und führe die Befehle aus:</p>
+<pre><code>sudo apt clean &amp;&amp; sudo apt autoclean &amp;&amp; sudo apt autoremove
+exit</code></pre>
+<h2 id="updatetsc">Optional: TSC aktualisieren</h2>
+<p>Öffne LXTerminal und führe die folgenden Befehle nacheinander aus:</p>
+<pre><code>cd /home/peli/repos/Secretchronicles/TSC
+git pull
+./build-and-run.sh
+exit</code></pre>
+<h2 id="optional-change-language">Optional: Sprache wechseln</h2>
+<p>Das Abbild wurde ursprünglich für einen Freund in Finnland erstellt. Desktop und Tastatur verwenden Finnisch. Du kannst <a href="https://wiki.debian.org/ChangeLanguage">die Sprache ändern</a>. Auch TSC startet auf Finnisch. Die Einstellung „Kieli“ findest du in den Spieloptionen.</p>
+<h2 id="optional-enlarge-disk-space">Optional: Speicherplatz vergrößern</h2>
+<p>Das Abbild enthält eine 7,5 GB große btrfs-Systempartition und 0,5 GB Auslagerungsspeicher. Wenn du es auf einen größeren USB-Stick schreibst, kannst du etwa mit GParted in einem in VirtualBox gestarteten Puppy Linux und angeschlossenem Stick die Auslagerungs- und erweiterte Partition entfernen, die Systempartition vergrößern und die erweiterte Partition samt Auslagerungsspeicher neu anlegen. Übernimm die neue UUID der Auslagerungspartition aus GParted als Administrator in <code>/etc/fstab</code> der Systempartition. Hänge den Stick anschließend aus und starte davon.</p>
+<p>Es gibt auch einen <a href="https://github.com/maharmstone/btrfs">experimentellen btrfs-Treiber für Windows</a>.</p>
+<h2 id="development-adding-changes-to-usb-image-file">Entwicklung: USB-Abbild bearbeiten</h2>
+<p>Zum Entwickeln lässt sich das Linux-Abbild in VirtualBox verwenden. Zum Spielen ist VirtualBox zu langsam. Entpacke das Archiv mit <code>unar</code>:</p>
+<pre><code>sudo apt install unar zip unzip p7zip-full xmount
+unar tsc-usb-*.img.gz</code></pre>
+<p>xmount stellt die IMG-Datei als VDI bereit und schreibt Änderungen in eine separate Cachedatei. Installiere in VirtualBox über Datei → Einstellungen → Erweiterungen das Erweiterungspaket von <a href="https://virtualbox.org">virtualbox.org</a>. Richte eine 64-Bit-VM für Debian 9 mit mindestens 2 GB RAM ein und verwende die VDI-Datei unter <code>/mnt</code> als Festplatte.</p>
+<pre><code>sudo xmount --in raw ./tsc-usb-2018-06-16.img --out vdi --cache ./disk.cache /mnt</code></pre>
+<p>Zum Zurückschreiben der Änderungen in ein neues Archiv brauchst du ein zweites VDI-Abbild zum Starten der VM:</p>
+<pre><code>sudo mkdir /mnt2
+sudo xmount --in raw ./tsc-usb-2018-06-16.img --out vdi --cache ./disk2.cache /mnt2</code></pre>
+<p>Erstelle eine zweite 64-Bit-VM für Debian 9 mit mindestens 2 GB RAM. Binde am SATA-Controller zuerst die VDI unter <code>/mnt2</code>, dann ein leeres CD-ROM-Laufwerk und danach die geänderte VDI unter <code>/mnt</code> ein. Richte einen automatisch eingebundenen gemeinsamen Ordner ein und starte die VM. Öffne den Dateimanager („Tiedostonhallinta“) im Startmenü unter „Järjestelmätyökalut“. Prüfe, welches Gerät der geänderten Partition entspricht. Installiere über das VirtualBox-Menü die Gasterweiterungen und hänge die geänderte Partition aus. Prüfe in LXTerminal mit <code>df -h</code>, wo der gemeinsame Ordner eingebunden ist.</p>
+<p>Erstelle dann das komprimierte Abbild. Ersetze <code>/dev/sdb</code> durch das zuvor ermittelte Gerät und verwende den Pfad zum gemeinsamen Ordner:</p>
+<pre><code>sudo dd if=/dev/sdb conv=sync,noerror status=progress | gzip -c &gt; /YOUR-SHARED-FOLDER/tsc-usb-YEAR-MONTH-DATE.img.gz</code></pre>
+<p>Lauri (xet7)<br />Im Namen des TSC-Teams</p>
+
+
+
+    </div>
+
+   </div>
+
+    <div id="footer">
+
+  <p id="utc-time"></p>
+
+  <script>
+  (function() {
+    'use strict';
+    function updateUTCTime() {
+      document.getElementById("utc-time").innerHTML = 'Aktuelle UTC-Zeit: ' + (new Date()).toLocaleString('de', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
+    }
+    window.setInterval(updateUTCTime, 1000);
+    updateUTCTime();
+  })();
+  </script>
+
+  <p>Copyright © Das Team von The Secret Chronicles</p>
+  <p id="sponsor">Hosting mit Unterstützung von <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+</div>
+
+
+  </div>
+  </body>
+</html>

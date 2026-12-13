@@ -1,0 +1,107 @@
+<!DOCTYPE HTML>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Bootfähiges USB-Abbild verfügbar – The Secret Chronicles of Dr. M.</title>
+    <link rel="stylesheet" href="/stylesheets/default.css" />
+    <link rel="alternate" type="application/atom+xml" title="Nachrichtenfeed" href="/de/feed.atom" />
+    <meta name="generator" content="nanoc 3.8.0" />
+    <link rel="alternate" hreflang="en" href="/en/news/2020/11/13/bootable-usb-image-available/" />
+    <link rel="alternate" hreflang="es" href="/es/news/2020/11/13/bootable-usb-image-available/" />
+    <link rel="alternate" hreflang="fi" href="/fi/news/2020/11/13/bootable-usb-image-available/" />
+    <link rel="alternate" hreflang="de" href="/de/news/2020/11/13/bootable-usb-image-available/" />
+  </head>
+  <body>
+  <div id="fullpage">
+   <div id="page">
+
+    <div id="header">
+  <a href="/de/"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr. M." /></a>
+</div>
+<ul id="navbar">
+  <li><a href="/de/">Startseite</a></li>
+  <li><a href="/de/screenshots/">Screenshots</a></li>
+  <li><a href="/de/news/">Neuigkeiten</a></li>
+  <li><a href="/de/download/">Download</a></li>
+  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+  <li><a href="/de/community/">Community und Mitmachen</a></li>
+  <li><a href="/de/documentation/">Dokumentation</a></li>
+  <li><a href="/de/support/">Kommerzieller Support</a></li>
+  <li><button type="button" class="language-menu">Sprache</button>
+    <ul>
+      <li><a href="/en/news/2020/11/13/bootable-usb-image-available/" lang="en" hreflang="en">English</a></li>
+      <li><a href="/es/news/2020/11/13/bootable-usb-image-available/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/2020/11/13/bootable-usb-image-available/" lang="de" hreflang="de" aria-current="page">Deutsch</a></li>
+      <li><a href="/fi/news/2020/11/13/bootable-usb-image-available/" lang="fi" hreflang="fi">Suomi</a></li>
+    </ul>
+  </li>
+</ul>
+
+    <div id="main">
+      <h1>Bootfähiges USB-Abbild verfügbar</h1>
+
+      <p class="summary"><i>Verfasst von <b>xet7</b> · <time datetime="2020-11-13">2020-11-13</time></i></p>
+
+
+<p>xet7 hat am 13. November 2020 ein bootfähiges USB-Abbild mit TSC 2.1.0 und <a href="http://puppylinux.com">Puppy Linux Bionic</a> (32 Bit) veröffentlicht. Das Spiel stammt aus dem .deb-Paket, dessen Dateien entpackt und dessen Abhängigkeiten über den Paketmanager installiert wurden. Linux startet direkt vom USB-Stick. Das Spiel läuft damit flüssig auf Computern mit x86 und x64.</p>
+<p>Im Desktopmenü findest du das Spiel unter Anwendungen → Spiele → Secret Chronicles of Dr. M.</p>
+<h2 id="changelog">Änderungen</h2><ul><li>v0.01, 13. November 2020: Erste Veröffentlichung mit TSC 2.1.0</li></ul>
+<h2 id="requirements">1. Voraussetzungen</h2>
+<p>Das Abbild ist 6 GB groß. Du brauchst einen USB-Stick mit mindestens 8 GB Speicher.</p>
+<p>Ein mit PlayStation 3 kompatibles USB-Gamepad lässt sich in TSC verwenden. Hier ist ein Beispiel:</p>
+<h3 id="goodbetterbest-ltd-gioteck-vx2-wired-controller">Goodbetterbest Ltd Gioteck VX2 Wired Controller</h3>
+<div class="embed-container"><img src="/assets/bootableusb/gamepad.jpg" width="100%" height="auto" alt="Gamepad" /></div>
+<h2 id="download">2. USB-Abbild herunterladen</h2>
+<p><a href="/de/download">TSC-2.1.0-usb-i386.7z</a> (1,1 GB)</p>
+<p>MD5: <code>68983ef6aac47febd7fc126db2d3c9a4</code><br />SHA256: <code>cb16d88bb150318683c5bc1ee57f92db22341181102d523dce93bcc318c56f74</code></p>
+<h2 id="writeusb">3. Abbild auf den USB-Stick schreiben</h2>
+<p><a href="https://etcher.io">Etcher herunterladen</a> (Windows, macOS oder Linux).</p>
+<p>Starte Etcher, wähle das Abbild aus und schreibe es auf den USB-Stick.</p>
+<h2 id="donotformat">4. USB-Stick in Windows nicht formatieren</h2>
+<p>Eine Formatierung löscht den Inhalt. Wähle im Dialog „Abbrechen“.</p>
+<p style="text-align: center;"><img src="/assets/bootableusb/windows-do-not-format.png" width="60%" height="auto" alt="Windows-Dialog zum Formatieren abbrechen" /></p>
+<h2 id="bootingfromusb">5. Vom USB-Stick starten</h2>
+<p>Drücke beim Einschalten mehrmals Esc, um das Startmenü aufzurufen. Wähle das USB-Laufwerk mit den Pfeiltasten und bestätige mit der Eingabetaste.</p>
+<p>Bei einem getesteten Laptop öffnete mehrmaliges Drücken von F2 die BIOS- bzw. UEFI-Einstellungen. Öffne dort mit der Pfeiltaste nach rechts das Startmenü, ändere den Startmodus von UEFI auf Legacy und bestätige die Dialoge mit der Eingabetaste. Verschiebe die USB-Startoptionen nach oben und speichere mit F10. Der Computer startet dann vom USB-Stick.</p>
+<h2 id="uefimode">6. Vorher: UEFI-Modus</h2>
+<div class="embed-container"><img src="/assets/bootableusb/uefimode.jpg" width="100%" height="auto" alt="UEFI-Modus" /></div>
+<h2 id="legacymode">7. Nachher: Legacy-Modus mit USB an erster Stelle. Speichere und beende mit F10.</h2>
+<div class="embed-container"><img src="/assets/bootableusb/legacymode.jpg" width="100%" height="auto" alt="Legacy-Modus" /></div>
+<h3 id="alternativeboot">Weitere Möglichkeiten zum Starten vom USB-Stick</h3>
+<p>Bei manchen Geräten rufen F1 oder die Eingabetaste die BIOS- oder UEFI-Einstellungen auf. Dort kannst du die Startreihenfolge ändern. Manche Laptops haben dafür einen kleinen Knopf an der linken Seite. Weitere mögliche Tasten sind F2, F10, F11 und F12.</p>
+<h2 id="linuxbooting">8. Linux vom USB-Stick starten</h2><p>Drücke die Eingabetaste oder warte einige Sekunden, bis der Start fortgesetzt wird.</p>
+<h2 id="gamepadsettings">9. Gamepad einstellen</h2><p>Die Gamepad-Einstellungen findest du in den Spieloptionen.</p>
+<h2 id="stoppingtsc">10. TSC beenden</h2><p>Drücke Esc und wähle „Beenden“ mit der Maus oder mit den Pfeiltasten und der Eingabetaste.</p>
+<h2 id="backtowindows">11. Zu Windows zurückkehren</h2>
+<p>Wechsle für den Start von Windows <a href="#uefimode">vom Legacy-Modus zurück in den UEFI-Modus</a>.</p>
+<p>Lauri (xet7)<br />Im Namen des TSC-Teams</p>
+
+
+
+    </div>
+
+   </div>
+
+    <div id="footer">
+
+  <p id="utc-time"></p>
+
+  <script>
+  (function() {
+    'use strict';
+    function updateUTCTime() {
+      document.getElementById("utc-time").innerHTML = 'Aktuelle UTC-Zeit: ' + (new Date()).toLocaleString('de', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
+    }
+    window.setInterval(updateUTCTime, 1000);
+    updateUTCTime();
+  })();
+  </script>
+
+  <p>Copyright © Das Team von The Secret Chronicles</p>
+  <p id="sponsor">Hosting mit Unterstützung von <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+</div>
+
+
+  </div>
+  </body>
+</html>

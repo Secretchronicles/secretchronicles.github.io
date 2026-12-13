@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <title>USB tikulta käynnistyvä versio saatavilla | Secretchronicles Blogi</title>
     <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/fi/feed.atom" />
+    <link rel="alternate" type="application/atom+xml" title="Uutissyöte" href="/fi/feed.atom" />
     <meta name="generator" content="nanoc 3.8.0" />
   </head>
   <body>
@@ -28,6 +28,7 @@
     <ul>
       <li><a href="/en/news/2018/06/16/bootable-usb-image-available/" lang="en" hreflang="en">English</a></li>
       <li><a href="/es/news/2018/06/16/bootable-usb-image-available/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/2018/06/16/bootable-usb-image-available/" lang="de" hreflang="de">Deutsch</a></li>
       <li><a href="/fi/news/2018/06/16/bootable-usb-image-available/" lang="fi" hreflang="fi" aria-current="page">Suomi</a></li>
     </ul>
   </li>
@@ -168,64 +169,19 @@ https://github.com/maharmstone/btrfs .</p>
 
 <h2 id="kehitys-muutosten-teko-usb-levykuva-tiedostoon">Kehitys: Muutosten teko USB levykuva tiedostoon</h2>
 
-<p>Tätä ei ole suomennettu vielä.</p>
-
-<p>If you want to use Linux image in VirtualBox for development
-(it’s too slow for playing in VirtualBox), you can extract it unar,
-that unarhives any archive:</p>
-
-<p>sudo apt install unar zip unzip p7zip-full xmount</p>
-
-<p>Then you can mount .img as VirtualBox vdi file with xmount
-that writes changes to separate cache file, start VirtualBox as root
-with:</p>
-
-<p>sudo virtualbox</p>
-
-<p>Install VirtualBox extensions pack downloaded from https://virtualbox.org
-in VirtualBox menu File / Preferences / Extensions,
-make new Debian 9 64bit VM with 2 GB RAM or more, use /mnt/tsc…vdi
-as hard disk, etc:</p>
-
-<p>unar tsc-usb-*.img.gz</p>
-
-<p>sudo xmount –in raw ./tsc-usb-2018-06-17.img –out vdi –cache ./disk.cache /mnt</p>
-
-<p>After changes to disk.cache file, writing modified disk image back to archived
-file requires having another harddisk vdi image, that you boot in virtualbox:</p>
-
-<p>sudo mkdir /mnt2</p>
-
-<p>sudo xmount –in raw ./tsc-usb-2018-06-17.img –out vdi –cache ./disk2.cache /mnt2</p>
-
-<p>sudo xmount –in raw ./tsc-usb-2018-06-17.img –out vdi –cache ./disk2.cache /mnt2</p>
-
-<p>Then create new VirtualBox Debian 9 64bit VM with 2 GB RAM minimum, add
-to SATA controller, add to it harddisk drive /mnt2/tsc…vdi , then add
-cdrom and leave it empty, then add harddisk drive /mnt/tsc…vdi .
-Then add shared folder with auto-mount. Start VM.
-Click Start-Bird-button / Järjestelmätyökalut / Tiedostonallinta that is
-file manager. Click on file manager Linux partition at bottom, to see
-is it /dev/sdb. Install VirtualBox additions from top VirtualBox top menu.
-Then unmount /dev/sdb and make archive on Start-Bird-button /
-Järjestelmätyökalut / LXTerminal:</p>
-
-<p>sudo su</p>
-
-<p>See what shared drives there are:</p>
-
-<p>df -h</p>
-
-<p>And write disk image:</p>
-
-<table>
-  <tbody>
-    <tr>
-      <td>sudo dd if=/dev/sdb conv=sync,noerror status=progress</td>
-      <td>gzip -c &gt; /YOUR-SHARED-FOLDER/tsc-usb-YEAR-MONTH-DATE.img.gz</td>
-    </tr>
-  </tbody>
-</table>
+<p>Voit kehittää peliä käyttämällä Linux-levykuvaa VirtualBoxissa. Pelaamiseen VirtualBox on liian hidas. Asenna tarvittavat työkalut ja pura levykuva:</p>
+<pre><code>sudo apt install unar zip unzip p7zip-full xmount
+unar tsc-usb-*.img.gz</code></pre>
+<p>Liitä levykuva VirtualBoxin VDI-levyksi xmountilla. Muutokset tallentuvat erilliseen välimuistitiedostoon:</p>
+<pre><code>sudo xmount --in raw ./tsc-usb-2018-06-17.img --out vdi --cache ./disk.cache /mnt</code></pre>
+<p>Käynnistä VirtualBox pääkäyttäjänä komennolla <code>sudo virtualbox</code>. Asenna <a href="https://virtualbox.org">VirtualBoxin laajennuspaketti</a> valikossa Tiedosto → Asetukset → Laajennukset. Luo 64-bittinen Debian 9 -virtuaalikone, anna sille vähintään 2 Gt muistia ja liitä hakemiston <code>/mnt</code> VDI-tiedosto kiintolevyksi.</p>
+<p>Kun haluat tallentaa välimuistitiedostoon tehdyt muutokset uudeksi levykuvaksi, luo toinen VDI-levy virtuaalikoneen käynnistystä varten:</p>
+<pre><code>sudo mkdir /mnt2
+sudo xmount --in raw ./tsc-usb-2018-06-17.img --out vdi --cache ./disk2.cache /mnt2</code></pre>
+<p>Luo uusi 64-bittinen Debian 9 -virtuaalikone, jossa on vähintään 2 Gt muistia. Lisää SATA-ohjaimeen ensin hakemiston <code>/mnt2</code> VDI-levy, sitten tyhjä CD-asema ja lopuksi hakemiston <code>/mnt</code> VDI-levy. Lisää yhteinen kansio ja liitä se automaattisesti. Käynnistä virtuaalikone.</p>
+<p>Avaa käynnistysvalikosta Järjestelmätyökalut → Tiedostonhallinta. Tarkista Linux-osiosta, onko sen laitetunnus <code>/dev/sdb</code>. Asenna VirtualBoxin vieraslisäosat VirtualBoxin valikosta ja irrota muutettu osio. Avaa LXTerminal kohdasta Järjestelmätyökalut ja tarkista jaetun kansion sijainti komennolla <code>df -h</code>.</p>
+<p>Tallenna levykuva jaettuun kansioon. Käytä tarkistamaasi laitetunnusta ja kansion polkua:</p>
+<pre><code>sudo dd if=/dev/sdb conv=sync,noerror status=progress | gzip -c &gt; /YOUR-SHARED-FOLDER/tsc-usb-YEAR-MONTH-DATE.img.gz</code></pre>
 
 <p>Lauri (xet7)<br />
 TSC tiimin puolesta</p>
@@ -243,15 +199,15 @@ TSC tiimin puolesta</p>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'UTC-aika: ' + (new Date()).toLocaleString('fi', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
 
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+  <p>Tekijänoikeus © 2022 The Secret Chronicles -tiimi</p>
+  <p id="sponsor">Palvelintilasta kiitos <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
 </div>
 
   </div>

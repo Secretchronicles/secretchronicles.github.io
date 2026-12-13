@@ -1,0 +1,98 @@
+<!DOCTYPE HTML>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Nach dem Serverausfall – The Secret Chronicles of Dr. M.</title>
+    <link rel="stylesheet" href="/stylesheets/default.css" />
+    <link rel="alternate" type="application/atom+xml" title="Nachrichtenfeed" href="/de/feed.atom" />
+    <meta name="generator" content="nanoc 3.8.0" />
+    <link rel="alternate" hreflang="en" href="/en/news/2019/03/25/server-outage-aftermath/" />
+    <link rel="alternate" hreflang="es" href="/es/news/2019/03/25/server-outage-aftermath/" />
+    <link rel="alternate" hreflang="fi" href="/fi/news/2019/03/25/server-outage-aftermath/" />
+    <link rel="alternate" hreflang="de" href="/de/news/2019/03/25/server-outage-aftermath/" />
+  </head>
+  <body>
+  <div id="fullpage">
+   <div id="page">
+
+    <div id="header">
+  <a href="/de/"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr. M." /></a>
+</div>
+<ul id="navbar">
+  <li><a href="/de/">Startseite</a></li>
+  <li><a href="/de/screenshots/">Screenshots</a></li>
+  <li><a href="/de/news/">Neuigkeiten</a></li>
+  <li><a href="/de/download/">Download</a></li>
+  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+  <li><a href="/de/community/">Community und Mitmachen</a></li>
+  <li><a href="/de/documentation/">Dokumentation</a></li>
+  <li><a href="/de/support/">Kommerzieller Support</a></li>
+  <li><button type="button" class="language-menu">Sprache</button>
+    <ul>
+      <li><a href="/en/news/2019/03/25/server-outage-aftermath/" lang="en" hreflang="en">English</a></li>
+      <li><a href="/es/news/2019/03/25/server-outage-aftermath/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/news/2019/03/25/server-outage-aftermath/" lang="de" hreflang="de" aria-current="page">Deutsch</a></li>
+      <li><a href="/fi/news/2019/03/25/server-outage-aftermath/" lang="fi" hreflang="fi">Suomi</a></li>
+    </ul>
+  </li>
+</ul>
+
+    <div id="main">
+      <h1>Nach dem Serverausfall</h1>
+
+      <p class="summary"><i>Verfasst von <b>quintus</b> · <time datetime="2019-03-25">2019-03-25</time></i></p>
+
+
+<p>Wie im <a href="https://github.com/Secretchronicles/TSC/issues/649">Bugtracker</a> gemeldet, fiel unser Server Alexandria am 12. März 2019 aus. Inzwischen sind der Server und alle Dienste wieder verfügbar. Wenn du die Weboberfläche auf lists.secretchronicles.org oder die Mailingliste tsc-devel nutzt, lies bitte den Abschnitt <a href="#current-state">Aktueller Stand</a>. Unter Umständen musst du dein Konto erneut einrichten.</p>
+<h2 id="what-happened">Was ist passiert?</h2>
+<p>Am 12. März reagierte <code>alexandria.secretchronicles.org</code> nicht mehr. Weder Webseiten noch SSH waren erreichbar, da TCP-Verbindungen in ein Zeitlimit liefen. Alexandria war ein virtueller Server auf einem OpenVZ-Host, den die deutsche <a href="https://www.first-root.com/">First-Root UG</a> bereitstellte. Quintus eröffnete noch am selben Tag ein Supportticket. Der Anbieter stellte fest, dass der Server hängen geblieben war und sich nicht wiederherstellen ließ. Am 13. März bot First-Root als Ersatz einen KVM-Server an. Wir gingen vom Verlust der Serverdaten aus und prüften die Sicherungen.</p>
+<p>Einige Monate zuvor hatten wir Debian 8 auf Debian 9 aktualisiert. Vor dem Upgrade gab es automatische Backups. Wegen Zeitmangels waren sie auf Debian 9 noch nicht eingerichtet. Nach Murphys Gesetz war die letzte verfügbare Sicherung vom Oktober 2018. Weil das Projekt seitdem wenig Aktivität hatte, hielt sich der Verlust in Grenzen. Der TSC-Quellcode war vollständig unberührt: Er liegt in Git, alle Entwickler hatten eine aktuelle Kopie, und er ist <a href="https://github.com/Secretchronicles/TSC">auf GitHub</a> verfügbar. <strong>Es ging kein Quellcode verloren.</strong></p>
+<p>Um doppelte Arbeit zu vermeiden, richteten wir den alten VPS nicht erneut ein, sondern warteten auf den zugesagten KVM-Server. Solange waren die Dienste auf secretchronicles.org nicht erreichbar. Da tsc-devel ausgefallen war, <a href="https://github.com/Secretchronicles/TSC/issues/649">meldete Quintus das Problem</a> am 13. März öffentlich im GitHub-Bugtracker.</p>
+<p>Das Team kommunizierte währenddessen hauptsächlich im IRC-Kanal <code>#secretchronicles</code> auf Freenode. Der IRC-Bot furbot lief ebenfalls auf dem ausgefallenen Server. Daher gibt es für diese Zeit keine öffentlichen Protokolle auf <a href="/de/community">chatlogs.secretchronicles.org</a>.</p>
+<p>First-Root antwortete nach dem 13. März trotz Rückfragen nicht mehr auf das Supportticket und stellte den zugesagten KVM-Server nicht bereit. Am 24. März waren wir seit fast zwei Wochen offline und suchten eine andere Lösung. xet7 arbeitet am Open-Source-Kanban-Board <a href="https://wekan.github.io/">WeKan</a>. Für dessen <a href="https://blog.wekan.team/2018/01/wekan-progress-on-x64-and-arm/index.html">Portierung auf arm64</a> gibt es einen Server, den xet7 auch für TSC zur Verfügung stellte. Der Rechner mit aarch64 ist leistungsfähig und deckt unseren Bedarf. Da er direkt auf Hardware läuft, lassen sich Serverprobleme voraussichtlich leichter lösen als auf einem VPS.</p>
+<p>Am 24. März wurde der neue Server eingerichtet und die DNS-Einträge wurden aktualisiert. Der alte VPS wird nicht mehr verwendet.</p>
+<h2 id="current-state">Aktueller Stand</h2>
+<p>Seit dem Mittag des 25. März 2019 sind alle Dienste wiederhergestellt. Auch der IRC-Bot protokolliert wieder auf <a href="/de/community">chatlogs.secretchronicles.org</a>.</p>
+<p>Auf dem neuen Server des WeKan-Projekts läuft Ubuntu 18.04 statt Debian 9. Um den Wartungsaufwand zu senken, verwenden wir Mailman 3 jetzt aus den Ubuntu-Paketquellen statt aus einer eigenen Installation. Wegen der unterschiedlichen Versionen konnten wir die Datenbank nicht direkt aus der Sicherung vom 28. Oktober 2018 übernehmen. Das hat folgende Auswirkungen:</p>
+<ul>
+<li>Wenn du dich nach dem 28. Oktober 2018 für die Weboberfläche registriert oder tsc-devel abonniert hast, ging das Konto oder Abonnement verloren. Registriere dich oder abonniere die Liste erneut.</li>
+<li>Wenn du schon vor dem 28. Oktober 2018 abonniert hattest und tsc-devel nur per E-Mail nutzt, brauchst du nichts zu tun. Dein Abonnement wurde übernommen.</li>
+<li>Wenn du vor dem 28. Oktober 2018 ein Konto für das <a href="/de/community">Webforum</a> hattest, wurde dein Abonnement aus technischen Gründen auf E-Mail umgestellt. Das Forumskonto ging verloren. Registriere dich erneut mit der E-Mail-Adresse, unter der du Nachrichten erhältst. Das Forum verknüpft die Adresse automatisch mit deinem Konto. Nach der Anmeldung kannst du rechts oben unter „Manage Lists“ die Benachrichtigungen verwalten (<a href="/de/community">auch direkt nach der Anmeldung</a>). Die rote Schaltfläche „Unsubscribe“ auf der Seite von tsc-devel beendet den E-Mail-Empfang. Über die Weboberfläche kannst du weiterhin schreiben.</li>
+<li>Wenn du dein Abonnement ohne Forumskonto kündigen möchtest, wende dich im IRC-Kanal <code>#secretchronicles</code> auf chat.freenode.net an uns.</li>
+</ul>
+<p>Die kaum genutzte Mailingliste tsc-users wurde nicht wiederhergestellt. Diskussionen und Beiträge wie neue Level gehören jetzt auf tsc-devel. Alle Abonnements von tsc-users wurden aufgehoben.</p>
+<p>Wir bedauern die Unannehmlichkeiten durch den Wechsel der Mailman-Version.</p>
+<h2 id="future">Ausblick</h2>
+<p>Wir überprüfen unsere Backup-Strategie und richten zeitnah automatische Sicherungen auf dem neuen Server ein.</p>
+<p>Neben der Wiederherstellung der bisherigen Dienste denken wir über zusätzliche Infrastruktur nach. Das wegen Spam stillgelegte Wiki könnte wieder aktiviert werden. Wir diskutieren über kontinuierliche Integration und automatische nächtliche Builds. kirbyfan hat vorgeschlagen, die Rails-basierte Forensoftware Discourse zu installieren.</p>
+<p>Quintus<br />Im Namen des TSC-Teams</p>
+
+
+
+    </div>
+
+   </div>
+
+    <div id="footer">
+
+  <p id="utc-time"></p>
+
+  <script>
+  (function() {
+    'use strict';
+    function updateUTCTime() {
+      document.getElementById("utc-time").innerHTML = 'Aktuelle UTC-Zeit: ' + (new Date()).toLocaleString('de', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
+    }
+    window.setInterval(updateUTCTime, 1000);
+    updateUTCTime();
+  })();
+  </script>
+
+  <p>Copyright © Das Team von The Secret Chronicles</p>
+  <p id="sponsor">Hosting mit Unterstützung von <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+</div>
+
+
+  </div>
+  </body>
+</html>

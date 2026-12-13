@@ -6,7 +6,7 @@
 	
     <title>The Secret Chronicles of Dr. M. | Kaupallinen tuki</title>
     <link rel="stylesheet" href="/stylesheets/default.css" />
-    <link rel="alternate" type="application/atom+xml" title="Feed" href="/fi/feed.atom" />
+    <link rel="alternate" type="application/atom+xml" title="Uutissyöte" href="/fi/feed.atom" />
     <meta name="generator" content="nanoc 3.8.0" />
   </head>
   <body>
@@ -30,6 +30,7 @@
     <ul>
       <li><a href="/en/support/" lang="en" hreflang="en">English</a></li>
       <li><a href="/es/support/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/de/support/" lang="de" hreflang="de">Deutsch</a></li>
       <li><a href="/fi/support/" lang="fi" hreflang="fi" aria-current="page">Suomi</a></li>
     </ul>
   </li>
@@ -102,11 +103,11 @@ missä sellaista asennuspakettia ei ole vielä olemassa</li>
 	<option value="Complete">Täydellinen €2,000.00 EUR</option>
 	<option value="User Friendly">Käyttäjäystävällinen €5,000.00 EUR</option>
 </select> </td></tr>
-<tr><td><input type="hidden" name="on1" value="TSC GitHub issue number(s):" />TSC GitHub issue numero(t):</td></tr><tr><td><input type="text" name="os1" maxlength="200" /></td></tr>
+<tr><td><input type="hidden" name="on1" value="TSC GitHub issue number(s):" />TSC:n GitHub-ongelmien numerot:</td></tr><tr><td><input type="text" name="os1" maxlength="200" /></td></tr>
 <tr><td><input type="hidden" name="on2" value="Additional Details:" />Lisätiedot:</td></tr><tr><td><input type="text" name="os2" maxlength="200" /></td></tr>
 </table>
 <input type="hidden" name="currency_code" value="EUR" />
-<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_buynowCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!" />
+<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_buynowCC_LG.gif" border="0" name="submit" alt="Maksa PayPalilla" />
 <img alt="" border="0" src="https://www.paypalobjects.com/fi_FI/i/scr/pixel.gif" width="1" height="1" />
 </form>
 
@@ -143,15 +144,15 @@ TSC pelin kehityksen edistämiseen osallistumisesta.</p>
   (function() {
     'use strict';
     function updateUTCTime() {
-      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+      document.getElementById("utc-time").innerHTML = 'UTC-aika: ' + (new Date()).toLocaleString('fi', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
     }
     window.setInterval(updateUTCTime, 1000);
     updateUTCTime();
   })();
   </script>
 
-  <p>Copyright © 2022 The Secret Chronicles Team</p>
-  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+  <p>Tekijänoikeus © 2022 The Secret Chronicles -tiimi</p>
+  <p id="sponsor">Palvelintilasta kiitos <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
 </div>
 
   </div>
