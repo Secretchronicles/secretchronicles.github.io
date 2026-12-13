@@ -36,49 +36,183 @@
 <div id="main">
 <h1>Descargas</h1>
 <p>En esta página encontrarás enlaces para descargar la versión actual de Secretchronicles. Puedes consultar esta versión y las anteriores en <a href="https://github.com/Secretchronicles/TSC/releases">GitHub Releases</a>. Las versiones antiguas ya no reciben soporte.</p>
-<h2 id="package-repositories">Repositorios de paquetes</h2>
-<p>Un repositorio instala TSC con el gestor de paquetes de su propio sistema y lo mantiene actualizado después, así que no hace falta volver a esta página para la siguiente versión. Todo en ellos lo construyen los flujos de trabajo del <a href="https://github.com/Secretchronicles/TSC">repositorio de TSC</a> y se sirve desde los archivos adjuntos a una <a href="https://github.com/Secretchronicles/TSC/releases">publicación de GitHub</a>.</p>
-<p><b>Estos repositorios todavía no están firmados.</b> Firmarlos necesita una clave GPG, que es un secreto que la compilación no puede inventarse, así que las órdenes de abajo le dicen a su gestor de paquetes que confíe en ellos sin clave. Eso significa confiar en quien sirve estos archivos. Los <a href="https://github.com/Secretchronicles/TSC/blob/devel/.github/workflows/Deb.yml">flujos de trabajo</a> indican qué cambiar cuando exista una clave.</p>
-<h3 id="repo-apt">Debian y Ubuntu (apt)</h3>
-<p>Ubuntu 26.04 y Debian 14 y posteriores — son las versiones que incluyen SFML 3, que TSC necesita. En versiones anteriores, use el AppImage o el Flatpak.</p>
-<pre><code>sudo mkdir -p /etc/apt/sources.list.d
-echo 'deb [trusted=yes] https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/ ./' \
-  | sudo tee /etc/apt/sources.list.d/tsc.list
-sudo apt update
-sudo apt install tsc
-</code></pre>
-<p>Después ábrelo desde el menú de aplicaciones o ejecute <code>tsc</code>.</p>
-<h3 id="repo-appimage">AppImage</h3>
-<p>Un solo archivo que funciona en cualquier distribución de Linux sin instalarlo. <code>zsync</code> lo actualiza en el sitio en vez de descargarlo entero:</p>
-<pre><code>wget -O TSC-x86_64.AppImage https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-x86_64.AppImage
-chmod +x TSC-x86_64.AppImage
-./TSC-x86_64.AppImage
+<p>Cada tabla muestra primero las versiones más recientes. Consulta el <a href="https://github.com/Secretchronicles/TSC/actions">estado de las compilaciones</a> para ver qué paquetes siguen en preparación.</p>
 
-# later, to update it in place:
-zsync https://secretchronicles.org/appimage/TSC-x86_64.AppImage.zsync
-</code></pre>
-<h3 id="repo-flatpak">Flatpak</h3>
-<p>Cualquier distribución con Flatpak, x86_64 y aarch64:</p>
-<pre><code>flatpak remote-add --if-not-exists --no-gpg-verify tsc \
-  https://secretchronicles.org/flatpak/tsc.flatpakrepo
-flatpak install tsc org.secretchronicles.TSC
-flatpak run org.secretchronicles.TSC
-</code></pre>
-<p>Los archivos sueltos de versiones anteriores están más abajo en esta página.</p>
-<!-- TSC-DOWNLOADS:START -->
+<span id="beta-version"></span>
+<span id="stable-version"></span>
 
-<h2 id="beta-version">Versión Beta</h2>
-
-<p>2.2.0-beta3 se publicó el 2026-12-09. Sus paquetes están adjuntos a la <a href="https://github.com/Secretchronicles/TSC/releases/tag/v2.2.0-beta3">versión de GitHub</a> y se enumeran a continuación.</p>
-
-<p>Los paquetes restantes y sus archivos de sumas de verificación aparecerán en la <a href="https://github.com/Secretchronicles/TSC/releases/tag/v2.2.0-beta3">página de la versión</a> a medida que se publiquen. Consulta el <a href="https://github.com/Secretchronicles/TSC/actions">estado de las compilaciones</a> en GitHub.</p>
-
-<p>Cada <code>.deb</code> de Debian y Ubuntu de abajo necesita además que se instale junto a él el paquete de datos compartido <code>TSC-2.2.0-beta3-data-all.deb</code>.</p>
-
-<h3 id="beta-appimage">AppImage</h3>
+<span id="beta-windows"></span>
+<h2 id="downloads-windows">Windows</h2>
 
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:windows:START -->
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Windows (64 bits)</td>
+    <td>64 bits x86</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.exe">TSC-2.2.0-beta3-win64.exe</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.exe.md5sum">MD5</a><br /><code>6bcbd8b97e881e06b7625e355e85f1ea</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.exe.sha256sum">SHA256</a><br /><code>abe625e8b8cee5f67b89e167bcadf6cd90c4b7e8e5313dfa137cb3f57c1aaac3</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Windows (64 bits)</td>
+    <td>64 bits x86</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.7z">TSC-2.2.0-beta3-win64.7z</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.7z.md5sum">MD5</a><br /><code>915bd3e7077430fa8360c6f78ed120d8</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.7z.sha256sum">SHA256</a><br /><code>5ea59481b33c8865769f6c7e0f0f1f227d3aa82b8129f1bc1b8d94a6652f9f3f</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.1.0</td>
+    <td>Windows 7 y versiones posteriores</td>
+    <td>x86 de 64 bits</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win64.exe">TSC-2.1.0-win64.exe</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    Suma MD5:<br /><code>88dffbc684d6897498b123922098069a</code><br />
+    Hash SHA256:<br /><code>f5a64dd4f4a789792754f9ef86162ac78a01b13f69a2cb11265bb3954ad0670d</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.1.0</td>
+    <td>Windows 7 y versiones posteriores</td>
+    <td>x86 de 64 bits</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win64-debug.exe">TSC-2.1.0-win64-debug.exe <em>(debug)</em></a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    Suma MD5:<br /><code>8fcb0c25ff59d72bb507c028cf6d7d72</code><br />
+    Hash SHA256:<br /><code>33b227a5f1693bfc950ef029f2a11fef9665d7351f10cbec2f0efc43c203986b</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.1.0</td>
+    <td>Windows 7 y versiones posteriores</td>
+    <td>x86 de 32 bits</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win32.exe">TSC-2.1.0-win32.exe</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    Suma MD5:<br /><code>19c2fd83778a81d7e9a1abb6a6996a34</code><br />
+    Hash SHA256:<br /><code>5def6edeb8f1d293b49b16ef88a1d41ab3c593cc53c1f5299d7b321723b3b524</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.1.0</td>
+    <td>Windows 7 y versiones posteriores</td>
+    <td>x86 de 32 bits</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win32-debug.exe">TSC-2.1.0-win32-debug.exe <em>(debug)</em></a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    Suma MD5:<br /><code>908aca8421448e322e596bd5658fc610</code><br />
+    Hash SHA256:<br /><code>a4bd65ededd6bbc4bc48685ee91ec51dfda06da6bcda77185509edfbd9f21823</code>
+    </details>
+  </td>
+  </tr>
+<!-- TSC-DOWNLOADS:windows:END -->
+</table>
+
+<span id="beta-mac"></span>
+<h2 id="downloads-mac">macOS</h2>
+
+<table class="downloads">
+  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:mac:START -->
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>macOS</td>
+    <td>macos26 arm64</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-macos26-arm64.dmg">TSC-2.2.0-beta3-macos26-arm64.dmg</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-macos26-arm64.dmg.md5sum">MD5</a><br /><code>836f13a269e9f0f0c3adee1446e00517</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-macos26-arm64.dmg.sha256sum">SHA256</a><br /><code>629f27af2dea1950d979bb810dea37a96581eff5e8ec391da4671f594b694f5c</code>
+    </details>
+  </td>
+  </tr>
+<!-- TSC-DOWNLOADS:mac:END -->
+</table>
+
+<h2 id="downloads-raspi">Raspberry Pi OS</h2>
+
+<table class="downloads">
+  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:raspi:START -->
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Raspberry Pi OS (AppImage)</td>
+    <td>64 bits ARM</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage">TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage.md5sum">MD5</a><br /><code>f21898367ac811979f34566508d5daf2</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage.sha256sum">SHA256</a><br /><code>24bfebedcc9dadb31ce0b2a902f9c0ae512227fea4bde9cc21652c645f5fd61c</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Raspberry Pi OS (AppImage)</td>
+    <td>armhf (32 bits ARM)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-armhf.AppImage">TSC-2.2.0-beta3-raspberrypios-armhf.AppImage</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-armhf.AppImage.md5sum">MD5</a><br /><code>6bb2f92a551c6b8f2a7a4c282f80deff</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-armhf.AppImage.sha256sum">SHA256</a><br /><code>2e5d1fa4a7f8328cf34e6aceb8447ee7e5a7bfc79aeb5f7b861032d81c88b731</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.1.0</td>
+    <td>Raspberry Pi OS (RasPi 3/4)</td>
+    <td>armhf (ARM de 32 bits)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-armhf.deb">TSC-2.1.0-armhf.deb</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    Suma MD5:<br /><code>81e1f94fe87c8ff5a2c6989980fd58cd</code><br />
+    Hash SHA256:<br /><code>5dac49ae91180478cbc4ef12211025e9b460722a57274d0633b2d2ec02fa4ec2</code>
+    </details>
+  </td>
+  </tr>
+<!-- TSC-DOWNLOADS:raspi:END -->
+</table>
+
+<span id="beta-appimage"></span>
+<h2 id="downloads-appimage">AppImage</h2>
+
+<table class="downloads">
+  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:appimage:START -->
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución de Linux</td>
@@ -121,40 +255,15 @@ flatpak run org.secretchronicles.TSC
     </details>
   </td>
   </tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Cualquier distribución de Linux</td>
-    <td>Raspberry Pi OS - 64 bits ARM</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage">TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage.md5sum">MD5</a><br /><code>f21898367ac811979f34566508d5daf2</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-aarch64.AppImage.sha256sum">SHA256</a><br /><code>24bfebedcc9dadb31ce0b2a902f9c0ae512227fea4bde9cc21652c645f5fd61c</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Cualquier distribución de Linux</td>
-    <td>Raspberry Pi OS - armhf (32 bits ARM)</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-armhf.AppImage">TSC-2.2.0-beta3-raspberrypios-armhf.AppImage</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-armhf.AppImage.md5sum">MD5</a><br /><code>6bb2f92a551c6b8f2a7a4c282f80deff</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-raspberrypios-armhf.AppImage.sha256sum">SHA256</a><br /><code>2e5d1fa4a7f8328cf34e6aceb8447ee7e5a7bfc79aeb5f7b861032d81c88b731</code>
-    </details>
-  </td>
-  </tr>
+<!-- TSC-DOWNLOADS:appimage:END -->
 </table>
 
-<h3 id="beta-flatpak">Flatpak</h3>
+<span id="beta-flatpak"></span>
+<h2 id="downloads-flatpak">Flatpak</h2>
 
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:flatpak:START -->
   <tr>
     <td>2.2.0-beta3</td>
     <td>Cualquier distribución con Flatpak</td>
@@ -183,46 +292,15 @@ flatpak run org.secretchronicles.TSC
     </details>
   </td>
   </tr>
+<!-- TSC-DOWNLOADS:flatpak:END -->
 </table>
 
-<h3 id="beta-windows">Windows</h3>
+<span id="beta-deb-resolute"></span>
+<h2 id="downloads-ubuntu">Ubuntu y Linux Mint</h2>
 
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Windows (64 bits)</td>
-    <td>64 bits x86</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.exe">TSC-2.2.0-beta3-win64.exe</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.exe.md5sum">MD5</a><br /><code>6bcbd8b97e881e06b7625e355e85f1ea</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.exe.sha256sum">SHA256</a><br /><code>abe625e8b8cee5f67b89e167bcadf6cd90c4b7e8e5313dfa137cb3f57c1aaac3</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Windows (64 bits)</td>
-    <td>64 bits x86</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.7z">TSC-2.2.0-beta3-win64.7z</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.7z.md5sum">MD5</a><br /><code>915bd3e7077430fa8360c6f78ed120d8</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-win64.7z.sha256sum">SHA256</a><br /><code>5ea59481b33c8865769f6c7e0f0f1f227d3aa82b8129f1bc1b8d94a6652f9f3f</code>
-    </details>
-  </td>
-  </tr>
-</table>
-
-<h3 id="beta-deb-resolute">Ubuntu 26.04 Resolute Raccoon</h3>
-
-<table class="downloads">
-  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:ubuntu:START -->
   <tr>
     <td>2.2.0-beta3</td>
     <td>Ubuntu 26.04 Resolute Raccoon</td>
@@ -307,204 +385,6 @@ flatpak run org.secretchronicles.TSC
     </details>
   </td>
   </tr>
-</table>
-
-<h3 id="beta-deb-forky">Debian 14 Forky</h3>
-
-<table class="downloads">
-  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Debian 14 Forky</td>
-    <td>amd64 (64 bits x86)</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-amd64.deb">TSC-2.2.0-beta3-forky-amd64.deb</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-amd64.deb.md5sum">MD5</a><br /><code>1ce04033014f18e789e6bcce2663995f</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-amd64.deb.sha256sum">SHA256</a><br /><code>6b42331bf57367b4f97abdcf2654f3bd4cdeb66c2e6b9e297555fb0f1459cadf</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Debian 14 Forky</td>
-    <td>arm64 (64 bits ARM)</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-arm64.deb">TSC-2.2.0-beta3-forky-arm64.deb</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-arm64.deb.md5sum">MD5</a><br /><code>4e37b699180eb0b0cfea0de5664eaea4</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-arm64.deb.sha256sum">SHA256</a><br /><code>d94dbb8aaff2c1ee8c4014b712194dab2f6768b920f52712f70010e094348c33</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Debian 14 Forky</td>
-    <td>armhf (32 bits ARM)</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-armhf.deb">TSC-2.2.0-beta3-forky-armhf.deb</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-armhf.deb.md5sum">MD5</a><br /><code>1a616a3f9c7e8777cdca315fd2c8268d</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-armhf.deb.sha256sum">SHA256</a><br /><code>4e82ce786a4cfd300cc62248849571af123fb0e8e9626b069e5fef2a7a3466c0</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Debian 14 Forky</td>
-    <td>ppc64el (PowerPC)</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-ppc64el.deb">TSC-2.2.0-beta3-forky-ppc64el.deb</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-ppc64el.deb.md5sum">MD5</a><br /><code>c975ef7dc8337c08cee6a1b82309fcee</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-ppc64el.deb.sha256sum">SHA256</a><br /><code>74b36684652f16b4c88706aac82b60e1d1583fe70fed0b8c3a5530c839b83568</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Debian 14 Forky</td>
-    <td>riscv64 (RISC-V)</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-riscv64.deb">TSC-2.2.0-beta3-forky-riscv64.deb</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-riscv64.deb.md5sum">MD5</a><br /><code>5eabab5207a2a322f85f4757ceba220d</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-riscv64.deb.sha256sum">SHA256</a><br /><code>77bba401e2f5800864eb3d06c9aa07caed2d1ddf7ca7ca1dd96fc4d786037eb8</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Debian 14 Forky</td>
-    <td>s390x (IBM Z)</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-s390x.deb">TSC-2.2.0-beta3-forky-s390x.deb</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-s390x.deb.md5sum">MD5</a><br /><code>d2fd56cc3a575ac5d5771e6afcd15ad4</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-s390x.deb.sha256sum">SHA256</a><br /><code>da50094accd3b26acbf2bda7af509e6dc2300dab9469ce13d8e67c3533a36a86</code>
-    </details>
-  </td>
-  </tr>
-</table>
-
-<h3 id="beta-mac">macOS</h3>
-
-<table class="downloads">
-  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>macOS</td>
-    <td>macos26 arm64</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-macos26-arm64.dmg">TSC-2.2.0-beta3-macos26-arm64.dmg</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-macos26-arm64.dmg.md5sum">MD5</a><br /><code>836f13a269e9f0f0c3adee1446e00517</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-macos26-arm64.dmg.sha256sum">SHA256</a><br /><code>629f27af2dea1950d979bb810dea37a96581eff5e8ec391da4671f594b694f5c</code>
-    </details>
-  </td>
-  </tr>
-</table>
-
-<h3 id="beta-data">Paquete de datos compartido</h3>
-
-<table class="downloads">
-  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Paquete de datos compartido</td>
-    <td>todas</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.md5sum">MD5</a><br /><code>9fb425b8eddaa8e745da7d6ab701f0b7</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.sha256sum">SHA256</a><br /><code>fa13c2d400754f7983f82ceff61675571b6211c11a3fed13f09c949f51bb984a</code>
-    </details>
-  </td>
-  </tr>
-</table>
-<!-- TSC-DOWNLOADS:END -->
-<h2 id="stable-version">Versión estable</h2>
-<p>La versión estable es la 2.1.0, publicada el 17 de mayo de 2020.</p>
-<p>Lo más nuevo arriba en cada tabla, lo más antiguo abajo. Pulse <em>Sumas de verificación</em> para comprobar una descarga con sus sumas MD5 y SHA256.</p>
-<h3 id="downloads-windows">Windows</h3>
-<table class="downloads">
-  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
-  <tr>
-    <td>2.1.0</td>
-    <td>Windows 7 y versiones posteriores</td>
-    <td>x86 de 64 bits</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win64.exe">TSC-2.1.0-win64.exe</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    Suma MD5:<br /><code>88dffbc684d6897498b123922098069a</code><br />
-    Hash SHA256:<br /><code>f5a64dd4f4a789792754f9ef86162ac78a01b13f69a2cb11265bb3954ad0670d</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.1.0</td>
-    <td>Windows 7 y versiones posteriores</td>
-    <td>x86 de 64 bits</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win64-debug.exe">TSC-2.1.0-win64-debug.exe <em>(debug)</em></a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    Suma MD5:<br /><code>8fcb0c25ff59d72bb507c028cf6d7d72</code><br />
-    Hash SHA256:<br /><code>33b227a5f1693bfc950ef029f2a11fef9665d7351f10cbec2f0efc43c203986b</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.1.0</td>
-    <td>Windows 7 y versiones posteriores</td>
-    <td>x86 de 32 bits</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win32.exe">TSC-2.1.0-win32.exe</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    Suma MD5:<br /><code>19c2fd83778a81d7e9a1abb6a6996a34</code><br />
-    Hash SHA256:<br /><code>5def6edeb8f1d293b49b16ef88a1d41ab3c593cc53c1f5299d7b321723b3b524</code>
-    </details>
-  </td>
-  </tr>
-  <tr>
-    <td>2.1.0</td>
-    <td>Windows 7 y versiones posteriores</td>
-    <td>x86 de 32 bits</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-win32-debug.exe">TSC-2.1.0-win32-debug.exe <em>(debug)</em></a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    Suma MD5:<br /><code>908aca8421448e322e596bd5658fc610</code><br />
-    Hash SHA256:<br /><code>a4bd65ededd6bbc4bc48685ee91ec51dfda06da6bcda77185509edfbd9f21823</code>
-    </details>
-  </td>
-  </tr>
-</table>
-<h3 id="downloads-ubuntu">Ubuntu y Linux Mint</h3>
-<table class="downloads">
-  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
   <tr>
     <td>2.1.0</td>
     <td>Ubuntu 24.04 LTS Noble Numbat</td>
@@ -715,10 +595,99 @@ flatpak run org.secretchronicles.TSC
     </details>
   </td>
   </tr>
+<!-- TSC-DOWNLOADS:ubuntu:END -->
 </table>
-<h3 id="downloads-debian">Debian</h3>
+
+<span id="beta-deb-forky"></span>
+<h2 id="downloads-debian">Debian</h2>
+
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:debian:START -->
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Debian 14 Forky</td>
+    <td>amd64 (64 bits x86)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-amd64.deb">TSC-2.2.0-beta3-forky-amd64.deb</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-amd64.deb.md5sum">MD5</a><br /><code>1ce04033014f18e789e6bcce2663995f</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-amd64.deb.sha256sum">SHA256</a><br /><code>6b42331bf57367b4f97abdcf2654f3bd4cdeb66c2e6b9e297555fb0f1459cadf</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Debian 14 Forky</td>
+    <td>arm64 (64 bits ARM)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-arm64.deb">TSC-2.2.0-beta3-forky-arm64.deb</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-arm64.deb.md5sum">MD5</a><br /><code>4e37b699180eb0b0cfea0de5664eaea4</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-arm64.deb.sha256sum">SHA256</a><br /><code>d94dbb8aaff2c1ee8c4014b712194dab2f6768b920f52712f70010e094348c33</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Debian 14 Forky</td>
+    <td>armhf (32 bits ARM)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-armhf.deb">TSC-2.2.0-beta3-forky-armhf.deb</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-armhf.deb.md5sum">MD5</a><br /><code>1a616a3f9c7e8777cdca315fd2c8268d</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-armhf.deb.sha256sum">SHA256</a><br /><code>4e82ce786a4cfd300cc62248849571af123fb0e8e9626b069e5fef2a7a3466c0</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Debian 14 Forky</td>
+    <td>ppc64el (PowerPC)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-ppc64el.deb">TSC-2.2.0-beta3-forky-ppc64el.deb</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-ppc64el.deb.md5sum">MD5</a><br /><code>c975ef7dc8337c08cee6a1b82309fcee</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-ppc64el.deb.sha256sum">SHA256</a><br /><code>74b36684652f16b4c88706aac82b60e1d1583fe70fed0b8c3a5530c839b83568</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Debian 14 Forky</td>
+    <td>riscv64 (RISC-V)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-riscv64.deb">TSC-2.2.0-beta3-forky-riscv64.deb</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-riscv64.deb.md5sum">MD5</a><br /><code>5eabab5207a2a322f85f4757ceba220d</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-riscv64.deb.sha256sum">SHA256</a><br /><code>77bba401e2f5800864eb3d06c9aa07caed2d1ddf7ca7ca1dd96fc4d786037eb8</code>
+    </details>
+  </td>
+  </tr>
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Debian 14 Forky</td>
+    <td>s390x (IBM Z)</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-s390x.deb">TSC-2.2.0-beta3-forky-s390x.deb</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-s390x.deb.md5sum">MD5</a><br /><code>d2fd56cc3a575ac5d5771e6afcd15ad4</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-forky-s390x.deb.sha256sum">SHA256</a><br /><code>da50094accd3b26acbf2bda7af509e6dc2300dab9469ce13d8e67c3533a36a86</code>
+    </details>
+  </td>
+  </tr>
   <tr>
     <td>2.1.0</td>
     <td>Debian Sid Unstable</td>
@@ -831,28 +800,37 @@ flatpak run org.secretchronicles.TSC
     </details>
   </td>
   </tr>
+<!-- TSC-DOWNLOADS:debian:END -->
 </table>
-<h3 id="downloads-raspi">Raspberry Pi OS</h3>
+
+<span id="beta-data"></span>
+<h2 id="downloads-data">Paquete de datos compartido</h2>
+
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:data:START -->
   <tr>
-    <td>2.1.0</td>
-    <td>Raspberry Pi OS (RasPi 3/4)</td>
-    <td>armhf (ARM de 32 bits)</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.1.0/TSC-2.1.0-armhf.deb">TSC-2.1.0-armhf.deb</a></td>
+    <td>2.2.0-beta3</td>
+    <td>Paquete de datos compartido</td>
+    <td>todas</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
     <td>
     <details>
     <summary>Sumas de verificación</summary>
 
-    Suma MD5:<br /><code>81e1f94fe87c8ff5a2c6989980fd58cd</code><br />
-    Hash SHA256:<br /><code>5dac49ae91180478cbc4ef12211025e9b460722a57274d0633b2d2ec02fa4ec2</code>
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.md5sum">MD5</a><br /><code>9fb425b8eddaa8e745da7d6ab701f0b7</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.sha256sum">SHA256</a><br /><code>fa13c2d400754f7983f82ceff61675571b6211c11a3fed13f09c949f51bb984a</code>
     </details>
   </td>
   </tr>
+<!-- TSC-DOWNLOADS:data:END -->
 </table>
-<h3 id="downloads-source">Código fuente</h3>
+
+<h2 id="downloads-source">Código fuente</h2>
+
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:source:START -->
   <tr>
     <td>2.1.0</td>
     <td>Código fuente</td>
@@ -868,11 +846,50 @@ flatpak run org.secretchronicles.TSC
     </details>
   </td>
   </tr>
+<!-- TSC-DOWNLOADS:source:END -->
 </table>
-<h3 id="windows">Windows</h3>
-<p>Sigue los pasos del instalador de Windows.</p>
+
 <h3 id="bootable-usb-image-for-x86-and-x64">Imagen USB de arranque para x86 y x64</h3>
 <p><a href="https://secretchronicles.org/es/news/2020/11/13/bootable-usb-image-available/">Más detalles</a></p>
+
+<h3 id="bootable-usb-image">Imagen USB de arranque</h3>
+<p><a href="/es/news/2018/06/16/bootable-usb-image-available">Anuncio y descarga de la imagen USB de arranque</a> <br/><br/></p>
+
+<h2 id="installation">Instalación</h2>
+
+<p>Si un paquete de Debian o Ubuntu lo requiere, instala también el paquete de datos de la misma versión.</p>
+
+<h2 id="package-repositories">Repositorios de paquetes</h2>
+<p>Un repositorio instala TSC con el gestor de paquetes de su propio sistema y lo mantiene actualizado después, así que no hace falta volver a esta página para la siguiente versión. Todo en ellos lo construyen los flujos de trabajo del <a href="https://github.com/Secretchronicles/TSC">repositorio de TSC</a> y se sirve desde los archivos adjuntos a una <a href="https://github.com/Secretchronicles/TSC/releases">publicación de GitHub</a>.</p>
+<p><b>Estos repositorios todavía no están firmados.</b> Firmarlos necesita una clave GPG, que es un secreto que la compilación no puede inventarse, así que las órdenes de abajo le dicen a su gestor de paquetes que confíe en ellos sin clave. Eso significa confiar en quien sirve estos archivos. Los <a href="https://github.com/Secretchronicles/TSC/blob/devel/.github/workflows/Deb.yml">flujos de trabajo</a> indican qué cambiar cuando exista una clave.</p>
+<h3 id="repo-apt">Debian y Ubuntu (apt)</h3>
+<p>Ubuntu 26.04 y Debian 14 y posteriores — son las versiones que incluyen SFML 3, que TSC necesita. En versiones anteriores, use el AppImage o el Flatpak.</p>
+<pre><code>sudo mkdir -p /etc/apt/sources.list.d
+echo 'deb [trusted=yes] https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/ ./' \
+  | sudo tee /etc/apt/sources.list.d/tsc.list
+sudo apt update
+sudo apt install tsc
+</code></pre>
+<p>Después ábrelo desde el menú de aplicaciones o ejecute <code>tsc</code>.</p>
+<h3 id="repo-appimage">AppImage</h3>
+<p>Un solo archivo que funciona en cualquier distribución de Linux sin instalarlo. <code>zsync</code> lo actualiza en el sitio en vez de descargarlo entero:</p>
+<pre><code>wget -O TSC-x86_64.AppImage https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-x86_64.AppImage
+chmod +x TSC-x86_64.AppImage
+./TSC-x86_64.AppImage
+
+# later, to update it in place:
+zsync https://secretchronicles.org/appimage/TSC-x86_64.AppImage.zsync
+</code></pre>
+<h3 id="repo-flatpak">Flatpak</h3>
+<p>Cualquier distribución con Flatpak, x86_64 y aarch64:</p>
+<pre><code>flatpak remote-add --if-not-exists --no-gpg-verify tsc \
+  https://secretchronicles.org/flatpak/tsc.flatpakrepo
+flatpak install tsc org.secretchronicles.TSC
+flatpak run org.secretchronicles.TSC
+</code></pre>
+
+<h3 id="windows">Windows</h3>
+<p>Sigue los pasos del instalador de Windows.</p>
 <h3 id="deb-packages">.deb paquetes</h3>
 <p>Para instalar un paquete <code>.deb</code>, ábrelo con el gestor de archivos. Si se abre como archivo comprimido, ciérralo, haz clic con el botón derecho y selecciona el instalador de paquetes.</p>
 <p>Para instalarlo desde la terminal, cambia primero a la carpeta donde descargaste el paquete:</p>
@@ -883,11 +900,8 @@ flatpak run org.secretchronicles.TSC
 </code></pre>
 <p>APT instalará el paquete y todas sus dependencias. Después podrás abrir The Secret Chronicles of Dr. M. desde el menú de aplicaciones o con el comando <code>tsc</code>.</p>
 <p>Usa <code>apt</code> para instalar archivos <code>.deb</code> locales. También puedes usar <code>dpkg -i</code> y luego <code>apt-get install -f</code> para resolver las dependencias.</p>
-<h3 id="bootable-usb-image">Imagen USB de arranque</h3>
-<p><a href="/es/news/2018/06/16/bootable-usb-image-available">Anuncio y descarga de la imagen USB de arranque</a> <br/><br/></p>
-<h2 id="unstable-versions">Versiones inestables</h2>
-<p>En esta sección se ofrecen binarios precompilados de versiones inestables cuando están disponibles.</p>
-<p>Por el momento no hay binarios de versiones inestables disponibles en esta sección.</p>
+<span id="unstable-versions"></span>
+
 <h2 id="git-access">Acceso mediante Git</h2>
 <p>El proyecto está <a href="https://github.com/Secretchronicles/TSC">alojado en GitHub</a>. Puedes clonar el repositorio con este comando:</p>
 <pre><code>$ git clone --recursive git://github.com/Secretchronicles/TSC.git
