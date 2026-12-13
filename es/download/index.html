@@ -295,8 +295,35 @@
 <!-- TSC-DOWNLOADS:flatpak:END -->
 </table>
 
+<span id="beta-data"></span>
+<h2 id="downloads-data">Paquete de datos compartido</h2>
+
+<p>Si un paquete de Ubuntu o Debian necesita los datos compartidos, descarga el <code>-data-all.deb</code> de la misma versión de TSC. Sirve para todas las arquitecturas.</p>
+
+<table class="downloads">
+  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
+<!-- TSC-DOWNLOADS:data:START -->
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Paquete de datos compartido</td>
+    <td>todas</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
+    <td>
+    <details>
+    <summary>Sumas de verificación</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.md5sum">MD5</a><br /><code>9fb425b8eddaa8e745da7d6ab701f0b7</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.sha256sum">SHA256</a><br /><code>fa13c2d400754f7983f82ceff61675571b6211c11a3fed13f09c949f51bb984a</code>
+    </details>
+  </td>
+  </tr>
+<!-- TSC-DOWNLOADS:data:END -->
+</table>
+
 <span id="beta-deb-resolute"></span>
 <h2 id="downloads-ubuntu">Ubuntu y Linux Mint</h2>
+
+<p>Si el paquete necesita datos compartidos, descarga primero el <a href="#downloads-data">paquete de datos de la misma versión</a>.</p>
 
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
@@ -601,6 +628,8 @@
 <span id="beta-deb-forky"></span>
 <h2 id="downloads-debian">Debian</h2>
 
+<p>Si el paquete necesita datos compartidos, descarga primero el <a href="#downloads-data">paquete de datos de la misma versión</a>.</p>
+
 <table class="downloads">
   <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
 <!-- TSC-DOWNLOADS:debian:START -->
@@ -803,29 +832,6 @@
 <!-- TSC-DOWNLOADS:debian:END -->
 </table>
 
-<span id="beta-data"></span>
-<h2 id="downloads-data">Paquete de datos compartido</h2>
-
-<table class="downloads">
-  <tr><th>Versión</th><th>Plataforma</th><th>CPU</th><th>Descarga</th><th>Sumas de verificación</th></tr>
-<!-- TSC-DOWNLOADS:data:START -->
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Paquete de datos compartido</td>
-    <td>todas</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
-    <td>
-    <details>
-    <summary>Sumas de verificación</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.md5sum">MD5</a><br /><code>9fb425b8eddaa8e745da7d6ab701f0b7</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.sha256sum">SHA256</a><br /><code>fa13c2d400754f7983f82ceff61675571b6211c11a3fed13f09c949f51bb984a</code>
-    </details>
-  </td>
-  </tr>
-<!-- TSC-DOWNLOADS:data:END -->
-</table>
-
 <h2 id="downloads-source">Código fuente</h2>
 
 <table class="downloads">
@@ -856,8 +862,6 @@
 <p><a href="/es/news/2018/06/16/bootable-usb-image-available">Anuncio y descarga de la imagen USB de arranque</a> <br/><br/></p>
 
 <h2 id="installation">Instalación</h2>
-
-<p>Si un paquete de Debian o Ubuntu lo requiere, instala también el paquete de datos de la misma versión.</p>
 
 <h2 id="package-repositories">Repositorios de paquetes</h2>
 <p>Un repositorio instala TSC con el gestor de paquetes de su propio sistema y lo mantiene actualizado después, así que no hace falta volver a esta página para la siguiente versión. Todo en ellos lo construyen los flujos de trabajo del <a href="https://github.com/Secretchronicles/TSC">repositorio de TSC</a> y se sirve desde los archivos adjuntos a una <a href="https://github.com/Secretchronicles/TSC/releases">publicación de GitHub</a>.</p>

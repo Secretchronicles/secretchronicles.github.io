@@ -303,8 +303,35 @@
 <!-- TSC-DOWNLOADS:flatpak:END -->
 </table>
 
+<span id="beta-data"></span>
+<h2 id="downloads-data">Gemeinsames Datenpaket</h2>
+
+<p>Wenn ein Ubuntu- oder Debian-Paket gemeinsame Daten benötigt, lade das <code>-data-all.deb</code>-Paket derselben TSC-Version herunter. Es funktioniert auf allen Prozessorarchitekturen.</p>
+
+<table class="downloads">
+  <tr><th>Version</th><th>Plattform</th><th>CPU</th><th>Download</th><th>Prüfsummen</th></tr>
+<!-- TSC-DOWNLOADS:data:START -->
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Gemeinsames Datenpaket</td>
+    <td>alle</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
+    <td>
+    <details>
+    <summary>Prüfsummen</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.md5sum">MD5</a><br /><code>9fb425b8eddaa8e745da7d6ab701f0b7</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.sha256sum">SHA256</a><br /><code>fa13c2d400754f7983f82ceff61675571b6211c11a3fed13f09c949f51bb984a</code>
+    </details>
+  </td>
+  </tr>
+<!-- TSC-DOWNLOADS:data:END -->
+</table>
+
 <span id="beta-deb-resolute"></span>
 <h2 id="downloads-ubuntu">Ubuntu und Linux Mint</h2>
+
+<p>Wenn das Paket gemeinsame Daten benötigt, lade zuerst das <a href="#downloads-data">passende gemeinsame Datenpaket</a> herunter.</p>
 
 <table class="downloads">
   <tr><th>Version</th><th>Plattform</th><th>CPU</th><th>Download</th><th>Prüfsummen</th></tr>
@@ -609,6 +636,8 @@
 <span id="beta-deb-forky"></span>
 <h2 id="downloads-debian">Debian</h2>
 
+<p>Wenn das Paket gemeinsame Daten benötigt, lade zuerst das <a href="#downloads-data">passende gemeinsame Datenpaket</a> herunter.</p>
+
 <table class="downloads">
   <tr><th>Version</th><th>Plattform</th><th>CPU</th><th>Download</th><th>Prüfsummen</th></tr>
 <!-- TSC-DOWNLOADS:debian:START -->
@@ -811,29 +840,6 @@
 <!-- TSC-DOWNLOADS:debian:END -->
 </table>
 
-<span id="beta-data"></span>
-<h2 id="downloads-data">Gemeinsames Datenpaket</h2>
-
-<table class="downloads">
-  <tr><th>Version</th><th>Plattform</th><th>CPU</th><th>Download</th><th>Prüfsummen</th></tr>
-<!-- TSC-DOWNLOADS:data:START -->
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Gemeinsames Datenpaket</td>
-    <td>alle</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
-    <td>
-    <details>
-    <summary>Prüfsummen</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.md5sum">MD5</a><br /><code>9fb425b8eddaa8e745da7d6ab701f0b7</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.sha256sum">SHA256</a><br /><code>fa13c2d400754f7983f82ceff61675571b6211c11a3fed13f09c949f51bb984a</code>
-    </details>
-  </td>
-  </tr>
-<!-- TSC-DOWNLOADS:data:END -->
-</table>
-
 <h2 id="downloads-source">Quellcode</h2>
 
 <table class="downloads">
@@ -866,8 +872,6 @@
 <p><a href="/de/news/2018/06/16/bootable-usb-image-available/">Ankündigung und Download des bootfähigen USB-Abbilds</a></p>
 
 <h2 id="installation">Installation</h2>
-
-<p>Installiere bei Bedarf zu einem Debian- oder Ubuntu-Paket das gemeinsame Datenpaket derselben Version.</p>
 
 <h2 id="package-repositories">Paketquellen</h2>
 

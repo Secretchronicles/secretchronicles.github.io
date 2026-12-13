@@ -306,8 +306,35 @@ but please note that outdated releases are unsupported.</p>
 <!-- TSC-DOWNLOADS:flatpak:END -->
 </table>
 
+<span id="beta-data"></span>
+<h2 id="downloads-data">Shared data package</h2>
+
+<p>For Ubuntu or Debian packages that require shared data, download the <code>-data-all.deb</code> for the same TSC version. It works on every CPU architecture.</p>
+
+<table class="downloads">
+  <tr><th>Version</th><th>Platform</th><th>CPU</th><th>Download</th><th>Checksums</th></tr>
+<!-- TSC-DOWNLOADS:data:START -->
+  <tr>
+    <td>2.2.0-beta3</td>
+    <td>Shared data package</td>
+    <td>all</td>
+    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
+    <td>
+    <details>
+    <summary>Checksums</summary>
+
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.md5sum">MD5</a><br /><code>9fb425b8eddaa8e745da7d6ab701f0b7</code><br />
+    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.sha256sum">SHA256</a><br /><code>fa13c2d400754f7983f82ceff61675571b6211c11a3fed13f09c949f51bb984a</code>
+    </details>
+  </td>
+  </tr>
+<!-- TSC-DOWNLOADS:data:END -->
+</table>
+
 <span id="beta-deb-resolute"></span>
 <h2 id="downloads-ubuntu">Ubuntu and Linux Mint</h2>
+
+<p>If your package requires shared data, download the <a href="#downloads-data">matching shared data package</a> first.</p>
 
 <table class="downloads">
   <tr><th>Version</th><th>Platform</th><th>CPU</th><th>Download</th><th>Checksums</th></tr>
@@ -612,6 +639,8 @@ but please note that outdated releases are unsupported.</p>
 <span id="beta-deb-forky"></span>
 <h2 id="downloads-debian">Debian</h2>
 
+<p>If your package requires shared data, download the <a href="#downloads-data">matching shared data package</a> first.</p>
+
 <table class="downloads">
   <tr><th>Version</th><th>Platform</th><th>CPU</th><th>Download</th><th>Checksums</th></tr>
 <!-- TSC-DOWNLOADS:debian:START -->
@@ -814,29 +843,6 @@ but please note that outdated releases are unsupported.</p>
 <!-- TSC-DOWNLOADS:debian:END -->
 </table>
 
-<span id="beta-data"></span>
-<h2 id="downloads-data">Shared data package</h2>
-
-<table class="downloads">
-  <tr><th>Version</th><th>Platform</th><th>CPU</th><th>Download</th><th>Checksums</th></tr>
-<!-- TSC-DOWNLOADS:data:START -->
-  <tr>
-    <td>2.2.0-beta3</td>
-    <td>Shared data package</td>
-    <td>all</td>
-    <td><a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb">TSC-2.2.0-beta3-data-all.deb</a></td>
-    <td>
-    <details>
-    <summary>Checksums</summary>
-
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.md5sum">MD5</a><br /><code>9fb425b8eddaa8e745da7d6ab701f0b7</code><br />
-    <a href="https://github.com/Secretchronicles/TSC/releases/download/v2.2.0-beta3/TSC-2.2.0-beta3-data-all.deb.sha256sum">SHA256</a><br /><code>fa13c2d400754f7983f82ceff61675571b6211c11a3fed13f09c949f51bb984a</code>
-    </details>
-  </td>
-  </tr>
-<!-- TSC-DOWNLOADS:data:END -->
-</table>
-
 <h2 id="downloads-source">Source code</h2>
 
 <table class="downloads">
@@ -870,8 +876,6 @@ but please note that outdated releases are unsupported.</p>
 <br /><br /></p>
 
 <h2 id="installation">Installation</h2>
-
-<p>Install the shared data package for the same release when a Debian or Ubuntu package requires it.</p>
 
 <h2 id="package-repositories">Package repositories</h2>
 
