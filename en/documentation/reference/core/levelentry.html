@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class LevelEntry</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class LevelEntry</h1>
+<p>Parent: <a href="movingsprite.html">MovingSprite</a> </p>
+<p>A <i>level entry</i> can be used as a warp target for Alex even without scripting. It has a name under which it can be referenced from a <a href="levelexit.html">LevelExit</a> to make Alex change places. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Enter</dt><dd><p></p>
+<p>This event gets triggered when the level entry is activated, but after Alex has moved out of the warp area. That is, when this is an up-direction level entry, the event will not be triggered before Alex has completed his upwards move (but before eventual gravity is applied). </p>
+</dd></dl>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new()</code>
+</pre>
+<p>Creates a new instance of this class. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-name">name</h3>
+<pre class="callseqs"><code>name() → a_string</code>
+</pre>
+<p>Returns the name of the level entry. </p>
+
+<h3 id="im-name-3d">name=</h3>
+<pre class="callseqs"><code>name=( str )</code>
+</pre>
+<p>Set the name of the level entry. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>str</dt><dd><p>The new name of the level entry.</p>
+</dd></dl>
+
+<h3 id="im-type">type</h3>
+<pre class="callseqs"><code>type() → a_symbol</code>
+</pre>
+<p>Retrieve the entry’s type. See <a href="#im-type-3d">#type=</a> for a list of possible types. </p>
+
+<h3 id="im-type-3d">type=</h3>
+<pre class="callseqs"><code>type=( sym )</code>
+</pre>
+<p>Change the level entry’s type. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>sym</dt><dd><p></p>
+<p>The new type of the entry. One of the following symbols: </p>
+<dl><dt>C<:beam></dt><dd><p></p>
+<p>Make Alex immediately stand at the entry’s position. </p>
+</dd><dt>C<:warp></dt><dd><p></p>
+<p>Make Alex slowly move into the direction specified by <a href="movingsprite.html#im-direction">MovingSprite#direction</a>. This is useful for pipes. </p>
+</dd></dl>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

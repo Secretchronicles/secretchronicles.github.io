@@ -1,0 +1,208 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class MovingSprite</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class MovingSprite</h1>
+<p>Parent: <a href="sprite.html">Sprite</a> </p>
+<p>Everything that is moving on the screen is considered by TSC to be a <i>MovingSprite</i>. It is the superclass of most on-screen objects and as such the methods defined here are available to most other objects, e.g. the <a href="levelplayer.html">LevelPlayer</a> or <a href="enemy.html">enemies</a>. </p>
+<p>This class may not be instanciated directly. </p>
+<h2 id="Acceleration-and-velocity-">Acceleration and velocity </h2>
+<p>I hope you didn’t sleep in your physics lessons, because you will need your knowledge now. Remember: Velocity is <i>not</i> the same as acceleration. Velocity means you are currently moving along a given path in a given time. You may for example be moving in your car at 130 km/h, i.e. <i>in average</i> your car makes 130 kilometres in one hour. Acceleration is the process of altering the velocity, either positively or negatively. For example, if you have to brake, your velocity gets <i>reduced</i>. This is an acceleration. </p>
+<p>This difference gets really important when you calculate the distance actually passed by a moving object. The first formula below calculates that distance from a constantly moving, non-accelerating object, whereas the second formula assumes a constant acceleration. </p>
+<pre>s = v * t
+s = (1/2)at²
+</pre>
+<p>The next thing to know is that you don’t have constant acceleration in TSC. Calling methods like #accelerate! give them a one-time acceleration, just as if you throw something up into the air. While it continues to move upwards after it left your hand,  you don’t further accelerate it while it flies. But the gravity does — and does so constantly, always, first eating up the velocity you accelerated the object to, then bringing it to a halt (v = 0), and finally accelerating it in the other direction, i.e. towards the earth’s gravity centre. </p>
+<p>Keep this in mind when you call the methods on this class. Accelerating something doesn’t mean to put it at a specific velocity, but rather to add a delta value to its <i>current</i> velocity. TSC however allows you to cheat physics — rather than having to compute the acceleration you need to get an object to a desired velocity you can do magic and call one of the <tt>velocity=</tt> methods, which skip the acceleration step and directly assign a velocity to an object (no, you can’t do this in reality). After this however, the gravity and other overall forces still apply to the now moving object, deaccelerating and finally stopping it. </p>
+<p>I’m too lazy at the moment, but it should be possible to look up the value for <tt>g</tt> TSC uses and provide a formula that takes the constant negative acceleration it causes into account. The same could be done for the horizontal resistances, finally emitting a formula that allows you to exactly calculate how a once-accelerated object behaves. If you calculate such a formula, please add it in place of this text to the documentation. </p>
+<h2 id="Directions-">Directions </h2>
+<p>A moving sprite always has one or more directions it is "looking" into. While which directions are valid depends on the exact sprite being in use (e.g. a gee can’t have :left, or :right, but only :horizontal and :vertical), the common method to set these directions is <a href="#im-direction-3d">#direction=</a> defined in this class. </p>
+<p>As with "bare" sprites and coordinates, moving sprites have two attributes for directions: The normal, current direction; and the "initial direction", which specifys the looking direction at object creation time. Again, most sprites do not care about the initial directions, but those who do are really picky about it. If you try to only specify the current direction for Rokko, but not the initial one, he will just continue looking into the default direction (which is left). If you even activate him in this state, he is flying backwards! </p>
+<p>Again as with "bare" sprites, setting the initial direction via the <a href="#im-start_direction-3d">#start_direction=</a> method also sets the current direction, so you most likely don’t need both at once (unless you really want the backward-flying rokko). </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-accelerate-21">accelerate!</h3>
+<pre class="callseqs"><code>accelerate!( xadd, yadd )</code>
+</pre>
+<p>Add to both the horizontal and the vertical velocity at once. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>xadd</dt><dd><p>What to add to the horizontal velocity. May include fractions.</p>
+</dd><dt>yadd</dt><dd><p>What to add to the vertical velocity. May include fractions.</p>
+</dd></dl>
+
+<h3 id="im-accelerate_x-21">accelerate_x!</h3>
+<pre class="callseqs"><code>accelerate_x!( val )</code>
+</pre>
+<p>Add to the current horizontal velocity. </p>
+<h4 id="Parameter-">Parameter </h4>
+<dl><dt>val</dt><dd><p>The value to add. May include fractions.</p>
+</dd></dl>
+
+<h3 id="im-accelerate_y-21">accelerate_y!</h3>
+<pre class="callseqs"><code>accelerate_y!( val )</code>
+</pre>
+<p>Add to the current vertical velocity. </p>
+<h4 id="Parameter-">Parameter </h4>
+<dl><dt>val</dt><dd><p>The value to add. May include fractions.</p>
+</dd></dl>
+
+<h3 id="im-direction">direction</h3>
+<pre class="callseqs"><code>direction() → a_symbol</code>
+</pre>
+<p>The direction the sprite is "looking" in as a symbol. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>This method may return one of the following, self-explanatory symbols: </p>
+<pre>:undefined
+:left
+:right
+:up
+:down
+:up_left
+:up_right
+:down_left
+:down_right
+:left_up
+:left_down
+:horizontal
+:vertical
+:all
+:first
+:last
+</pre>
+<p>Not all of them are supported by all moving sprites (most only support <tt>:left</tt> and <tt>:right</tt>), but usually you can guess which ones are supported by looking at the images a sprite may use. The last five directions are a bit special, namely <tt>:horizontal</tt>, <tt>:vertical</tt> and <tt>:all</tt> may be returned for objects which support "looking" into more than one direction (e.g. a static enemy may return <tt>:all</tt>), and <tt>:first</tt> and <tt>:last</tt> can only be returned by waypoints on the world map, where scripting isn’t supported yet. </p>
+
+<h3 id="im-direction-3d">direction=</h3>
+<pre class="callseqs"><code>set_direction=( dir )</code>
+</pre>
+<p>Set the "looking" direction of the sprite. </p>
+<h4 id="Parameter-">Parameter </h4>
+<dl><dt>dir</dt><dd><p></p>
+<p>One of the looking directions supported by this sprite. See <a href="#im-direction">#direction</a> for a list of possible symbols. </p>
+</dd></dl>
+
+<h3 id="im-downgrade">downgrade</h3>
+<pre class="callseqs"><code>downgrade()</code>
+</pre>
+<p>Simulates a hit on this object, downgrading it to the next weaker state. If there is no weaker state, the object dies. </p>
+
+<h3 id="im-gravity_direction">gravity_direction</h3>
+<pre class="callseqs"><code>gravity_direction() → a_symbol</code>
+</pre>
+<p>Return the direction of gravitational acceleration. </p>
+
+<h3 id="im-gravity_direction-3d">gravity_direction=</h3>
+<pre class="callseqs"><code>gravity_direction=(direction)</code>
+</pre>
+<p>Apply gravity towards <tt>:down</tt>, <tt>:up</tt>, <tt>:left</tt> or <tt>:right</tt>. </p>
+
+<h3 id="im-gravity_scale">gravity_scale</h3>
+<pre class="callseqs"><code>gravity_scale() → a_float</code>
+</pre>
+<p>Return this sprite's gravity multiplier. It defaults to 1.0. </p>
+
+<h3 id="im-gravity_scale-3d">gravity_scale=</h3>
+<pre class="callseqs"><code>gravity_scale=(scale)</code>
+</pre>
+<p>Multiply this sprite's falling acceleration and terminal velocity. The scene's multiplier also applies. Zero disables gravity. </p>
+
+<h3 id="im-max_gravity">max_gravity</h3>
+<pre class="callseqs"><code>max_gravity() → a_float</code>
+</pre>
+<p>Returns the base terminal velocity before scene and sprite gravity scaling. </p>
+
+<h3 id="im-max_gravity-3d">max_gravity=</h3>
+<pre class="callseqs"><code>max_gravity=( val )</code>
+</pre>
+<p>Specify the maximum gravity that will be applied to this object. Setting this to 0 will exempt it from gravity, i.e. it will just stay whereever it currently is and not fall down. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>val</dt><dd><p>The new maximum gravity.</p>
+</dd></dl>
+
+<h3 id="im-reset_on_ground">reset_on_ground</h3>
+<pre class="callseqs"><code>reset_on_ground()</code>
+</pre>
+<p>Re-check there's a ground object below this object. If there is none, the object will start falling if it is subject to gravity. Otherwise, nothing happens. </p>
+<p>You'll need this method if you made the ground below an object disappear, e.g. if you removed a block below Alex' feet. If you don't call this method, then the lost ground will first be noticed when the object moves the next time. </p>
+
+<h3 id="im-start_direction">start_direction</h3>
+<pre class="callseqs"><code>start_direction() → a_symbol</code>
+</pre>
+<p>Returns the "initial" looking direction of this sprite. Return values are as per <a href="#im-direction">#direction</a>. </p>
+
+<h3 id="im-start_direction-3d">start_direction=</h3>
+<pre class="callseqs"><code>start_direction=( dir ) → dir</code>
+</pre>
+<p>Like <a href="#im-direction-3d">#direction=</a>, but also sets the "initial" looking direction of the sprite. This is e.g. used by Rokko. </p>
+
+<h3 id="im-turn_around">turn_around</h3>
+<pre class="callseqs"><code>turn_around()</code>
+</pre>
+<p>Make this object turn around and continue moving into the opposite direction. </p>
+
+<h3 id="im-velocity">velocity</h3>
+<pre class="callseqs"><code>velocity  () → [a_float, another_float]</code>
+</pre>
+<p>Returns the current horizontal and vertical velocity as a two-element array of form [xvel, yvel]; both values may include fractions. </p>
+
+<h3 id="im-velocity-3d">velocity=</h3>
+<pre class="callseqs"><code>velocity= ( \[ xvel, yvel \] )</code>
+</pre>
+<p>Set both the horizontal and vertical velocity at once. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>xvel</dt><dd><p>The new horizontal velocity. May include fractions.</p>
+</dd><dt>yvel</dt><dd><p>The new vertical velocity. May include fractions.</p>
+</dd></dl>
+<h4 id="Example-">Example </h4>
+<pre># Make an object moving very fast towards
+# the top-right corner.
+UIDS[12].velocity = [200, -200]
+</pre>
+
+<h3 id="im-velocity_x">velocity_x</h3>
+<pre class="callseqs"><code>velocity_x() → a_float</code>
+</pre>
+<p>Returns the current horizontal velocity; the return value may include fractions. </p>
+
+<h3 id="im-velocity_x-3d">velocity_x=</h3>
+<pre class="callseqs"><code>velocity_x= ( xvel )</code>
+</pre>
+<p>Set the horizontal velocity. </p>
+<h4 id="Parameter-">Parameter </h4>
+<dl><dt>xvel</dt><dd><p>The new velocity. May include fractions.</p>
+</dd></dl>
+
+<h3 id="im-velocity_y">velocity_y</h3>
+<pre class="callseqs"><code>velocity_y() → a_float</code>
+</pre>
+<p>Returns the current vertical velocity; the return value may include fractions. </p>
+
+<h3 id="im-velocity_y-3d">velocity_y=</h3>
+<pre class="callseqs"><code>velocity_y= ( yvel )</code>
+</pre>
+<p>Set the vertical velocity. </p>
+<h4 id="Parameter-">Parameter </h4>
+<dl><dt>yvel</dt><dd><p>The new velocity. May include fractions.</p>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

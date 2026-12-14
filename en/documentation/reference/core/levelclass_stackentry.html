@@ -1,0 +1,52 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class LevelClass::StackEntry</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class LevelClass::StackEntry</h1>
+<p>Instances of this class serve a purely informational purpose, they have no real methods that actually do something. They are used to represent the entries in the level return stack, as explained in <a href="levelexit.html">LevelExit</a>. </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new( [ level [, entry ] ] ) → a_stack_entry</code>
+</pre>
+<p>Creates a new stack entry that refers to the given level/entry combination. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>level ("")</dt><dd><p></p>
+<p>Name of the level to return to. An empty string means to return to the current level. </p>
+</dd><dt>entry ("")</dt><dd><p></p>
+<p>Name of the level entry to return to. An empty string means to return the default starting position. </p>
+</dd></dl>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-entry">entry</h3>
+<pre class="callseqs"><code>entry() → a_string</code>
+</pre>
+<p>Return the return level exit. </p>
+
+<h3 id="im-level">level</h3>
+<pre class="callseqs"><code>level() → a_string</code>
+</pre>
+<p>Return the return level’s name. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

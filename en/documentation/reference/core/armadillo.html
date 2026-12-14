@@ -1,0 +1,80 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Armadillo</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Armadillo</h1>
+<p>Parent: <a href="enemy.html">Enemy</a> </p>
+<p>Hit once, the <i>armadillo</i> hides in its shell until it thinks danger is over. If you hit the shell, it will start to roll and kill other enemies in its way — or you if you don’t take care. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Downgrade</dt><dd><p></p>
+<p>This event gets triggered when the armadillo gets stumped upon. The event handlers gets passed to arguments, but you should ignore them as they are of no useful value (because an armadillo does not die from stumping upon it). </p>
+</dd></dl>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_armadillo</code>
+</pre>
+<p>Creates a new armadillo with the default values. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-color">color</h3>
+<pre class="callseqs"><code>color() → a_symbol</code>
+</pre>
+<p>Return’s the armadillo’s color. See #color= for a list of possible return values. </p>
+
+<h3 id="im-color-3d">color=</h3>
+<pre class="callseqs"><code>color=( col ) → col</code>
+</pre>
+<p>Specify the armadillo’s color (the default is <tt>:red</tt>). </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>col</dt><dd><p></p>
+<p>The armadillo’s new color. One of these symbols: <tt>:red</tt>, <tt>:green</tt>. </p>
+</dd></dl>
+
+<h3 id="im-shell_moving-3f">shell_moving?</h3>
+<pre class="callseqs"><code>shell_moving?() → true or false</code>
+</pre>
+<p>Checks whether or not the armadillo is in its shell and moving. </p>
+
+<h3 id="im-shell_standing-3f">shell_standing?</h3>
+<pre class="callseqs"><code>shell_standing?() → true or false</code>
+</pre>
+<p>Checks whether or not the armadillo is in its shell and not moving. </p>
+
+<h3 id="im-shelled-3f">shelled?</h3>
+<pre class="callseqs"><code>shelled?() → true or false</code>
+</pre>
+<p>Checks whether or not the armadillo is in its shell, regardless of whether the shell is moving or not. </p>
+
+<h3 id="im-stand_up">stand_up</h3>
+<pre class="callseqs"><code>stand_up()</code>
+</pre>
+<p>If the armadillo is in its shell, make it come out and walk again. If the armadillo is not in its shell, does nothing. </p>
+
+<h3 id="im-walking-3f">walking?</h3>
+<pre class="callseqs"><code>walking?() → true or false</code>
+</pre>
+<p>Checks whether or not the armadillo is walking currently. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

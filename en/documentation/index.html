@@ -40,25 +40,115 @@
       <div id="main">
         
     	<h1>TSC Scripting API Documentation</h1>
-        
-        
-<p>This page is currently empty. Once 2.1.0 is released, it will link to
-the scripting API documentation for 2.1.0. Until then, please refer to
-your local copy of the scripting API documentation. It is included in
-binary distribtions of TSC in a folder called “scriptdocs”. If you
-compile TSC from source, the scripting API documentation is generated
-automatically in the build directory as well (unless you have disabled
-the generation by passing <code>-DENABLE_SCRIPT_DOCS=OFF</code> to <code>cmake</code>).</p>
+<p>Level scripts use mruby. The Core API exposes the game’s objects and events, and the Standard Scripting Library (SSL) adds Ruby helpers under <code>Std</code>. Both are available when a level script runs.</p>
 
-<p>The <em>Core</em> documentation contains the level scripting API as defined
-by the underlying raw C++ functions that is available in each level
-script without further action. The <em>SSL</em> documents the additional
-libraries that are shipped with TSC for scripting purposes that are
-built on top of these core functionalities in pure Ruby. Starting from
-2.1.0, the SSL’s functionality is readily available in each level
-script as well.</p>
+<h2>Create and show an object</h2>
+<p>Use <code>UIDS[id]</code> to find an object placed in the editor. For a new object, set its starting position and show it. Choose <code>IceFurball.new</code> for a blue Furball and <code>FurballBoss.new</code> for a boss. The deprecated <code>color=</code> setter still switches ordinary Furballs between brown and blue.</p>
+<pre><code>furball = IceFurball.new
+furball.start_at(420, -200)
+furball.show</code></pre>
 
-      </div>
+<h2>Timers, players, and scene settings</h2>
+<p><code>Timer.after</code> runs a block once after the specified milliseconds. <code>Timer.every</code> repeats it and returns a timer you can stop with <code>stop</code>. <code>Player</code> is the primary player. Use <code>Level.spawn_player(x, y, controls)</code> for another player with its own bindings or joystick slot. Recreate additional players when the level loads.</p>
+<p><code>Level.gravity_scale</code> and <code>Level.gravity_scale=</code> read and change the scene’s gravity multiplier. <code>Level.camera_zoom=</code> accepts 0.5 to 2.0. Use <code>Level.ambient_light=</code>, <code>Level.set_light</code>, <code>Level.set_sun_light</code>, and <code>Level.enable_flashlight</code> for lighting.</p>
+
+<h2>Save state and translate messages</h2>
+<p><code>Level.set_data(scope, name, value)</code> stores a named integer. Choose <code>:scene</code> for the current scene, <code>:level</code> for the current run, <code>:persistent</code> for a named level, or <code>:global</code> for the game. Read it with <code>Level.data(scope, name)</code>. Use a named <code>Level.on_save_load</code> block and its <code>SaveSerializer</code> for other supported values such as strings and booleans.</p>
+<p><code>Std::I18n.text</code> chooses a message from a locale-to-string hash. It tries the full locale, the base language, then English.</p>
+<pre><code>Level.display_info_message(Std::I18n.text({
+  "en" =&gt; "The door is open.",
+  "fi" =&gt; "Ovi on auki.",
+  "es" =&gt; "La puerta está abierta.",
+  "de" =&gt; "Die Tür ist offen."
+}))</code></pre>
+
+<p>The detailed reference below is generated from the TSC source.</p>
+<!-- BEGIN GENERATED SCRIPTING API -->
+<section aria-labelledby="api-reference"><h2 id="api-reference">API reference</h2>
+<details><summary>Core API (60)</summary>
+<p><a href="/en/documentation/reference/core/index.html">Core API</a></p>
+<ul>
+<li><a href="/en/documentation/reference/core/animation.html" lang="en"><code>Animation</code></a></li>
+<li><a href="/en/documentation/reference/core/armadillo.html" lang="en"><code>Armadillo</code></a></li>
+<li><a href="/en/documentation/reference/core/armyboss.html" lang="en"><code>ArmyBoss</code></a></li>
+<li><a href="/en/documentation/reference/core/audioclass.html" lang="en"><code>AudioClass</code></a></li>
+<li><a href="/en/documentation/reference/core/ball.html" lang="en"><code>Ball</code></a></li>
+<li><a href="/en/documentation/reference/core/beetle.html" lang="en"><code>Beetle</code></a></li>
+<li><a href="/en/documentation/reference/core/beetlebarrage.html" lang="en"><code>BeetleBarrage</code></a></li>
+<li><a href="/en/documentation/reference/core/berry.html" lang="en"><code>Berry</code></a></li>
+<li><a href="/en/documentation/reference/core/bonusbox.html" lang="en"><code>BonusBox</code></a></li>
+<li><a href="/en/documentation/reference/core/box.html" lang="en"><code>Box</code></a></li>
+<li><a href="/en/documentation/reference/core/cinematicscene.html" lang="en"><code>CinematicScene</code></a></li>
+<li><a href="/en/documentation/reference/core/cookie.html" lang="en"><code>Cookie</code></a></li>
+<li><a href="/en/documentation/reference/core/crate.html" lang="en"><code>Crate</code></a></li>
+<li><a href="/en/documentation/reference/core/doomlarry.html" lang="en"><code>DoomLarry</code></a></li>
+<li><a href="/en/documentation/reference/core/eato.html" lang="en"><code>Eato</code></a></li>
+<li><a href="/en/documentation/reference/core/enemy.html" lang="en"><code>Enemy</code></a></li>
+<li><a href="/en/documentation/reference/core/enemystopper.html" lang="en"><code>EnemyStopper</code></a></li>
+<li><a href="/en/documentation/reference/core/eventable.html" lang="en"><code>Eventable</code></a></li>
+<li><a href="/en/documentation/reference/core/fallingjewel.html" lang="en"><code>FallingJewel</code></a></li>
+<li><a href="/en/documentation/reference/core/fireberry.html" lang="en"><code>Fireberry</code></a></li>
+<li><a href="/en/documentation/reference/core/flyon.html" lang="en"><code>Flyon</code></a></li>
+<li><a href="/en/documentation/reference/core/furball.html" lang="en"><code>Furball</code></a></li>
+<li><a href="/en/documentation/reference/core/furballboss.html" lang="en"><code>FurballBoss</code></a></li>
+<li><a href="/en/documentation/reference/core/gee.html" lang="en"><code>Gee</code></a></li>
+<li><a href="/en/documentation/reference/core/icefurball.html" lang="en"><code>IceFurball</code></a></li>
+<li><a href="/en/documentation/reference/core/inputclass.html" lang="en"><code>InputClass</code></a></li>
+<li><a href="/en/documentation/reference/core/jewel.html" lang="en"><code>Jewel</code></a></li>
+<li><a href="/en/documentation/reference/core/jumpingjewel.html" lang="en"><code>JumpingJewel</code></a></li>
+<li><a href="/en/documentation/reference/core/krush.html" lang="en"><code>Krush</code></a></li>
+<li><a href="/en/documentation/reference/core/landfurball.html" lang="en"><code>LandFurball</code></a></li>
+<li><a href="/en/documentation/reference/core/larry.html" lang="en"><code>Larry</code></a></li>
+<li><a href="/en/documentation/reference/core/lava.html" lang="en"><code>Lava</code></a></li>
+<li><a href="/en/documentation/reference/core/lemon.html" lang="en"><code>Lemon</code></a></li>
+<li><a href="/en/documentation/reference/core/levelclass.html" lang="en"><code>LevelClass</code></a></li>
+<li><a href="/en/documentation/reference/core/levelclass_stackentry.html" lang="en"><code>LevelClass::StackEntry</code></a></li>
+<li><a href="/en/documentation/reference/core/levelentry.html" lang="en"><code>LevelEntry</code></a></li>
+<li><a href="/en/documentation/reference/core/levelexit.html" lang="en"><code>LevelExit</code></a></li>
+<li><a href="/en/documentation/reference/core/levelplayer.html" lang="en"><code>LevelPlayer</code></a></li>
+<li><a href="/en/documentation/reference/core/movingplatform.html" lang="en"><code>MovingPlatform</code></a></li>
+<li><a href="/en/documentation/reference/core/movingsprite.html" lang="en"><code>MovingSprite</code></a></li>
+<li><a href="/en/documentation/reference/core/particleemitter.html" lang="en"><code>ParticleEmitter</code></a></li>
+<li><a href="/en/documentation/reference/core/path.html" lang="en"><code>Path</code></a></li>
+<li><a href="/en/documentation/reference/core/path_segment.html" lang="en"><code>Path::Segment</code></a></li>
+<li><a href="/en/documentation/reference/core/pip.html" lang="en"><code>Pip</code></a></li>
+<li><a href="/en/documentation/reference/core/powerup.html" lang="en"><code>Powerup</code></a></li>
+<li><a href="/en/documentation/reference/core/rokko.html" lang="en"><code>Rokko</code></a></li>
+<li><a href="/en/documentation/reference/core/saveserializer.html" lang="en"><code>SaveSerializer</code></a></li>
+<li><a href="/en/documentation/reference/core/scene.html" lang="en"><code>Scene</code></a></li>
+<li><a href="/en/documentation/reference/core/secretarea.html" lang="en"><code>SecretArea</code></a></li>
+<li><a href="/en/documentation/reference/core/snappy.html" lang="en"><code>Snappy</code></a></li>
+<li><a href="/en/documentation/reference/core/spika.html" lang="en"><code>Spika</code></a></li>
+<li><a href="/en/documentation/reference/core/spikeball.html" lang="en"><code>Spikeball</code></a></li>
+<li><a href="/en/documentation/reference/core/spinbox.html" lang="en"><code>SpinBox</code></a></li>
+<li><a href="/en/documentation/reference/core/sprite.html" lang="en"><code>Sprite</code></a></li>
+<li><a href="/en/documentation/reference/core/staticenemy.html" lang="en"><code>StaticEnemy</code></a></li>
+<li><a href="/en/documentation/reference/core/textbox.html" lang="en"><code>TextBox</code></a></li>
+<li><a href="/en/documentation/reference/core/thromp.html" lang="en"><code>Thromp</code></a></li>
+<li><a href="/en/documentation/reference/core/timer.html" lang="en"><code>Timer</code></a></li>
+<li><a href="/en/documentation/reference/core/tsc.html" lang="en"><code>TSC</code></a></li>
+<li><a href="/en/documentation/reference/core/uids.html" lang="en"><code>UIDS</code></a></li>
+</ul>
+</details>
+<details><summary>Standard Scripting Library (SSL) (10)</summary>
+<p><a href="/en/documentation/reference/ssl/index.html">Standard Scripting Library (SSL)</a></p>
+<ul>
+<li><a href="/en/documentation/reference/ssl/std.html" lang="en"><code>Std</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_climbingbox.html" lang="en"><code>Std::ClimbingBox</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_enable.html" lang="en"><code>Std::Enable</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_exitdoor.html" lang="en"><code>Std::ExitDoor</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_giantjewelbox.html" lang="en"><code>Std::GiantJewelBox</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_i18n.html" lang="en"><code>Std::I18n</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_immediatesprite.html" lang="en"><code>Std::ImmediateSprite</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_message.html" lang="en"><code>Std::Message</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_particles.html" lang="en"><code>Std::Particles</code></a></li>
+<li><a href="/en/documentation/reference/ssl/std_switch.html" lang="en"><code>Std::Switch</code></a></li>
+</ul>
+</details>
+</section>
+<!-- END GENERATED SCRIPTING API -->
+
+</div>
     </div>
 
       <div id="footer">

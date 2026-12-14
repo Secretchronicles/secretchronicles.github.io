@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class TextBox</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class TextBox</h1>
+<p>Parent: <a href="box.html">Box</a> </p>
+<p>The classic way to display messages to the user involves the creation of a <i>Text Box</i>. When the user jumps against this kind of box, a small dialog window opens containing the previously set, possibly multiline text. Note that with scripting you can easily change the box’ text in the running level depending on whatever condition you may find suitable. </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_text_box</code>
+</pre>
+<p>Creates a new TextBox with the default values. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activate">activate</h3>
+<pre class="callseqs"><code>activate([seconds])</code>
+</pre>
+<p>Show the text until dismissed. With a positive duration in seconds, the message also closes automatically when the duration expires. </p>
+
+<h3 id="im-text">text</h3>
+<pre class="callseqs"><code>text() → a_string</code>
+</pre>
+<p>Returns the textbox’ text. </p>
+
+<h3 id="im-text-3d">text=</h3>
+<pre class="callseqs"><code>text=( str ) → str</code>
+</pre>
+<p>Specify the textbox’ text. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>str</dt><dd><p>The textbox’ new text. A possibly multiline string.</p>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

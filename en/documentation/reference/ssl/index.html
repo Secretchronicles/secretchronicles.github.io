@@ -1,0 +1,45 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Documentation Index</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1 id="TSC-Standard-Scripting-Library-API-documentation-">TSC Standard Scripting Library API documentation </h1>
+<p>This documentation covers TSC’s standard scripting library (SSL), a set of ruby files that comes together with TSC. These library files build upon the core functionalities provided by the TSC scripting core API and extend it to be more easy to use. As explained, the SSL is written entirely in Ruby. Its implementation can be found inside the <span class="filename">data/scripting/</span> folder of an TSC installation. </p>
+<h2 id="Usage-">Usage </h2>
+<p>The libraries from the SSL are loaded automatically in alphabetical order. TSC prints a message to the console each time it loads an SSL file, which might be useful for debugging the SSL itself. </p>
+<p>All modules in the SSL reside under the <tt>Std</tt> module, so that e.g. the <tt>Switch</tt> class has to be accessed as <tt>Std::Switch</tt>. Alternatively, it is possible to include the <tt>Std</tt> namespace with <tt>#include</tt>. </p>
+<p>Use <tt>Std::I18n.text</tt> for player-facing messages. The lookup tries the full locale, its base language, and then English. For example: </p>
+<pre>Level.display_info_message(
+  Std::I18n.text({"en" => "Door open", "fi" => "Ovi on auki"})
+)
+</pre>
+<p>See the component pages below for the available methods. </p>
+<h2 id="Contributing-">Contributing </h2>
+<p>The SSL is quite small right now. The TSC team encourages every level scripter to submit code snippets he uses frequently in his/her levels to the mailing list or bug tracker, so that they can be considered for addition to the SSL in a future version of TSC. </p>
+<h2 id="List-of-SSL-classes-and-modules-">List of SSL classes and modules </h2>
+
+<h3>Modules</h3>
+<ul><li><a href="std.html">Std</a></li><li><a href="std_enable.html">Std::Enable</a></li><li><a href="std_i18n.html">Std::I18n</a></li><li><a href="std_particles.html">Std::Particles</a></li></ul>
+<h3>Classes</h3>
+<ul><li><a href="std_climbingbox.html">Std::ClimbingBox</a></li><li><a href="std_exitdoor.html">Std::ExitDoor</a></li><li><a href="std_giantjewelbox.html">Std::GiantJewelBox</a></li><li><a href="std_immediatesprite.html">Std::ImmediateSprite</a></li><li><a href="std_message.html">Std::Message</a></li><li><a href="std_switch.html">Std::Switch</a></li></ul>
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

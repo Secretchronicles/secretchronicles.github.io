@@ -1,0 +1,103 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Gee</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Gee</h1>
+<p>Parent: <a href="enemy.html">Enemy</a> </p>
+<p>The <i>Gee</i> is a flying monster that moves slowly or quickly along a fixed path. Red gees are immunate to fire attacks. </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_gee</code>
+</pre>
+<p>Create a new gee with the default values. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-always_flying-3d">always_flying=</h3>
+<pre class="callseqs"><code>always_flying( bool ) → bool</code>
+</pre>
+<p>Set to <tt>true</tt> to have this gee never wait. </p>
+
+<h3 id="im-always_flying-3f">always_flying?</h3>
+<pre class="callseqs"><code>always_flying?() → true or false</code>
+</pre>
+<p>Check whether this gee is always moving. </p>
+
+<h3 id="im-color">color</h3>
+<pre class="callseqs"><code>color() → a_symbol</code>
+</pre>
+<p>Retrieve the gee’s color. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>The gee’s current color as a symbol. See <a href="#im-color-3d">#color=</a> for possible values. </p>
+
+<h3 id="im-color-3d">color=</h3>
+<pre class="callseqs"><code>color=( color ) → color</code>
+</pre>
+<p>Set this gee’s color. Note that changing color also resets some attributes depending on the color (i.e. if you make a gee <tt>:red</tt>, it will automatically gain fire resistance, which you could then undo by calling <a href="enemy.html#im-fire_resistant-3d">Enemy#fire_resistant=</a> on it afterwards). </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>color</dt><dd><p></p>
+<p>One of the following, self-explanatory symbols: <tt>:red</tt>, <tt>:green</tt>, <tt>:yellow</tt>. </p>
+</dd></dl>
+
+<h3 id="im-fly_speed">fly_speed</h3>
+<pre class="callseqs"><code>fly_speed() → a_float</code>
+</pre>
+<p>Returns the gee’s flying velocity. </p>
+
+<h3 id="im-fly_speed-3d">fly_speed=</h3>
+<pre class="callseqs"><code>fly_speed=( speed ) → speed</code>
+</pre>
+<p>Set the gee’s flying velocity. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>speed</dt><dd><p>The new flying velocity. A float.</p>
+</dd></dl>
+
+<h3 id="im-max_distance">max_distance</h3>
+<pre class="callseqs"><code>max_distance() → an_integer</code>
+</pre>
+<p>The maximum distance the gee may travel, in pixels. </p>
+
+<h3 id="im-max_distance-3d">max_distance=</h3>
+<pre class="callseqs"><code>max_distance=( distance ) → distance</code>
+</pre>
+<p>Set the maximum distance the gee may move. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>distance</dt><dd><p>The maximum distance to travel, in pixels.</p>
+</dd></dl>
+
+<h3 id="im-wait_time">wait_time</h3>
+<pre class="callseqs"><code>wait_time() → a_float</code>
+</pre>
+<p>Returns the number of seconds the gee waits between movements as a float. Note this value is ignored if `always_flying?` is `true`. </p>
+
+<h3 id="im-wait_time-3d">wait_time=</h3>
+<pre class="callseqs"><code>wait_time=( seconds ) → seconds</code>
+</pre>
+<p>Specify how long to wait between movements. Note this value is ignored if <a href="#im-always_flying-3f">#always_flying?</a> is <tt>true</tt>. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>seconds</dt><dd><p></p>
+<p>New number of seconds to wait until next movement. A float. </p>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

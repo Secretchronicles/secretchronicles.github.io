@@ -1,0 +1,137 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class ArmyBoss</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class ArmyBoss</h1>
+<p>Parent: <a href="enemy.html">Enemy</a> </p>
+<p>The <i>Army Boss</i> is a giant armadillo that needs multiple hits to be defeated. It can throw fireballs while hiding in its shell. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Downgrade</dt><dd><p></p>
+<p>This event is triggered each time the Army Boss takes damage. Not it doesn't take damage for each hit. The event handler gets passed two arguments: how often it took damage, and how often it may take damage before it dies. </p>
+</dd></dl>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_army_boss</code>
+</pre>
+<p>Creates a new army boss with the default values. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-angry-3f">angry?</h3>
+<pre class="callseqs"><code>angry?() → true or false</code>
+</pre>
+<p>Checks if the army boss is angry, and if so, returns <tt>true</tt>, otherwise returns <tt>false</tt>. </p>
+
+<h3 id="im-downgrade_count">downgrade_count</h3>
+<pre class="callseqs"><code>downgrade_count() → an_integer</code>
+</pre>
+<p>Returns the number of times this army boss has already been downgraded. </p>
+
+<h3 id="im-level_ends_if_killed-3d">level_ends_if_killed=</h3>
+<pre class="callseqs"><code>level_ends_if_killed=( bool ) → bool</code>
+</pre>
+<p>Set to true to have the level finish when the armadillo boss dies (the default). </p>
+<h4 id="Parameter-">Parameter </h4>
+<dl><dt>bool</dt><dd><p></p>
+<p><tt>true</tt> to end the level on death, <tt>false</tt> to do nothing. </p>
+</dd></dl>
+
+<h3 id="im-level_ends_if_killed-3f">level_ends_if_killed?</h3>
+<pre class="callseqs"><code>level_ends_if_killed? → true or false</code>
+</pre>
+<p>Checks if the level ends when this army boss gets killed, and returns <tt>true</tt> if so, <tt>false</tt> otherwise. </p>
+
+<h3 id="im-max_downgrade_count">max_downgrade_count</h3>
+<pre class="callseqs"><code>max_downgrade_count() → an_integer</code>
+</pre>
+<p>Return the maximum number of downgrades this armadillo boss needs before it dies. </p>
+
+<h3 id="im-max_downgrade_count-3d">max_downgrade_count=</h3>
+<pre class="callseqs"><code>max_downgrade_count=( count ) → count</code>
+</pre>
+<p>Set the maximum number of downgrades this armadillo boss needs before it dies. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>:count</dt><dd><p>The new maximum number of downgrades.</p>
+</dd></dl>
+
+<h3 id="im-max_hits">max_hits</h3>
+<pre class="callseqs"><code>max_hits() → an_integer</code>
+</pre>
+<p>The maximum number of hits this army boss needs before it is downgraded. </p>
+
+<h3 id="im-max_hits-3d">max_hits=</h3>
+<pre class="callseqs"><code>max_hits=( hits ) → hits</code>
+</pre>
+<p>Specify the maximum number of hits this armadillo boss needs before it gets a single (!) downgrade. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>hits</dt><dd><p>The new number of maximum hits.</p>
+</dd></dl>
+
+<h3 id="im-shell_moving-3f">shell_moving?</h3>
+<pre class="callseqs"><code>shell_moving?() → true or false</code>
+</pre>
+<p>Checks whether or not the armadillo is in its shell and moving. </p>
+
+<h3 id="im-shell_standing-3f">shell_standing?</h3>
+<pre class="callseqs"><code>shell_standing?() → true or false</code>
+</pre>
+<p>Checks whether or not the armadillo is in its shell and not moving. </p>
+
+<h3 id="im-shell_time">shell_time</h3>
+<pre class="callseqs"><code>shell_time() → a_float</code>
+</pre>
+<p>Returns the time the army boss stays in the shell. </p>
+
+<h3 id="im-shell_time-3d">shell_time=</h3>
+<pre class="callseqs"><code>shell_time=( val ) → val</code>
+</pre>
+<p>Set the time the army boss stays in the shell before coming out again. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>val</dt><dd><p>The new in-shell-stay time.</p>
+</dd></dl>
+
+<h3 id="im-shelled-3f">shelled?</h3>
+<pre class="callseqs"><code>shelled?() → true or false</code>
+</pre>
+<p>Checks whether or not the armadillo is in its shell, regardless of whether the shell is moving or not. </p>
+
+<h3 id="im-stand_up">stand_up</h3>
+<pre class="callseqs"><code>stand_up()</code>
+</pre>
+<p>If the armadillo is in its shell, make it come out and walk again. If the armadillo is not in its shell, does nothing. </p>
+
+<h3 id="im-throw_fireballs">throw_fireballs</h3>
+<pre class="callseqs"><code>throw_fireballs( [ amount ] )</code>
+</pre>
+<p>Throw fireballs in all directions. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>amount (6)</dt><dd><p>The number of fireballs to throw.</p>
+</dd></dl>
+
+<h3 id="im-walking-3f">walking?</h3>
+<pre class="callseqs"><code>walking?() → true or false</code>
+</pre>
+<p>Checks whether or not the armadillo is walking currently. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class LevelExit</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class LevelExit</h1>
+<p>Parent: <a href="movingsprite.html">MovingSprite</a> </p>
+<p>A <i>level exit</i> is usually a location where Alex can regularily win the level, without any scripting intervention. Level exits however can also be used to warp Alex to other points in the same level or even into a sublevel of the current one. </p>
+<h2 id="Return-level-stack-">Return level stack </h2>
+<p>Level exits can make use of a return level stack that allows to return to a specific level when a sublevel’s finish is reached. To activate this feature, you first have to specify a sublevel a level exit will warp Alex into as usual (see <a href="#im-level-3d">#level=</a>). Utilizing the methods <a href="#im-return_level-3d">#return_level=</a> and <a href="#im-return_entry-3d">#return_entry=</a> you can now dynamically specify where Alex should return when <b>the sublevel’s</b> default finish is reached (without setting one of these, the sublevel’s finish will be taken for the overall finish and end all current levels, advancing Alex to the next waypoint on the overworld). </p>
+<p>This feature can be useful for bonus levels or labyrinths, probably for other complex level setups. Note it works fine recursively, i.e. you can employ the same technique in the destination sublevel again. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Exit</dt><dd><p></p>
+<p>Called when this level exit is activated. If this is a warping level exit, the event handler is executed after Alex’s movements are completed (but before the camera move and before the target level entry is read from this object). </p>
+</dd></dl>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_level_exit</code>
+</pre>
+<p>Creates a new level exit with the default values. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activate">activate</h3>
+<pre class="callseqs"><code>activate()</code>
+</pre>
+<p>Activates this level exit, warping Alex to the target or ending the level. </p>
+
+<h3 id="im-camera_motion">camera_motion</h3>
+<pre class="callseqs"><code>camera_motion() → a_symbol</code>
+</pre>
+<p>Return the level exit’s camera motion. See <a href="#im-camera_motion-3d">#camera_motion=</a> for a list of possible return values. </p>
+
+<h3 id="im-camera_motion-3d">camera_motion=</h3>
+<pre class="callseqs"><code>camera_motion=( motion ) → motion</code>
+</pre>
+<p>Specify what happens to the camera when the level exit is activated. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>motion</dt><dd><p></p>
+<p>One of the following symbols: </p>
+<dl><dt>none</dt><dd><p></p>
+<p>Directly set the camera to the new position. This is the default. </p>
+</dd><dt>fly</dt><dd><p></p>
+<p>Slowly move the camera over to the new position. </p>
+</dd><dt>blink</dt><dd><p></p>
+<p>Fade out at the current position and fade back in at the new position. </p>
+</dd><dt>path_forward</dt><dd><p></p>
+<p>Make the camera follow a path. You need to use <a href="#im-path-3d">#path=</a> to specify the target path for this. </p>
+</dd><dt>path_backward</dt><dd><p></p>
+<p>Make the camera follow a path backwards. You need to use <a href="#im-path-3d">#path=</a> to specify the target path for this. </p>
+</dd></dl>
+</dd></dl>
+
+<h3 id="im-entry">entry</h3>
+<pre class="callseqs"><code>entry() → a_string</code>
+</pre>
+<p>Returns the target level entry’s identifier for this level exit. </p>
+
+<h3 id="im-entry-3d">entry=</h3>
+<pre class="callseqs"><code>entry=( name ) → name</code>
+</pre>
+<p>The target level entry for this level exit. If called <i>without</i> a prior call to <a href="#im-level-3d">#level=</a>, allows you to warp inside the current level. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>name</dt><dd><p>The name of the target level entry.</p>
+</dd></dl>
+
+<h3 id="im-exit_name">exit_name</h3>
+<pre class="callseqs"><code>exit_name() → a_string</code>
+</pre>
+<p>Returns the name of this level exit. The name is used to determine which path to go on the overworld map. </p>
+
+<h3 id="im-exit_name-3d">exit_name=</h3>
+<pre class="callseqs"><code>exit_name=( str ) → str</code>
+</pre>
+<p>Set the name of this level exit. The name is used to determine which path to go on the overworld map. </p>
+
+<h3 id="im-level">level</h3>
+<pre class="callseqs"><code>level() → a_string</code>
+</pre>
+<p>Returns the destination level for this level exit as a string without path and without <tt>.tsclvl</tt> extension. </p>
+
+<h3 id="im-level-3d">level=</h3>
+<pre class="callseqs"><code>level=( name ) → name</code>
+</pre>
+<p>Set the destination level for this exit. If you want to warp inside the same level, use <a href="#im-entry-3d">#entry=</a> to denote a target level entry instead. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>name</dt><dd><p></p>
+<p>The name of the new level (without path and without <tt>.tsclvl</tt> extension). </p>
+</dd></dl>
+
+<h3 id="im-path">path</h3>
+<pre class="callseqs"><code>path() → a_string</code>
+</pre>
+<p>Returns the name of the camera motion path. </p>
+
+<h3 id="im-path-3d">path=</h3>
+<pre class="callseqs"><code>path=( ident ) → ident</code>
+</pre>
+<p>Specify the identifier for the camera movement path if you set <a href="#im-camera_motion-3d">#camera_motion=</a> to one of the <tt>path</tt> options. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>ident</dt><dd><p>The name of path you want to move the camera along.</p>
+</dd></dl>
+
+<h3 id="im-return_entry">return_entry</h3>
+<pre class="callseqs"></pre>
+<p>Returns the name of the level entry that is associated with the level pushed onto the return stack (see <a href="#im-return_level">#return_level</a>). If this returns an empty string, the default level starting position will be used. If you specify no return level, the entry will be assumed to be from the current level. </p>
+
+<h3 id="im-return_entry-3d">return_entry=</h3>
+<pre class="callseqs"><code>return_entry=( str ) → str</code>
+</pre>
+<p>Specifies the name of the level entry that is associated with the level pushed onto the return stack (see <a href="#im-return_level">#return_level</a>). Set this to an empty string for requesting the default starting position of the return level. If no return level has been specified, the entry will be assumed to belong to the current level. </p>
+
+<h3 id="im-return_level">return_level</h3>
+<pre class="callseqs"><code>return_level() → a_string</code>
+</pre>
+<p>Returns the name of the level that is placed on the stack when Alex enters this level exit. If the returned string is empty, the current level will be pushed onto the stack. </p>
+<p>Note that this setting only takes effect if a destination sublevel has been specified (see <a href="#im-level-3d">#level=</a>). </p>
+
+<h3 id="im-return_level-3d">return_level=</h3>
+<pre class="callseqs"><code>return_level=( str ) → str</code>
+</pre>
+<p>Specifies the name of the level that is placed on the stack when Alex enters this level exit. An empty string means to push the current level onto the stack. </p>
+<p>Note you have to set a destination sublevel via <a href="#im-level-3d">#level=</a> in order for this setting to have any effect. </p>
+
+<h3 id="im-type">type</h3>
+<pre class="callseqs"><code>type() → a_symbol</code>
+</pre>
+<p>The level exit’s type. See <a href="#im-type-3d">#type=</a> for a list of possible return values. </p>
+
+<h3 id="im-type-3d">type=</h3>
+<pre class="callseqs"><code>type=( val ) → val</code>
+</pre>
+<p>Specifies the level exit’s new type. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>val</dt><dd><p></p>
+<p>A symbol denoting the new type. <tt>:beam</tt> directly beams the player to the target without any animation, whereas <tt>:warp</tt> makes the player slowly move into the destined direction of this level exit (typically used for pipes). <tt>:teleport</tt> plays a short particle effect before moving the player. </p>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

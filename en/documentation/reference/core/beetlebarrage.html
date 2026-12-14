@@ -1,0 +1,83 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class BeetleBarrage</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class BeetleBarrage</h1>
+<p>Parent: <a href="enemy.html">Enemy</a> </p>
+<p>The <i>Beetle Barrage</i> is a giant plant that spits out a number of small bugs at a time to defend itself when Alex comes in range. They generally don’t move (unless you script them to), but the bugs are very vivid (see <a href="beetle.html">Beetle</a> if you want to generate some of them standalone). </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Spit</dt><dd><p></p>
+<p>Whenever this enemy spits out beetles, this event is triggered. Note there is only one event for one beetle bulk, the event is not triggered for each single beetle. </p>
+</dd></dl>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_beetle_barrage</code>
+</pre>
+<p>Creates a new instance of this class. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>A new instance. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-active_range">active_range</h3>
+<pre class="callseqs"><code>active_range() → a_float</code>
+</pre>
+<p>Returns the radius in which the plant reacts on Alex. </p>
+
+<h3 id="im-active_range-3d">active_range=</h3>
+<pre class="callseqs"><code>active_range=( range ) → range</code>
+</pre>
+<p>Sets the radius in which the plant reacts on Alex, i.e. in which it will spit out beetles. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>range</dt><dd><p>Range radius.</p>
+</dd></dl>
+
+<h3 id="im-fly_distance">fly_distance</h3>
+<pre class="callseqs"><code>fly_distance() → a_float</code>
+</pre>
+<p>Returns the number of pixels generated bugs fly upwards before flying around randomly. </p>
+
+<h3 id="im-fly_distance-3d">fly_distance=</h3>
+<pre class="callseqs"><code>fly_distance=( distance ) → distance</code>
+</pre>
+<p>Set the distance which the bugs fly upward before flying randomly into all directions. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>distance</dt><dd><p></p>
+<p>The number of pixels to fly up before starting randomness. </p>
+</dd></dl>
+
+<h3 id="im-spit_count">spit_count</h3>
+<pre class="callseqs"><code>spit_count() → an_integer</code>
+</pre>
+<p>Returns the number of bugs to spit out at a time. </p>
+
+<h3 id="im-spit_count-3d">spit_count=</h3>
+<pre class="callseqs"><code>spit_count=( count ) → count</code>
+</pre>
+<p>Sets the number of bugs spit out at a time. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>count</dt><dd><p>Number of beetles to spit out.</p>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

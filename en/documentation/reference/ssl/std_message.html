@@ -1,0 +1,47 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Std::Message</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Std::Message</h1>
+<p>Parent: TextBox (core) </p>
+<p>Display a message to the user the same way a TextBox does, i.e. a black box with white text inside appears and the user has to press the Return key in order to continue. A duration in seconds can also close the message automatically. </p>
+<p>Usage example: </p>
+<pre>m = Message.new("Lorem ipsum dolor sit amet...")
+m.activate(3)
+</pre>
+<p>You can reuse your message as often as you want. Also note this is a subclass of the core TextBox class, which especially allows you to change the message text using the <tt>MessageBox#text=</tt> method. </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new ( text ) → a_message</code>
+</pre>
+<p>Create a new Message with the given <tt>text</tt>, which may be multiline. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activate">activate</h3>
+<pre class="callseqs"><code>activate([seconds])</code>
+</pre>
+<p>Show the message to the user. This method ensures the text always appears above Alex. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

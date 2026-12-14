@@ -1,0 +1,38 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Module Scene</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Module Scene</h1>
+<p>Module for playing the visual novel scenes. </p>
+
+<h2 id="classmod-methods">Module Methods</h2>
+<h3 id="cm-play">play</h3>
+<pre class="callseqs"><code>play( scene )</code>
+</pre>
+<p>Calling this method plays the scene with the name <tt>scene</tt>, which has to be a string, e.g. <tt>"01_prologue"</tt> (to play the prologue scene). The canonical scene name mapping can be found in the source code of the <tt>Scene::Load_Scene()</tt> function. </p>
+<p>This method returns, but on the next frame update after return the game mode switches to scene mode. Once the scene has completed, the game mode returns to level mode in the level that was active when scene play was started. </p>
+<p>An exception is raised if the requested scene does not exist. </p>
+<p><b>Remark</b>: This means that this method does not block until the scene has finished! </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

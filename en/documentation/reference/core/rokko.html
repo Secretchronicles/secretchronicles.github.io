@@ -1,0 +1,110 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Rokko</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Rokko</h1>
+<p>Parent: <a href="enemy.html">Enemy</a> </p>
+<p><i>Rokko</i> is the biggest enemy in the game. When he appears, the best you can do usually is this: Run! Rokko is basically invincable and ignores all restrictions put upon other objects such as massive walls or gravity. He just bursts through everything. The only way to defeat Rokko is to somehow get upon his head, which — depending on the circumstances — can be hard to impossible. When not flying sideways, but upwards or downwards, this is entirely impossible. </p>
+<p>Rokko may either work in self-activating or manual triggering mode, the former being the default. When self-triggering, Rokko will go off as soon as Alex enters the area Rokko observes towards the front (see <a href="#im-max_front_distance-3d">#max_front_distance=</a>) and towards the sides (see <a href="#im-max_sides_distance-3d">#max_sides_distance=</a>). While for "ordinary" levels created without scripting this behaviour is just fine, but for scripting you might want to activate Rokko depending on other arbitrary conditions (such as enemy death). This is called <i>manual</i> triggering_ and can be activated like this: </p>
+<pre>rokko = Rokko.new
+rokko.direction = :right
+rokko.manual = true
+</pre>
+<p>In manual triggering mode, Rokko doesn’t observe anything and hence does not self-trigger, regardless of Alex’s position. To fire off, check your condition and call <a href="#im-activate-21">#activate!</a>: </p>
+<pre>if some_condition
+  rokko.activate!
+end
+</pre>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_rokko</code>
+</pre>
+<p>Creates a new rokko with the default values. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activate">activate</h3>
+<pre class="callseqs"><code>activate()</code>
+</pre>
+<p>Triggers Rokko. He will fly and downgrade Alex if he is in his way. </p>
+
+<h3 id="im-activate-21">activate!</h3>
+<pre class="callseqs"><code>activate!()</code>
+</pre>
+<p>Like <a href="#im-activate">#activate</a>, but does not play the Rokko start sound. The player will not notice Rokko has started! </p>
+
+<h3 id="im-flying-3f">flying?</h3>
+<pre class="callseqs"><code>flying?() → true or false</code>
+</pre>
+<p>Checks wheter Rokko has been activated, either manually or by self-triggering. </p>
+
+<h3 id="im-manual-3d">manual=</h3>
+<pre class="callseqs"><code>manual=( bool ) → bool</code>
+</pre>
+<p>Set this to <tt>true</tt> in order to activate manual triggering. <tt>false</tt> activates self-triggering mode. </p>
+
+<h3 id="im-manual-3f">manual?</h3>
+<pre class="callseqs"><code>manual?() → true or false</code>
+</pre>
+<p>Whether or not Rokko is in manual triggering mode. </p>
+
+<h3 id="im-max_front_distance">max_front_distance</h3>
+<pre class="callseqs"><code>max_front_distance() → a_float</code>
+</pre>
+<p>Returns the maximum number of pixels Rokko will use as the Alex detection area to the front. </p>
+
+<h3 id="im-max_front_distance-3d">max_front_distance=</h3>
+<pre class="callseqs"><code>max_front_distance=( val ) → val</code>
+</pre>
+<p>Sets the maximum number of pixels Rokko will go off in if Alex enters that room before Rokko’s head. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>val</dt><dd><p></p>
+<p>Maximum number of pixels Rokko will use as detection area. </p>
+</dd></dl>
+
+<h3 id="im-max_sides_distance">max_sides_distance</h3>
+<pre class="callseqs"><code>max_sides_distance() → a_float</code>
+</pre>
+<p>Returns the maximum number of pixels Rokko will use as the Alex detection area to the sides. </p>
+
+<h3 id="im-max_sides_distance-3d">max_sides_distance=</h3>
+<pre class="callseqs"><code>max_sides_distance=( val ) → val</code>
+</pre>
+<p>Sets the maximum number of pixels Rokko will go off in if Alex enters that room next to Rokko (but not behind). </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>val</dt><dd><p></p>
+<p>Maximum number of pixels Rokko will use as detection area. </p>
+</dd></dl>
+
+<h3 id="im-speed">speed</h3>
+<pre class="callseqs"><code>speed() → a_float</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-speed-3d">speed=</h3>
+<pre class="callseqs"><code>speed=( val ) → val</code>
+</pre>
+<p>TODO: Docs. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

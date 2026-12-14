@@ -1,0 +1,75 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Berry</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Berry</h1>
+<p>Parent: <a href="powerup.html">Powerup</a> </p>
+<p>The <i>Berry</i>. </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_berry</code>
+</pre>
+<p>Creates a new berry powerup with the default values. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activate-21">activate!</h3>
+<pre class="callseqs"><code>activate!([player])</code>
+</pre>
+<p>Give the berry to the selected player or the scene's primary player. The berry may be stored in the reserve box if the player already has a form it cannot improve. Use <a href="levelplayer.html#im-type-3d">LevelPlayer#type=</a> to set a form directly. </p>
+
+<h3 id="im-glimming-3d">glimming=</h3>
+<pre class="callseqs"><code>glimming=( bool ) → bool</code>
+</pre>
+<p>Make this berry look mysterious by making it glimming. Note glimming is the default for newly created berrys. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>bool</dt><dd><p>Whether or not to glim.</p>
+</dd></dl>
+
+<h3 id="im-glimming-3f">glimming?</h3>
+<pre class="callseqs"><code>glimming?() → true or false</code>
+</pre>
+<p>Is this berry glimming mysteriously? </p>
+
+<h3 id="im-type">type</h3>
+<pre class="callseqs"><code>type() → a_symbol</code>
+</pre>
+<p>Returns the berry’s current type as a symbol See <a href="#im-type-3d">#type=</a> for a list of possible symbols returned by this method. </p>
+
+<h3 id="im-type-3d">type=</h3>
+<pre class="callseqs"><code>type=( type ) → type</code>
+</pre>
+<p>Specify the berry’s type. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>type</dt><dd><p></p>
+<p>The berry’s new type. One of the following symbols: </p>
+<dl><dt>red</dt><dd><p>The normal red berry</p>
+</dd><dt>life</dt><dd><p>The green +1 life berry</p>
+</dd><dt>poison</dt><dd><p>The green -1 life berry</p>
+</dd><dt>blue</dt><dd><p>The blue ice-alex berry</p>
+</dd><dt>ghost</dt><dd><p>The transparent ghost-alex berry</p>
+</dd></dl>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

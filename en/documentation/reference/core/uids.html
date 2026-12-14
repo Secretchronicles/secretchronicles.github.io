@@ -1,0 +1,72 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Module UIDS</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Module UIDS</h1>
+<p>The <tt>UIDS</tt> module (yes, really, it’s a module) is a simple way to refer to existing instances of class <tt>Sprite</tt> and its subclasses. It basically just offers the module method <tt>[]</tt> that allows you to retrieve any sprite you wish from the level, identified by its unique identifier (UID): </p>
+<pre># Move the sprite with the UID 25 away
+UIDS[25].warp(-100, 0)
+</pre>
+<p>The <tt>UIDS</tt> module maintains a cache for the sprite objects so that it doesn’t have to create MRuby objects for all the sprites right at the beginning of a level, but rather when you first access them. This means that while level loading is fast, referencing a bunch of not-yet-seen sprites will probably cause a noticable pause in the gameplay, so be careful when doing this. After a sprite has first been mapped to MRuby land, referencing it will just cause a lookup in the internal cache and therefore is quite fast. </p>
+
+<h2 id="classmod-methods">Module Methods</h2>
+<h3 id="cm--5b-5d">[]</h3>
+<pre class="callseqs"><code>[uid]   → a_sprite</code>
+<code>[range] → an_array</code>
+<code>[uid, ...] → an_array</code>
+</pre>
+<p>Retrieve an MRuby object for the sprite with the unique identifier <tt>uid</tt>. UID 0 denotes the player currently attached to this level. The first time you call this method with a given UID, it will cycle through <i>all</i> sprite objects in the level, so it will take relatively long. The sprite object is then cached internally, causing later lookups to be fast. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>uid</dt><dd><p></p>
+<p>The unique identifier of the sprite you want to retrieve. You can look this up in the TSC editor. May also be a range. </p>
+</dd><dt>range</dt><dd><p></p>
+<p>Instead of requesting a single sprite, request a list of sprites corresponding to the given range of UIDs. An exclusive range omits its last UID. </p>
+</dd><dt>uid, ...</dt><dd><p></p>
+<p>Instead of requesting a single sprite, request a list of sprites corresponding to the given UIDs. </p>
+</dd></dl>
+<h4 id="Return-value-">Return value </h4>
+<p>Returns an instance of class <tt>Sprite</tt> or one of its subclasses, as required. If the requested UID can’t be found, returns <tt>nil</tt>. </p>
+<p>If you passed a range or multiple UIDs, you’ll get an array containing the requested <tt>Sprite</tt> subclass instances instead. The array may contain <tt>nil</tt> values for sprites that could not be found. </p>
+<h4 id="Example-">Example </h4>
+<pre># Request a single sprite
+sprite = UIDS[14]
+
+# Request all sprites between UID 10 and 20
+ary = UIDS[10..20]
+
+# Request the sprites 14, 16, 20, and 400
+ary = UIDS[14, 16, 20, 400]
+</pre>
+
+<h3 id="cm-cache_size">cache_size</h3>
+<pre class="callseqs"><code>cache_size() → an_integer</code>
+</pre>
+<p>The current size of the UID cache. This method is mainly useful for debugging purposes. </p>
+
+<h3 id="cm-cached_uids">cached_uids</h3>
+<pre class="callseqs"><code>cached_uids() → an_array</code>
+</pre>
+<p>Returns an unsorted array of all UIDs currently cached. This method is mainly useful for debugging purposes. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

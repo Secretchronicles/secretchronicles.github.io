@@ -1,0 +1,89 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class AudioClass</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class AudioClass</h1>
+<p>The <tt>Audio</tt> singleton, which is the sole instance of <tt>AudioClass</tt>, allows you to interact with TSC’s sound system. You can play any sound from TSC’s sound collection and any music that could also be used as a background music in a level. Namely, paths to sound files are relative to the TSC <tt>sounds/</tt> directory and music paths relative to the TSC <tt>music/</tt> directory. The following table lists some examples (of course you have to adapt the paths to your local setup): </p>
+<pre>|-----------------------+---------------------------------------+--------------------------------------|
+| TSC installation path | Sound path                            | Music path                           |
+|-----------------------+---------------------------------------+--------------------------------------|
+|/usr/local             | /usr/local/share/tsc/sounds           | /usr/local/share/tsc/music           |
+|-----------------------+---------------------------------------+--------------------------------------|
+|C:\Program files\TSC   | C:\Program files\TSC\share\tsc\sounds | C:\Program files\TSC\share\tsc\music |
+|-----------------------+---------------------------------------+--------------------------------------|
+</pre>
+<p>TODO: Check the Windows path. </p>
+<p>So, if you want to play the star music, you first have to find where the music file is located. So, assuming your TSC is installed at <span class="filename">/usr/local</span>, you’d find the star music at <span class="filename">/usr/local/share/tsc/music/game/star.ogg</span>. To play it, you’d take the path relative to <span class="filename">/usr/local/share/tsc/music/</span>, i.e. <span class="filename">game/star.ogg</span>. This is what you pass on to a method such as <a href="#im-play_music">#play_music</a>: </p>
+<pre>Audio.play_music("game/star.ogg")
+</pre>
+<p>Note that path elements are always separated with a forward slash /, even if the native path separation on some platforms is another (such as \ on Windows). </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-play_music">play_music</h3>
+<pre class="callseqs"><code>play_music( filename [, loops [, force [, fadein_ms = 0 ] ] ] ) → a_bool</code>
+</pre>
+<p>Plays a music (optionally replacing the currently played one, if any). </p>
+<p>An optional <span class="filename">.loop</span> file added after the music filename (for example <span class="filename">theme.ogg.loop</span>) supplies four space-separated times in milliseconds: playback start, playback end, loop start, and loop end. For example, <tt>0 90000 10000 80000</tt> plays the intro once before repeating the 10-second to 80-second segment. Non-looping playback ends at the specified playback end. The loop must lie within the playback range. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>filename</dt><dd><p></p>
+<p>Name of the music file to play, relative to the <span class="filename">music/</span> directory. </p>
+</dd><dt>loops (0)</dt><dd><p></p>
+<p>Number of times to repeat the music <i>after</i> it has been played once, i.e. the number of musics played equals <tt>1 + loops</tt>. </p>
+</dd><dt>force (true)</dt><dd><p></p>
+<p>Enforces the new music to run even if another music is already running (the running music is stopped and discarded). Note this behaviour is enabled by default, you have to explicitely set this to <tt>false</tt>. </p>
+</dd><dt>fadein_ms (0)</dt><dd><p></p>
+<p>Number of milliseconds to fade the music in. </p>
+</dd></dl>
+<h4 id="Return-value-">Return value </h4>
+<p>True on success, false otherwise. Possible failure reasons include incorrect filenames or the music may simply have been muted by the user in TSC’s preferences, so you probably shouldn’t give too much on this. </p>
+
+<h3 id="im-play_sound">play_sound</h3>
+<pre class="callseqs"><code>play_sound( filename [, volume [, loops [, resid ] ] ] ) → a_bool</code>
+</pre>
+<p>Plays a sound. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>filename</dt><dd><p></p>
+<p>Path to the sound file to play, relative to the <span class="filename">sounds/</span> directory. </p>
+</dd><dt>volume (-1)</dt><dd><p></p>
+<p>Volume the sound shall have. Between 0 and 100. </p>
+</dd><dt>loops (false)</dt><dd><p></p>
+<p>Pass <tt>true</tt> to repeat the sound until stopped. The default plays it once. </p>
+</dd><dt>resid (-1)</dt><dd><p></p>
+<p>Special identifier to prevent a sound from being played while another instance of this sound is already being played. TSC ensures that no two sounds with the same resource ID are played at the same time, i.e. the running sound will be stopped and discarded before your sound is played. You can define your own IDs, but there is a number of IDs predefined by TSC: </p>
+<ol><li><p>Alex jump sound.</p>
+</li><li><p>Alex wall hit sound</p>
+</li><li><p>Alex powerdown sound</p>
+</li><li><p>Alex ball sound</p>
+</li><li><p>Alex death sound</p>
+</li><li><p>Fireplant, blue mushroom, ghost mushroom and feather sound</p>
+</li><li><p>1-Up mushroom and cookie sound</p>
+</li><li><p>Alex Au! (not used currently)</p>
+</li><li><p>Alex stop sound</p>
+</li></ol>
+<p>Specifying -1 for this parameter allows the given sound to be played multiple times. </p>
+</dd></dl>
+<h4 id="Return-value-">Return value </h4>
+<p>True on success, false otherwise. Possible failure reasons include incorrect filenames or the sound may simply have been muted by the user in TSC’s preferences, so you probably shouldn’t give too much on this. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

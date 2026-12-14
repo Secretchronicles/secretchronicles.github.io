@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class InputClass</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class InputClass</h1>
+<p>The sole instance of this class is the <tt>Input</tt> singleton which allows you to register for input events and show the player's bindings. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Key_Down</dt><dd><p></p>
+<p>Triggered when the player presses one of the TSC-relevant keys, e.g. the action or jump key. The event handler gets passed the name of the key in question as a string, i.e. "action", "jump", etc. Instead of listing all possible keys here I encourage you to register for the event and print out the handler’s argument in the console. </p>
+<p>The event is also fired for joystick input. </p>
+</dd></dl>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-control_hint">control_hint</h3>
+<pre class="callseqs"><code>control_hint(action) → a_string</code>
+</pre>
+<p>Return the configured keyboard key and, when a controller is connected and enabled, the corresponding controller direction or button. Supported actions are <tt>:up</tt>, <tt>:down</tt>, <tt>:jump</tt>, and <tt>:action</tt>. The action button is also used to run. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

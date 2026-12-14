@@ -1,0 +1,61 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Jewel</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Jewel</h1>
+<p>Parent: <a href="movingsprite.html">MovingSprite</a> </p>
+<p><i>Jewels</i>. </p>
+<p>Note that this class describes the jewels you can also directly place via the level editor’s "special" category, i.e. the jewels don’t move. You can employ one of the subclasses to get a different behaviour. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Activate</dt><dd><p></p>
+<p>This event is fired when the player collects the jewel. Do not change the player’s jewel amount inside an event handler for this event, this will cause undefined behaviour. </p>
+</dd></dl>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_jewel</code>
+</pre>
+<p>Creates a new instance of this class with the default values as per TSC’s internal code. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activate">activate</h3>
+<pre class="callseqs"><code>activate()</code>
+</pre>
+<p>Apply the jewel to the player. </p>
+
+<h3 id="im-gold_color">gold_color</h3>
+<pre class="callseqs"><code>gold_color() → a_symbol</code>
+</pre>
+<p>Returns the jewel’s current color. See <a href="#im-gold_color-3d">#gold_color=</a> for a list of possible return values. </p>
+
+<h3 id="im-gold_color-3d">gold_color=</h3>
+<pre class="callseqs"><code>gold_color=( sym ) → sym</code>
+</pre>
+<p>Set the jewel’s color. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>sym</dt><dd><p></p>
+<p>The new jewel color. One of the symbols <tt>:red</tt> or <tt>:blue</tt>. </p>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

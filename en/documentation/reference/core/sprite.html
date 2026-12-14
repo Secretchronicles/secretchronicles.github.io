@@ -1,0 +1,243 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Sprite</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Sprite</h1>
+<p>A <i>Sprite</i> is one of the most generic objects available in the MRuby API. Anything shown on the screen is somehow a sprite, and the methods defined in this class are therefore available to nearly all objects exposed to the MRuby API. </p>
+<p>All sprites created by the regular TSC editor can be references by indexing the global <a href="uids.html">UIDS</a> table, see the section “Unique Identifiers” on the main page for more information on this topic. </p>
+<pre>UIDS[38].x
+</pre>
+<h2 id="About-coordinates-">About coordinates </h2>
+<p>Instances of <tt>Sprite</tt> and its subclasses have two kinds of coordinates, the normal ones (usually called just "coordinates") and the starting position’s coordinates (usually called "initial coordinates"). Most sprites don’t really care about the initial coordinates, but some instances of subclasses of <tt>Sprite</tt> do, e.g. the <a href="flyon.html">Flyon</a> remembers its starting position, i.e. where to return after jumping out, in its initial coordinates. Note that the method for specifying the initial coordinates <i>also</i> set the "normal" coordinates at the same time to the same value (so you usually don’t need to set both pairs manually). </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Touch</dt><dd><p></p>
+<p>This event is fired when the sprite collides with another sprite. Note that such a collision actually creates two Touch events, one for each sprite. This may be useful if you don’t want to use a long <tt>if-elsif-elsif-elsif...</tt> construct inside an event handler choosing an action depending on the collided sprite. </p>
+<p>The event handler gets passed an instance of this class (or one of its subclasses) representing the other collision "partner". </p>
+</dd></dl>
+<h2 id="Constants-">Constants </h2>
+<dl><dt>PASSIVE_Z_START</dt><dd><p></p>
+<p>Lowest valid Z coordinate for passive sprites. </p>
+</dd><dt>MASSIVE_Z_START</dt><dd><p></p>
+<p>Lowest valid Z coordinate for massive sprites. </p>
+</dd><dt>FRONTPASSIVE_Z_START</dt><dd><p></p>
+<p>Lowest valid Z coordinate for front-passive sprites. </p>
+</dd><dt>HALFMASSIVE_Z_START</dt><dd><p></p>
+<p>Lowest valid Z coordinate for half-massive sprites. </p>
+</dd></dl>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new( [path [, uid ] ] ) → a_sprite</code>
+</pre>
+<p>Adds a sprite to the level. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>path</dt><dd><p></p>
+<p>The path to the sprite’s image, relative to the <span class="filename">pixmaps/</span> directory. </p>
+</dd><dt>uid</dt><dd><p></p>
+<p>An unused positive UID in the range of a signed 32-bit integer. Omit the argument or use <tt>-1</tt> to allocate a free UID. </p>
+</dd></dl>
+<h4 id="Return-value-">Return value </h4>
+<p>The newly created instance. </p>
+
+<h3 id="cm-preload_image_set">preload_image_set</h3>
+<pre class="callseqs"><code>preload_image_set(path) → true or false</code>
+</pre>
+<p>Load an animation's images into the cache without adding a sprite to the level. Call during level setup to avoid loading textures during play. The path is relative to the <span class="filename">pixmaps/</span> directory. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-active-3d">active=</h3>
+<pre class="callseqs"><code>active=( bool ) → bool</code>
+</pre>
+<p>TODO: Docs </p>
+
+<h3 id="im-active-3f">active?</h3>
+<pre class="callseqs"><code>active?() → true or false</code>
+</pre>
+<p>TODO: Docs </p>
+
+<h3 id="im-blowable-3d">blowable=</h3>
+<pre class="callseqs"><code>blowable=(enabled)</code>
+</pre>
+<p>Allow level fans to move this sprite. </p>
+
+<h3 id="im-collision_rect">collision_rect</h3>
+<pre class="callseqs"><code>collision_rect() → [an_integer, another_integer, yetanother_integer, andafourthinteger]</code>
+</pre>
+<p>The sprite’s collision rectangle. See also <a href="#im-rect">#rect</a>. </p>
+
+<h3 id="im-hide">hide</h3>
+<pre class="callseqs"><code>hide()</code>
+</pre>
+<p>Makes a sprite invisible. See also <a href="#im-show">#show</a>. </p>
+
+<h3 id="im-image">image</h3>
+<pre class="callseqs"><code>image() → a_string or nil</code>
+</pre>
+<p>Returns the path to the sprite’s current image, or <tt>nil</tt> if it has no current image or the image was not loaded from a file. </p>
+
+<h3 id="im-image-3d">image=</h3>
+<pre class="callseqs"><code>image=( path ) → path</code>
+</pre>
+<p>Change the sprite’s image to the given one. Raises <tt>ArgumentError</tt> if the new artwork cannot be loaded and leaves the current image intact. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>path</dt><dd><p></p>
+<p>The path to the new image, relative to the <span class="filename">pixmaps/</span> directory. </p>
+</dd></dl>
+
+<h3 id="im-massive_type">massive_type</h3>
+<pre class="callseqs"><code>massive_type() → a_symbol</code>
+</pre>
+<p>Returns the sprite’s current massive type. See <a href="#im-massive_type-3d">#massive_type=</a> for a list of possible return values; front passive will always be returned as <tt>:frontpassive</tt>, half massive will always be returned as <tt>:half_massive</tt>. </p>
+
+<h3 id="im-massive_type-3d">massive_type=</h3>
+<pre class="callseqs"><code>massive_type=( type )</code>
+</pre>
+<p>Set the massivity of a sprite. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>type</dt><dd><p></p>
+<p>One of the following symbols. Their meaning is identical to the one in the TSC editor. </p>
+<ul><li><p><tt>:passive</tt></p>
+</li><li><p><tt>:front_passive</tt> or <tt>:frontpassive</tt></p>
+</li><li><p><tt>:massive</tt></p>
+</li><li><p><tt>:half_massive</tt> or <tt>:halfmassive</tt></p>
+</li><li><p><tt>:climbable</tt></p>
+</li></ul>
+<p>Invalid types will cause an error. </p>
+</dd></dl>
+
+<h3 id="im-player-3f">player?</h3>
+<pre class="callseqs"><code>player?() → a_boolean</code>
+</pre>
+<p>Checks whether this sprite is a player, including players added by scripts. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>If this sprite is the player, returns <tt>true</tt>. Otherwise, returns <tt>false</tt>. </p>
+
+<h3 id="im-pos">pos</h3>
+<pre class="callseqs"><code>pos() → [an_integer, another_integer]</code>
+</pre>
+<p>Returns the sprite’s current X and Y coordinates. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>An array of the current coordinates, both in pixels. </p>
+
+<h3 id="im-rect">rect</h3>
+<pre class="callseqs"><code>rect() → [an_integer, another_integer, yetanother_integer, andafourthinteger]</code>
+</pre>
+<p>The sprite’s full image rectangle. See also <a href="#im-collision_rect">#collision_rect</a>. </p>
+
+<h3 id="im-show">show</h3>
+<pre class="callseqs"><code>show()</code>
+</pre>
+<p>Makes a sprite visible. See also <a href="#im-hide">#hide</a>. </p>
+
+<h3 id="im-start_at">start_at</h3>
+<pre class="callseqs"><code>start_at( xpos, ypos )</code>
+</pre>
+<p>Sets both the initial X and Y coordinates at once. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>xpos</dt><dd><p>The initial X coordinate in pixels.</p>
+</dd><dt>ypos</dt><dd><p>The initial Y coordinate in pixels.</p>
+</dd></dl>
+
+<h3 id="im-start_pos">start_pos</h3>
+<pre class="callseqs"><code>start_pos() → [an_integer, another_integer]</code>
+</pre>
+<p>Returns the initial coordinates for this sprite. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>An array of the initial coordinates, both in pixels. </p>
+
+<h3 id="im-start_x">start_x</h3>
+<pre class="callseqs"><code>start_x()</code>
+</pre>
+<p>Returns the sprite’s initial X coordinate. </p>
+
+<h3 id="im-start_x-3d">start_x=</h3>
+<pre class="callseqs"><code>start_x=( val )</code>
+</pre>
+<p>Like <a href="#im-x-3d">#x=</a>, but also sets the sprite’s initial X coordinate. </p>
+
+<h3 id="im-start_y">start_y</h3>
+<pre class="callseqs"><code>start_y()</code>
+</pre>
+<p>Returns the sprite’s initial Y coordinate. </p>
+
+<h3 id="im-start_y-3d">start_y=</h3>
+<pre class="callseqs"><code>start_y=( val )</code>
+</pre>
+<p>Like <a href="#im-y-3d">#y=</a>, but also sets the sprite’s initial Y coordinate. </p>
+
+<h3 id="im-suppress_save">suppress_save</h3>
+<pre class="callseqs"><code>suppress_save() → a_boolean</code>
+</pre>
+<p>Queries whether this sprite is saved in savegame files. See <a href="#im-suppress_save-3d">#suppress_save=</a>. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>True or false. </p>
+
+<h3 id="im-suppress_save-3d">suppress_save=</h3>
+<pre class="callseqs"><code>suppress_save=(a_boolean) → a_boolean</code>
+</pre>
+<p>Enable this to prevent this sprite from being saved in savegame files; it is disabled by default. This functionality is useful in certain scripting situations, where without it generates sprites would be saved into the savegame that should actually only ever be inserted by the game's script. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>Returns its argument. </p>
+
+<h3 id="im-uid">uid</h3>
+<pre class="callseqs"><code>uid() → an_integer</code>
+</pre>
+<p>Returns the UID for the sprite. </p>
+
+<h3 id="im-warp">warp</h3>
+<pre class="callseqs"><code>warp( new_x , new_y )</code>
+</pre>
+<p>Warp the sprite somewhere. Note you are responsible for ensuring the coordinates are valid, this method behaves exactly as a level entry (i.e. doesn’t check coordinate validness). </p>
+<p>You can easily get the coordinates by moving around the cursor in the TSC level editor and hovering over objects placed near the location where you want to warp to. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>x</dt><dd><p>The new X coordinate.</p>
+</dd><dt>y</dt><dd><p>The new Y coordinate.</p>
+</dd></dl>
+
+<h3 id="im-x">x</h3>
+<pre class="callseqs"><code>x() → an_integer</code>
+</pre>
+<p>The current X coordinate. </p>
+
+<h3 id="im-x-3d">x=</h3>
+<pre class="callseqs"><code>x=( val )</code>
+</pre>
+<p>Sets a new X coordinate. </p>
+
+<h3 id="im-y">y</h3>
+<pre class="callseqs"><code>y() → an_integer</code>
+</pre>
+<p>The current Y coordinate. </p>
+
+<h3 id="im-y-3d">y=</h3>
+<pre class="callseqs"><code>y=( val )</code>
+</pre>
+<p>Sets a new Y coordinate. </p>
+
+<h3 id="im-z">z</h3>
+<pre class="callseqs"><code>z() → an_integer</code>
+</pre>
+<p>Returns the current Z coordinate. Note you cannot set the Z coordinate. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

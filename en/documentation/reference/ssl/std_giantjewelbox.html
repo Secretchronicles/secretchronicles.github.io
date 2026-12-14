@@ -1,0 +1,56 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Std::GiantJewelBox</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Std::GiantJewelBox</h1>
+<p>This class fills a box with any amount of jewels. When the player activates the box, the jewels are thrown out of the box all at once and move over the field. Use it like this: </p>
+<pre>b = GiantJewelBox.new(UIDS[14], 10)
+</pre>
+<p>This fills the box with UID 14 with 10 jewels of random nature (red or blue ones). </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new(box, count) → a_giant_jewel_box</code>
+</pre>
+<p>Creates a new giant jewel box. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>box</dt><dd><p></p>
+<p>A Box instance to attach the climbing plant to. May also be a raw UID. </p>
+</dd><dt>count</dt><dd><p></p>
+<p>The number of jewels to place in the box. </p>
+</dd></dl>
+</ul>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activated-3f">activated?</h3>
+<pre class="callseqs"><code>activated?() → bool</code>
+</pre>
+<p>Has the box been activated? </p>
+
+<h3 id="im-attach">attach</h3>
+<pre class="callseqs"><code>attach()</code>
+</pre>
+<p>Fill the box with jewels. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

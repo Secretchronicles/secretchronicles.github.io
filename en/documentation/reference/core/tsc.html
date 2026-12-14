@@ -1,0 +1,83 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Module TSC</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Module TSC</h1>
+<p>Module encapsulating stuff related to the game itself. </p>
+
+<h2 id="classmod-methods">Module Methods</h2>
+<h3 id="cm-average_framerate">average_framerate</h3>
+<pre class="callseqs"><code>average_framerate() → integer</code>
+</pre>
+<p>The average frames per second (FPS). </p>
+
+<h3 id="cm-best_framerate">best_framerate</h3>
+<pre class="callseqs"><code>best_framerate() → integer</code>
+</pre>
+<p>The best frames per second (FPS). </p>
+
+<h3 id="cm-current_framerate">current_framerate</h3>
+<pre class="callseqs"><code>current_framerate() → integer</code>
+</pre>
+<p>The current frames per second (FPS). </p>
+
+<h3 id="cm-debug_mode-3f">debug_mode?</h3>
+<pre class="callseqs"><code>debug_mode?() → true or false</code>
+</pre>
+<p>Checks if this TSC has been compiled in debug mode, and if so, returns <tt>true</tt>, <tt>false</tt> otherwise. </p>
+
+<h3 id="cm-exit">exit</h3>
+<pre class="callseqs"><code>exit( exitcode )</code>
+</pre>
+<p>Immediately and forcibly terminates TSC without any cleanup. </p>
+<p>Use an integer process exit status, such as 0 for success or 1 for failure. </p>
+
+<h3 id="cm-locale">locale</h3>
+<pre class="callseqs"><code>locale() → a_string</code>
+</pre>
+<p>The game language applied at startup or the system locale if the player uses the default language. Regional tags use underscores, such as <tt>pt_BR</tt>. English is returned for the C and POSIX locales. </p>
+
+<h3 id="cm-platform">platform</h3>
+<pre class="callseqs"><code>platform() → a_string</code>
+</pre>
+<p>Information about the platform TSC was compiled for. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>One of :win32, :linux, :apple, or :other. Please notify us if you get :other from this method. </p>
+
+<h3 id="cm-quit">quit</h3>
+<pre class="callseqs"><code>quit()</code>
+</pre>
+<p>Instructs TSC to terminate the main loop, exiting the game as if regularily closed. </p>
+
+<h3 id="cm-version">version</h3>
+<pre class="callseqs"><code>version() → a_string</code>
+</pre>
+<p>TSC’s version number in the form <tt>major.minor.patch</tt>. </p>
+
+<h3 id="cm-worst_framerate">worst_framerate</h3>
+<pre class="callseqs"><code>worst_framerate() → integer</code>
+</pre>
+<p>The worst frames per second (FPS). </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

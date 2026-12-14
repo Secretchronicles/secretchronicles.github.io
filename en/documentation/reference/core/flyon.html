@@ -1,0 +1,99 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Flyon</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Flyon</h1>
+<p>Parent: <a href="enemy.html">Enemy</a> </p>
+<p>The <i>Flyon</i> jumps out of its hiding and attacks you. It then quickly returns into its typically unreachable hiding and waits a number of seconds before it tries again. </p>
+<p>Note the flyon is one of the rare objects that makes use of its <i>starting position</i> coordinates. They define the actual position the flyon is returning to after a jump; the normal coordinates merely determine where it is <i>currently</i>. </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new-28-29">new()</h3>
+<pre class="callseqs"><code>new() → a_flyon</code>
+</pre>
+<p>Creates a new Fylon object with the default values. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-distance_to_end">distance_to_end</h3>
+<pre class="callseqs"><code>distance_to_end() → a_float</code>
+</pre>
+<p>Current distance to the end position, in pixels. </p>
+
+<h3 id="im-image_dir">image_dir</h3>
+<pre class="callseqs"><code>image_dir() → a_string</code>
+</pre>
+<p>Retrieve the path to the directory where the pictures for the flyon are taken from, relative to the <span class="filename">pixmaps</span> directory. </p>
+
+<h3 id="im-image_dir-3d">image_dir=</h3>
+<pre class="callseqs"><code>image_dir=( path ) → path</code>
+</pre>
+<p>Set the directory used to retrieve the pictures for the flyon. </p>
+<h4 id="Parameters-">Parameters </h4>
+<ul><dt>path</dt><dd><p></p>
+<p>Path for the flyon image directory, relative to <span class="filename">pixmaps</span> directory. Note the only real alternative to the default (<span class="filename">pixmaps/flyon/orange</span>) is <span class="filename">pixmaps/flyon/blue</span>. </p>
+
+<h3 id="im-max_distance">max_distance</h3>
+<pre class="callseqs"><code>max_distance() → a_float</code>
+</pre>
+<p>Retrieve the maximum number of pixels the flyon may travel. </p>
+
+<h3 id="im-max_distance-3d">max_distance=</h3>
+<pre class="callseqs"><code>max_distance=( distance ) → distance</code>
+</pre>
+<p>Specify the maximum distance the flyon may travel. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>distance</dt><dd><p></p>
+<p>The new maximum distance the flyon may travel, in pixels. A float. </p>
+</dd></dl>
+
+<h3 id="im-moving_backwards-3f">moving_backwards?</h3>
+<pre class="callseqs"><code>moving_backwards? → true or false</code>
+</pre>
+<p>Whether or not the flyon is moving backwards to its original position. </p>
+
+<h3 id="im-speed">speed</h3>
+<pre class="callseqs"><code>speed() → a_float</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-speed-3d">speed=</h3>
+<pre class="callseqs"><code>speed=( speed ) → speed</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-wait_time">wait_time</h3>
+<pre class="callseqs"><code>wait_time() → a_float</code>
+</pre>
+<p>Returns the number of seconds to wait betwee jumping, as a float. </p>
+
+<h3 id="im-wait_time-3d">wait_time=</h3>
+<pre class="callseqs"><code>wait_time=( secs ) → secs</code>
+</pre>
+<p>Specify the time to wait between jumping. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>secs</dt><dd><p></p>
+<p>Number of seconds to wait between jumping out again. A float. </p>
+</dd></dl>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

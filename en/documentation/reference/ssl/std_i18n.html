@@ -1,0 +1,42 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Module Std::I18n</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Module Std::I18n</h1>
+<p>Select translated text using <tt>TSC.locale</tt>. Both lookups try the full locale, its language before the first underscore, and then <tt>"en"</tt>. </p>
+
+<h2 id="classmod-methods">Module Methods</h2>
+<h3 id="cm-text">text</h3>
+<pre class="callseqs"><code>text(translations) → a_string</code>
+</pre>
+<p>Look up a string in a hash indexed by locale. Return an empty string when none of the locale candidates is present. </p>
+<pre>Std::I18n.text({"en" => "Door open", "fi" => "Ovi on auki"})
+</pre>
+
+<h3 id="cm-translate">translate</h3>
+<pre class="callseqs"><code>translate(translations, key, fallback = nil) → a_value</code>
+</pre>
+<p>Read a key from hashes indexed by locale. Return the fallback if none of the locale candidates contains the key. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Std::ClimbingBox</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Std::ClimbingBox</h1>
+<p>This class adds a climbing plant into a given box. Use it like this: </p>
+<pre>c = ClimbingBox.new(UIDS[14], count: 4)
+c.attach
+</pre>
+<p>This will create a climbing plant with 4 middle sprites (and a top sprite) and attaches it to the box with UID 14. When that one gets activated, the climbing plant will come out of it. </p>
+<p>Once you called <a href="#im-attach">#attach</a>, climbing boxes automatically save its state to a savegame, so you don’t have to do that manually by hooking into the level save and load events. </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new( box, opts ) → a_climbing_box</code>
+</pre>
+<p>Create a new climbing plant box. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>box</dt><dd><p></p>
+<p>A Box instance to attach the climbing plant to. </p>
+</dd><dt>opts</dt><dd><p></p>
+<p>Hash for keyword arguments. </p>
+<dl><dt>count</dt><dd><p></p>
+<p>The number of sprites the plant shall have. </p>
+</dd><dt>middle_graphic = "ground/green_1/ladder.png"</dt><dd><p></p>
+<p>Middle graphic of the plant. </p>
+</dd><dt>top_graphic = "ground/green_1/ladder_head.png"</dt><dd><p></p>
+<p>Top graphci of the plant. </p>
+</dd></dl>
+</dd></dl>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activated-3f">activated?</h3>
+<pre class="callseqs"><code>activated?() → bool</code>
+</pre>
+<p>TODO: Docs </p>
+
+<h3 id="im-attach">attach</h3>
+<pre class="callseqs"><code>attach()</code>
+</pre>
+<p>Attach the climbing plant to its box. </p>
+
+<h3 id="im-hide_plant">hide_plant</h3>
+<pre class="callseqs"><code>hide_plant()</code>
+</pre>
+<p>Immediately hide the entire climbing plant. </p>
+
+<h3 id="im-show_plant">show_plant</h3>
+<pre class="callseqs"><code>show_plant()</code>
+</pre>
+<p>Immediately show the entire climbing plant. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

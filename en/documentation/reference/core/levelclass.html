@@ -1,0 +1,284 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class LevelClass</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class LevelClass</h1>
+<p><tt>LevelClass</tt> exposes it’s sole instance through the <tt>Level</tt> singleton, which always points to the currently active level. It is a mostly informational object allowing you to access a level’s global settings, but does not permit you to change them, because this either wouldn’t make much sense in the first place (why change the author name from within the script?) or could even cause severe confusion for the game (such as changing the filename). </p>
+<p>This class allows you to register handlers for a very special event: The <b>save_load</b> event. This event is not fired during regular gameplay, but instead when the player creates a new savegame or restores an existing one. By filling a special object (<a href="saveserializer.html">SaveSerializer</a>) from the event handler, you can advertise TSC to store arbitrary data in the savegame; later, when the user loads this savegame again, the data is deserialised from the savegame and passed back as an argument to the event handler of the <b>save_load</b> event. This way you can store information on your level from within the scripting API that will persist between saves and loads of a level. </p>
+<p>There only is a single <b>save_load</b> event which is used for both saving and loading a savegame. The event handler gets passed an argument that is <tt>true</tt> on a save, and <tt>false</tt> on a load operation. This way the API ensures that it cannot accidentally happen that there is an unbalanced amount of save/load event handlers, which would cause problems. </p>
+<p>Consider this example: </p>
+<pre># Say, you have a number of switches in your
+# level. Their state is stored inside this
+# global table.
+switches = {
+  :blue  => false,
+  :red   => false,
+  :green => false
+}
+
+# The player may activate your switches,
+# causing the respective entry in the
+# global `switches' table to change.
+UIDS[114].on_touch do |collidor|
+  switches[:red] = true if collidor.player?
+end
+
+# Now, if the player jumps on your switch and
+# then saves and reloads, the switches’ states
+# get lost. To prevent this, we define a handler
+# for the `save_load' event that persists
+# the state of the global `switches' table on saving,
+# and restores it on loading. See below for why
+# strings are used as keys on the `store'.
+Level.on_save_load("switches") do |store, is_save|
+  if is_save
+    store["blue"]  = switches[:blue]
+    store["red"]   = switches[:red]
+    store["green"] = switches[:green]
+  else
+    switches[:blue]  = store["blue"]
+    switches[:red]   = store["red"]
+    switches[:green] = store["green"]
+  end
+end
+
+# This way the switches will remain in their
+# respective state even after saving/reloading
+# a game. If you change graphics for pressed
+# switches, you still have to do this manually
+# in your event handlers, though.
+</pre>
+<p>The storage object passed to the <b>save_load</b> event handler is an instance of <a href="saveserializer.html">SaveSerializer</a>, which wraps an underlying C++ structure that allows serialisaton of the data stored into XML format. It's a consequence of this design that it is not possible to persist arbitrary mruby objects. It is only supported to store strings, symbols, nil, true and false, and numerics (both fixnums and floats) in the storage object. The attempt to store anything else is going to raise a TypeError mruby exception. </p>
+<p>Keys used with the storage object have to be strings. Using any other object as a key results in an exception. Keys starting with the string "__" (two consecutive underscores) are reserved for TSC's internal use and may not be used by level authors. </p>
+<p>When writing a <b>save_load</b> event handler, it is recommended to extensively test it. Any exceptions raised during save and load operations will be printed to the game console (which can be made visible by pressing [F7] in a level). A handler that fails while saving leaves an empty entry for loading. </p>
+<p>Use <tt>Level.on_save_load("switches")</tt> to give a handler a stable name. Its saved data follows that name even when named handlers are reordered, added, or removed. Names must be unique within the level. A new named handler receives empty storage when a save has no entry for that name. </p>
+<p>Handlers without a name retain the legacy behavior and read unnamed entries in registration order. Keep the order of those handlers stable when existing saves should remain compatible. </p>
+<h2 id="Internal-note-">Internal note </h2>
+<p>You will most likely neither notice nor need it, but the mruby <tt>Level</tt> singleton actually doesn’t wrap TSC’s notion of the currently running level, <tt>pActive_Level</tt>, but rather the pointer to the savegame mechanism, <tt>pSavegame</tt>. This facilitates the handling of the event table for levels. Also, it is more intuitively to have the <tt>Save</tt> and <tt>Load</tt> events defined on the Level rather than on a separate Savegame object. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>save_load</dt><dd><p></p>
+<p>Called when the user saves or loads a savegame containing this level. The event handler gets passed a storage object (<a href="saveserializer.html">SaveSerializer</a>) and a boolean indicator that indicates whether a save (true) or load (false) operation is in progress. Do not assume your level is active when this is called, the player may be in a sublevel. However, usually this has no impact on what you want to restore, but don’t execute actions on the level player (like warping it) or on any object managed by the HUD (game timer, amount of collected jewels, etc.), it will result in undefined behaviour probably leading TSC to crash. </p>
+</dd></dl>
+<h2 id="See-Also-">See Also </h2>
+<p><a href="levelplayer.html">LevelPlayer</a> </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-ambient_light-3d">ambient_light=</h3>
+<pre class="callseqs"><code>ambient_light=(brightness)</code>
+</pre>
+<p>Set the scene's ambient brightness from 0.0 (dark) to 1.0 (normal). Saved games preserve the current scene brightness. </p>
+
+<h3 id="im-author">author</h3>
+<pre class="callseqs"><code>author() → a_string</code>
+</pre>
+<p>Returns the content of the level’s <i>Author</i> info field. </p>
+
+<h3 id="im-boundaries">boundaries</h3>
+<pre class="callseqs"><code>boundaries() → a_rect</code>
+</pre>
+<p>Returns the level's boundaries as a Rect instance (struct with <tt>x</tt>, <tt>y</tt>, <tt>width</tt>, <tt>height</tt> members). X and Y will always be zero; note that towards the upper edge the coordinates are lower, which is why you usually have a negative height in a level. </p>
+
+<h3 id="im-camera_zoom-3d">camera_zoom=</h3>
+<pre class="callseqs"><code>camera_zoom=(scale)</code>
+</pre>
+<p>Set the scene's camera scale, from 0.5 (zoomed out) to 2.0 (zoomed in). Use 1.0 to restore the normal view. Camera boundaries may limit how far the view can zoom out. </p>
+
+<h3 id="im-clear_return">clear_return</h3>
+<pre class="callseqs"><code>clear_return()</code>
+</pre>
+<p>Empties the level return stack. </p>
+<p>See <a href="levelexit.html">LevelExit</a> for explanations on the return stack. </p>
+
+<h3 id="im-data">data</h3>
+<pre class="callseqs"><code>data(scope, name) → Integer or nil</code>
+</pre>
+<p>Read a value from the scene, level run, named level, or current game. </p>
+
+<h3 id="im-description">description</h3>
+<pre class="callseqs"><code>description() → a_string</code>
+</pre>
+<p>Returns the content of the level’s <i>Description</i> info field. </p>
+
+<h3 id="im-difficulty">difficulty</h3>
+<pre class="callseqs"><code>difficulty() → an_integer</code>
+</pre>
+<p>Returns the content of the level’s <i>Difficulty</i> info field. This reaches from 0 (undefined) over 1 (very easy) to 100 ((mostly) uncompletable), </p>
+
+<h3 id="im-display_info_message">display_info_message</h3>
+<pre class="callseqs"><code>display_info_message( message )</code>
+</pre>
+<p>Shows a <b>short</b>, informative message on the screen. This is achieved by displaying a prominent sprite covering the full width of the game window containing your message for a few seconds, before the entire construction (i.e. sprite plus message) is then slowly faded out to invisibility. </p>
+<p>This method is not meant to display larger passages of text to the user; use the <tt>Message</tt> class from the SSL for that. No line breaking is done (and only a single line of text is supported). </p>
+<p>This method is intended for displaying merely optional pieces of information; for instance, if you built a large tower level, you may use this method to display the floor the player just entered to give him more orientation. </p>
+<p>Do not overuse this method. If you use it, stick to one usage scheme; don’t use it for too many different kinds of information, that would confuse the player probably. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>message</dt><dd><p></p>
+<p>The message to display. A short oneliner. </p>
+</dd></dl>
+<h4 id="Example-">Example </h4>
+<pre># Say the object with UID 14 is a warp point that
+# warps you to the tower’s 3rd floor when touched.
+# To make the player aware, write your code like this:
+UIDS[14].on_touch do |collidor|
+  next unless collidor.player? # Only react on the player
+
+Level.display_info_message("3rd floor")
+collidor.warp(400, -620)
+d
+</pre>
+
+<h3 id="im-draw_line">draw_line</h3>
+<pre class="callseqs"><code>draw_line(slot, x1, y1, x2, y2, color, world = false)</code>
+</pre>
+<p>Show a line between two points using the same slots, color format and coordinate systems as <a href="#im-draw_rectangle">#draw_rectangle</a>. </p>
+
+<h3 id="im-draw_rectangle">draw_rectangle</h3>
+<pre class="callseqs"><code>draw_rectangle(slot, x, y, width, height, color, world = false)</code>
+</pre>
+<p>Show a filled rectangle. A slot in <tt>0..127</tt> identifies a drawing: assigning to it again replaces that drawing, and higher slots appear above lower ones. Color is an eight-digit hexadecimal AARRGGBB string. Coordinates are screen pixels at the game's base resolution, or level coordinates when <tt>world</tt> is true. Drawings last until removed or until the level or its script is reloaded. </p>
+<pre>Level.draw_rectangle(0, 20, 60, 180, 8, "cc246c91")
+Level.draw_line(1, 20, 68, 200, 68, "ffffffff")
+</pre>
+<p>For text, see <a href="#im-display_info_message">#display_info_message</a> and <tt>Std::Message</tt>. </p>
+
+<h3 id="im-enable_flashlight">enable_flashlight</h3>
+<pre class="callseqs"><code>enable_flashlight(seconds, [range])</code>
+</pre>
+<p>Give Alex a flashlight in this scene. The player toggles it with L. Seconds measure charge while the light is on. The default range is 240 world pixels. Choose ambient darkness with ambient_light=. </p>
+
+<h3 id="im-engine_version">engine_version</h3>
+<pre class="callseqs"><code>engine_version() → an_integer</code>
+</pre>
+<p>Returns the TSC engine version used to create the level. </p>
+
+<h3 id="im-filename">filename</h3>
+<pre class="callseqs"><code>filename() → a_string</code>
+</pre>
+<p>Returns the level’s filename. </p>
+
+<h3 id="im-finish">finish</h3>
+<pre class="callseqs"><code>finish( [ win_music ] )</code>
+</pre>
+<p>In the active level, the player immediately wins and the game resumes to the world overview, advancing to the next level point. If the level was loaded using the level menu directly (and hence there is no overworld), returns to the level menu. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>win_music (false)</dt><dd><p></p>
+<p>If set, plays the level win music. </p>
+</dd><dt>exit_name ("")</dt><dd><p></p>
+<p>Name of the level exit taken (used in the overworld to determine which path to take). </p>
+</dd></dl>
+
+<h3 id="im-fixed_horizontal_velocity">fixed_horizontal_velocity</h3>
+<pre class="callseqs"><code>fixed_horizontal_velocity() → a_number</code>
+</pre>
+<p>Returns the fixed horizontal scrolling velocity. This is usually 0, as the feature is only used by a handful of levels (it makes the camera move horizontally automatically and kills Alex if he falls behind too much). </p>
+
+<h3 id="im-gravity_scale">gravity_scale</h3>
+<pre class="callseqs"><code>gravity_scale() → a_float</code>
+</pre>
+<p>Return the current scene's multiplier for falling acceleration and terminal velocity. It defaults to 1.0. </p>
+
+<h3 id="im-gravity_scale-3d">gravity_scale=</h3>
+<pre class="callseqs"><code>gravity_scale=(scale)</code>
+</pre>
+<p>Multiply gravity for the entire scene. Zero disables gravity. Saved games preserve the current scene gravity. </p>
+
+<h3 id="im-hide_boss_health">hide_boss_health</h3>
+<pre class="callseqs"><code>hide_boss_health()</code>
+</pre>
+<p>Hide the level's boss meter. </p>
+
+<h3 id="im-music_filename">music_filename</h3>
+<pre class="callseqs"><code>music_filename( [ format [, with_ext ] ] ) → a_string</code>
+</pre>
+<p>Returns the default level music’s filename, relative to the <tt>music/</tt> directory. </p>
+
+<h3 id="im-next_level_filename">next_level_filename</h3>
+<pre class="callseqs"><code>next_level_filename() → a_string</code>
+</pre>
+<p>If a new level shall automatically be loaded when this level completes, this returns the filename of the target level. Otherwise the return value is undefined, but most likely an empty string. </p>
+
+<h3 id="im-on_save_load">on_save_load</h3>
+<pre class="callseqs"><code>on_save_load([name]) { |store, saving| ... }</code>
+</pre>
+<p>Register a block that writes to the <a href="saveserializer.html">SaveSerializer</a> when <tt>saving</tt> is true and reads from it when false. Give each handler a unique, nonempty name so its stored data survives changes in registration order. Unnamed handlers match older saves by registration order. </p>
+
+<h3 id="im-pop_return">pop_return</h3>
+<pre class="callseqs"><code>pop_return() → a_stackentry or nil</code>
+</pre>
+<p>Pops the next available <tt>LevelClass::StackEntry</tt> object from the level return stack and returns it. If there is none, returns <tt>nil</tt>. </p>
+<p>See <a href="levelexit.html">LevelExit</a> for explanations on the return stack. </p>
+
+<h3 id="im-push_return">push_return</h3>
+<pre class="callseqs"><code>push_return( stackentry )</code>
+</pre>
+<p>Push a <tt>LevelClass::StackEntry</tt> onto the active level run's return stack. </p>
+<p>See <a href="levelexit.html">LevelExit</a> for explanations on the return stack. </p>
+
+<h3 id="im-remove_drawing">remove_drawing</h3>
+<pre class="callseqs"><code>remove_drawing(slot) → true or false</code>
+</pre>
+<p>Remove a previously drawn rectangle or line. Return false when the slot is already empty. See <a href="#im-draw_rectangle">#draw_rectangle</a>. </p>
+
+<h3 id="im-return_stack">return_stack</h3>
+<pre class="callseqs"><code>return_stack() → an_array</code>
+</pre>
+<p>Returns the active scene player's return stack as an array of LevelClass::StackEntry instances. A suspended scene returns an empty array. </p>
+<p>See <a href="levelexit.html">LevelExit</a> for explanations on the return stack. </p>
+
+<h3 id="im-script">script</h3>
+<pre class="callseqs"><code>script() → a_string</code>
+</pre>
+<p>Returns the MRuby code associated with this level. </p>
+
+<h3 id="im-set_boss_health">set_boss_health</h3>
+<pre class="callseqs"><code>set_boss_health(current, total)</code>
+</pre>
+<p>Show the level's boss meter. Pass the current and maximum health from the boss's script, and call <a href="#im-hide_boss_health">#hide_boss_health</a> when finished. </p>
+
+<h3 id="im-set_data">set_data</h3>
+<pre class="callseqs"><code>set_data(scope, name, value) → value</code>
+</pre>
+<p>Store an integer, or pass nil to clear it. Scene values reset on leaving the scene. Level values reset at the end of the run. Persistent values belong to this named level and global values are shared throughout the game. </p>
+
+<h3 id="im-set_light">set_light</h3>
+<pre class="callseqs"><code>set_light(slot, x, y, radius, [strength])</code>
+</pre>
+<p>Add or replace a radial light at world coordinates x and y. Slots are numbered 0 to 15. Use zero radius to remove a light. Strength defaults to 1.0 and lower values soften the light. </p>
+
+<h3 id="im-set_sun_light">set_sun_light</h3>
+<pre class="callseqs"><code>set_sun_light(angle, strength)</code>
+</pre>
+<p>Set the direction and strength of the scene's sprite-edge lighting. Angles are in degrees: zero points right, 90 points toward the sky. Strength is from zero (disabled) to one. </p>
+
+<h3 id="im-spawn_player">spawn_player</h3>
+<pre class="callseqs"><code>spawn_player(x, y, controls) -> a_level_player</code>
+</pre>
+<p>Add a player to the level owning this script. Controls can be a zero-based joystick slot or a hash of actions to keyboard key names, for example <tt>{left: "j", right: "k", jump: "u", shoot: "i"}</tt>. Bindings must be distinct from those of the primary player and other players in this level. Call this from level setup to recreate the player on load. The additional player's live state is not saved. </p>
+
+<h3 id="im-start_position">start_position</h3>
+<pre class="callseqs"><code>start_position() → a_point</code>
+</pre>
+<p>Returns the position Alex starts when the level is entered either from the world map or from the level menu (not via a sublevel entry). Return value is a Point instance (struct with members <tt>x</tt> and <tt>y</tt>). </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

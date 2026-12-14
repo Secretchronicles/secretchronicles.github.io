@@ -1,0 +1,36 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Module Eventable</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Module Eventable</h1>
+<p>Mixin module that allows objects to receive events from TSC. Mixing in this module on the MRuby side of things is quite useless as you may then receive events, but nobody actually <i>fires</i> those for you. </p>
+<p>This module however is included by default by all classes that can receive events from the C++ side and its methods are therefore available to instances of those classes. It is also used internally heavily in the implementation of the <tt>on_*</tt> methods. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-bind">bind</h3>
+<pre class="callseqs"><code>bind(evtname){|evtname, *args| ...} → nil</code>
+</pre>
+<p>Listen for the event <tt>evtname</tt> and register the block as the event handler. It gets passed the name of the event as the first argument, followed by any additional arguments specific to the event. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

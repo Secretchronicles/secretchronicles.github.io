@@ -1,0 +1,41 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Module Std::Enable</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Module Std::Enable</h1>
+<p>This module adds the methods <tt>Sprite#disable</tt> and <tt>Sprite#enable</tt> to the core Sprite class. By fiddling with a sprite’s position these methods can take a sprite effectively out of game so that it doesn’t even block as if it were just invisible. </p>
+<p>Under the hood, the sprite is moved outside the visible level area while the original position is remembered. On calling #enable, the original position is restored on the sprite. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-disable">disable</h3>
+<pre class="callseqs"><code>disable()</code>
+</pre>
+<p>Take the sprite off the game. Apart from position all information remains set. </p>
+
+<h3 id="im-enable">enable</h3>
+<pre class="callseqs"><code>enable( [ mass ] )</code>
+</pre>
+<p>Restore the sprite and optionally set its massivity to <tt>mass</tt>; if that is unset, it remains at whatever massivity it was before. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

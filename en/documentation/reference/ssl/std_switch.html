@@ -1,0 +1,78 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Std::Switch</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Std::Switch</h1>
+<p>A switch that can be activated by jumping onto it. This class can either be used to create entirely new switches or attach switch functionality to an already switch sprite. </p>
+<p>Usage example (where the sprite with UID 14 is a pow sprite): </p>
+<pre>Std::Switch.new(UIDS[14]) do
+  puts "Switch activated!"
+end
+</pre>
+<p>Creating a new switch: </p>
+<pre>Std::Switch.new(x: 200, y: -200) do
+  puts "Switch activated!"
+end
+</pre>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new-28-29">new()</h3>
+<pre class="callseqs"><code>new(){...}       → a_switch</code>
+<code>new(sprite){...} → a_switch</code>
+<code>new(opts){...}   → a_switch</code>
+</pre>
+<p>Create a new switch. If no parameters are given, a switch is created at position (0|0). </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>sprite</dt><dd><p></p>
+<p>Use this Sprite instance as the switch. The sprite should have its image set to <span class="filename">ground/underground/pow.png</span>. </p>
+</dd><dt>opts</dt><dd><p></p>
+<p>An option hash with the following keys: </p>
+<dl><dt>sprite</dt><dd><p>Same as the <tt>sprite</tt> parameter above.</p>
+</dd><dt>x</dt><dd><p>Move the switch to this X position.</p>
+</dd><dt>y</dt><dd><p>Move the switch to this Y position.</p>
+</dd><dt>color</dt><dd><p></p>
+<p>Color of the switch. Defaults to <tt>:blue</tt>. Available colors correspond to those listed in the directory <span class="filename">ground/underground/switch</span>. </p>
+</dd><dt>save</dt><dd><p></p>
+<p>This option is <tt>false</tt> by default. If it is a true value, then this method takes care of storing the switch's state into savegames (by registering an appropriate <tt>save_load</tt> level event handler). If the switch was activated before saving, it will thus be in an active state when the savegame is loaded again. </p>
+<p>If this option is set specifically to the symbol <tt>:callback</tt>, then in addition to the restoral of the switch state itself, the callback associated with this switch will be run if on loading a savegame it is found that the switch was in an activated state. This is only useful for simple callbacks and allows to circumvent the need for a manually defined <tt>save_load</tt> handler. </p>
+<p>If this option is enabled, the switch must not be created inside a conditional clause. That is, it can only be used if this method is called on the script's toplevel. This restriction comes from the <tt>save_load</tt> event; see the documentation for the <tt>LevelClass</tt> class in the core API's documentation for further information. </p>
+</dd></dl>
+<p>If not sprite is passed, setting <tt>x</tt> and <tt>y</tt> is recommended, this will be used as the creation position for the new sprite. </p>
+</dd></dl>
+<p>If a block is given, use that block as the action to execute when the switch gets activated. </p>
+<h4 id="Return-value-">Return value </h4>
+<p>The newly created instance. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activated-3f">activated?</h3>
+<pre class="callseqs"><code>activated?() → bool</code>
+</pre>
+<p>Has the switch already been activated? </p>
+
+<h3 id="im-on_activate">on_activate</h3>
+<pre class="callseqs"><code>on_activate() { ... }</code>
+</pre>
+<p>Specify the action to execute when the switch is activated. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

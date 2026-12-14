@@ -1,0 +1,101 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Box</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Box</h1>
+<p>Parent <a href="movingsprite.html">MovingSprite</a> </p>
+<p><i>Box</i> is the superclass for all boxes accessible from the scripting interface. Boxes are the little blocks that contain coins, powerups, or just spin around if jump against them. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Activate</dt><dd><p></p>
+<p>The box was activated by Alex jumping against it or otherwise. </p>
+</dd></dl>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-activate">activate</h3>
+<pre class="callseqs"><code>activate()</code>
+</pre>
+<p>Activate the box, revealing what it’s inside and decrementing the usage count by one. </p>
+
+<h3 id="im-animation_type">animation_type</h3>
+<pre class="callseqs"><code>animation_type() → a_symbol</code>
+</pre>
+<p>Returns the box’ current animation type. See <a href="#im-animation_type-3d">#animation_type=</a> for a list of possible return values. </p>
+
+<h3 id="im-animation_type-3d">animation_type=</h3>
+<pre class="callseqs"><code>animation_type=( ani ) → ani</code>
+</pre>
+<p>Specify the box’ appeareance. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>ani</dt><dd><p></p>
+<p>The box’ new animation type. One of the following symbols: </p>
+<dl><dt>bonus</dt><dd><p>The "?" box. Usually used for powerups.</p>
+</dd><dt>default</dt><dd><p>The blank box. Usually used for coins.</p>
+</dd><dt>power</dt><dd><p>The "!" box. Usually used for 1-ups.</p>
+</dd><dt>spin</dt><dd><p>The spinbox. This box just spins if jumped against it.</p>
+</dd></dl>
+</dd></dl>
+
+<h3 id="im-invisible">invisible</h3>
+<pre class="callseqs"><code>invisible() → a_symbol</code>
+</pre>
+<p>Returns the box’ invisibility state. See <a href="#im-invisible-3d">#invisible=</a> for possible return values. </p>
+
+<h3 id="im-invisible-3d">invisible=</h3>
+<pre class="callseqs"><code>invisible=( invis ) → invis</code>
+</pre>
+<p>Specify the box’ invisibility type. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>invis</dt><dd><p></p>
+<p>The box’ new invisibility type. One of the following symbols: </p>
+<dl><dt>visible</dt><dd><p></p>
+<p>The box isn’t invisible. </p>
+</dd><dt>massive</dt><dd><p></p>
+<p>The box gets visible if jumped against it. It however acts as an invisible massive block even if not activated (i.e. you can stand on it)/dd </p>
+</dd><dt>ghost</dt><dd><p></p>
+<p>The box is only visible for Ghost Alex. Only Ghost Alex can stand on it. </p>
+</dd><dt>semi_massive</dt><dd><p></p>
+<p>The box is visible after jumping against it from its activation direction (usually from below). While not activated, Alex can’t stand on it. </p>
+</dd></dl>
+</dd></dl>
+
+<h3 id="im-max_uses">max_uses</h3>
+<pre class="callseqs"><code>max_uses() → an_integer</code>
+</pre>
+<p>Returns the maximum number of times this box can be used. </p>
+
+<h3 id="im-max_uses-3d">max_uses=</h3>
+<pre class="callseqs"><code>max_uses=( count ) → count</code>
+</pre>
+<p>Specify how many times this max be used at maximum before it stops to work. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>count</dt><dd><p></p>
+<p>The maximum number of times this box may be used. Specify a value of -1 to indicate it may be used infinitely. </p>
+</dd></dl>
+
+<h3 id="im-remaining_uses">remaining_uses</h3>
+<pre class="callseqs"><code>remaining_uses() → an_integer</code>
+</pre>
+<p>Returns the remaining number of times this box may be used. Returns -1 for boxes that may be used infinitely. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

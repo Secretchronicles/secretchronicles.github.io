@@ -1,0 +1,167 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class ParticleEmitter</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class ParticleEmitter</h1>
+<p>Parent: <a href="animation.html">Animation</a> </p>
+<p>The <i>ParticleEmitter</i> is one of the most complex classes in the API. If you’re not familiar with using regular particle emitters from the normal TSC editor, you probably want to go there first and experiment with them, because everything you need to adjust there needs to be adjusted for dynamically created particle emitters as well--with the difference that in the editor you have a nice UI assisting you, whereelse for the dynamically created particle emitters you have to <i>know</i> what to set and what not to set. Particle emitters can be quite hairy beasts, so I recommend you to often load your level and test what your particle emitter will look like, e.g. by registering for Alex’s <i>Jump</i> event. </p>
+<p>Particle emitters can be used in two ways: The usual way, which means periodically issueing a defined number of particles at a time. Such a particle emitter can be created by setting the <a href="#im-emitter_time_to_live-3d">the emitter’s lifetime</a> on that particle emitter. If you want more finergrained control about what is going on, you can ignore that setting and call the <a href="#im-emit">#emit</a> method directly. Each call to that method will cause the particle emitter to exactly once emit particles according to its configuration. </p>
+<p>A good number of setter methods accept a Range instead of a singular fixed parameter, which allows you to specify a range of valid values for a given option. For instance, the <a href="animation.html#im-time_to_live-3d">#time_to_live=</a> methods allows you to define the ilfespan of particles emitted at a time. Instead of setting this to a single, definite value (which you can do if you want to), you can configure it to a Range like 1..2, which means that the TTL will regularyly be 1.5, but at minimum 1.0 and at maximum 2.0, so that the particles emitted all are a little different. </p>
+<p>Note that, in contrast to all other objects in TSC, it is possible to set a particle emitter’s <a href="#im-z-3d">Z coordinate</a>, making it possible to appear in front of Alex or other sprites. </p>
+<p>Also note that <tt>ParticleEmitter</tt> is not a subclass of <a href="sprite.html">Sprite</a> (the particle emitter doesn’t show up on the screen itself, just its emitted particles) and the methods defined there don’t apply here therefore. </p>
+<h2 id="Example-">Example </h2>
+<p>The following example shows how to create a particle emitter from the scripting API. The object with UID 14 is assumed to be a box you can jump against. </p>
+<pre>UIDS[14].on_activate do
+  part = ParticleEmitter.new(100, -100, 100, 100)
+  part.quota = 4
+  part.image_filename = "animation/particles/snowflake_1.png"
+  part.emitter_time_to_live = -1
+  part.show
+end
+</pre>
+<p>When the player jumps against the box, the game will create a particle emitter at position (100|-100) with a size of 100x100 (all pixel values). The emitter will emit snowflakes as per the image file in <span class="filename">animation/particles/snowflake_1.png</span> below the <span class="filename">pixmaps/</span> directory, four flakes at a time. It will do so infinitely (-1). </p>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new( x, y [, width [, height ] ] ) → a_particle_emitter</code>
+</pre>
+<p>Creates a new particle emitter. It won’t emit particles by default, you first have to adjust the emitter with the various setter methods, and when you’ve done this you can either call <a href="#im-emit">#emit</a> which will gives you absolute control over each emitted particle, or use <a href="#im-emitter_time_to_live-3d">#emitter_time_to_live=</a> to make the emitter emit particles automatically. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-const_rotation_Z">const_rotation_Z</h3>
+<pre class="callseqs"><code>const_rotation_Z() → a_range</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-const_rotation_x">const_rotation_x</h3>
+<pre class="callseqs"><code>const_rotation_x() → a_range</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-const_rotation_x-3d">const_rotation_x=</h3>
+<pre class="callseqs"><code>const_rotation_x=( range )</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-const_rotation_y">const_rotation_y</h3>
+<pre class="callseqs"><code>const_rotation_y() → a_range</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-const_rotation_y-3d">const_rotation_y=</h3>
+<pre class="callseqs"><code>const_rotation_y=( range )</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-const_rotation_z-3d">const_rotation_z=</h3>
+<pre class="callseqs"><code>const_rotation_z=( range )</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-emit">emit</h3>
+<pre class="callseqs"><code>emit()</code>
+</pre>
+<p>Emit a single particle (or multiple ones if the <a href="#im-quota">#quota</a> is set accordingly). Usually you want to use <a href="#im-emitter_time_to_live-3d">#emitter_time_to_live=</a> to make the emitter act automatically, but this method allows to retain full control about the particle emitter. </p>
+
+<h3 id="im-emitter_time_to_live">emitter_time_to_live</h3>
+<pre class="callseqs"><code>emitter_time_to_live() → a_float</code>
+</pre>
+<p>The number of seconds the emitter will emit particles. This is independant from the TTL of the respective particles. </p>
+
+<h3 id="im-emitter_time_to_live-3d">emitter_time_to_live=</h3>
+<pre class="callseqs"><code>emitter_time_to_live=( value )</code>
+</pre>
+<p>Sets the emitter’s time to live (TTL). After the specified number of seconds has passed, the emitter will stop emitting particles. This value is independant from the TTL of the respective particles, which can be set with the <a href="animation.html#im-time_to_live-3d">Animation#time_to_live=</a> method. </p>
+
+<h3 id="im-gravity_x">gravity_x</h3>
+<pre class="callseqs"><code>gravity_x() → a_range</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-gravity_x-3d">gravity_x=</h3>
+<pre class="callseqs"><code>gravity_x=( range )</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-gravity_y">gravity_y</h3>
+<pre class="callseqs"><code>gravity_y() → a_range</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-gravity_y-3d">gravity_y=</h3>
+<pre class="callseqs"><code>gravity_y=( range )</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-image_filename">image_filename</h3>
+<pre class="callseqs"><code>image_filename() → a_string</code>
+</pre>
+<p>The filename of the image of the particles emitted by this emitter, relative to the <span class="filename">pixmaps/</span> directory. </p>
+
+<h3 id="im-image_filename-3d">image_filename=</h3>
+<pre class="callseqs"><code>image_filename=( path )</code>
+</pre>
+<p>Sets the filename of the image to use for particles generated by the particle emitter, relative to the <span class="filename">pixmaps/</span> directory. </p>
+
+<h3 id="im-inspect">inspect</h3>
+<pre class="callseqs"><code>inspect() → a_string</code>
+</pre>
+<p>Human-readable description. </p>
+
+<h3 id="im-quota">quota</h3>
+<pre class="callseqs"><code>quota() → an_integer</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-quota-3d">quota=</h3>
+<pre class="callseqs"><code>quota=( value )</code>
+</pre>
+<p>Sets the number of particles emitted at one time. </p>
+
+<h3 id="im-scale">scale</h3>
+<pre class="callseqs"><code>scale() → a_range</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-scale-3d">scale=</h3>
+<pre class="callseqs"><code>scale=( range )</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-speed">speed</h3>
+<pre class="callseqs"><code>speed() → a_range</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-speed-3d">speed=</h3>
+<pre class="callseqs"><code>speed=( range )</code>
+</pre>
+<p>TODO: Docs. </p>
+
+<h3 id="im-z-3d">z=</h3>
+<pre class="callseqs"><code>z=( val )</code>
+</pre>
+<p>TODO: Docs. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

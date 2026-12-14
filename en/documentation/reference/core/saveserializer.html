@@ -1,0 +1,51 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class SaveSerializer</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class SaveSerializer</h1>
+<p>This is an internal class. Instances of it are created from the C++ code. It's the class for the storage object passed to <a href="levelclass.html">LevelClass</a>' <tt>save_load</tt> event handler. </p>
+<p>This class includes mruby's <tt>Enumerable</tt> module. Note however that no particular order of the elements is guaranteed. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im--5b-5d">[]</h3>
+<pre class="callseqs"><code>serializer[str] → an_object</code>
+</pre>
+<p>Retrieves the object stored under <tt>str</tt> from the savegame. If there is no object under that key, returns nil. </p>
+
+<h3 id="im--5b-5d-3d">[]=</h3>
+<pre class="callseqs"><code>serializer[str] = value → value</code>
+</pre>
+<p>Stores the object <tt>value</tt> in the savegame data under the given <tt>str</tt>. <tt>str</tt> has to be a string. </p>
+
+<h3 id="im-each">each</h3>
+<pre class="callseqs"><code>each() { |ary| ... }</code>
+</pre>
+<p>Iterates all values stored in the serializer. The block receives a two-argument array of form [key, value]. </p>
+
+<h3 id="im-inspect">inspect</h3>
+<pre class="callseqs"><code>inspect() → a_string</code>
+</pre>
+<p>Returns a human-readable description of this object. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

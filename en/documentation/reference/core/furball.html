@@ -1,0 +1,109 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Furball</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Furball</h1>
+<p>Parent: <a href="enemy.html">Enemy</a> </p>
+<p>Being the most dangerous enemy of the game, the <i>furball</i> is practically everywhere. Although it seems it isn’t dangerous, this is not necessarily true... </p>
+<p>Note that the furball boss is not represented by a separate class. To instanciate one, you’d use this class like so: </p>
+<pre>f = Furball.new
+f.color = :black # This makes it a boss
+f.x = 530
+f.y = -120
+f.show
+</pre>
+<p>The <a href="#im-boss-3f">#boss?</a> method can be used to check whether any given furball is a furball boss. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Downgrade</dt><dd><p></p>
+<p>This event is triggered each time the furball gets hit. It receives two arguments: the number of hits the furball already took and the maximum number it takes before dying. This event is only issued for the furball boss. </p>
+</dd></dl>
+
+<h2 id="classmod-methods">Class Methods</h2>
+<h3 id="cm-new">new</h3>
+<pre class="callseqs"><code>new() → a_furball</code>
+</pre>
+<p>Create a brown Furball. <tt>LandFurball.new</tt>, <tt>IceFurball.new</tt>, and <tt>FurballBoss.new</tt> create the corresponding variants. </p>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-boss-3f">boss?</h3>
+<pre class="callseqs"><code>boss?() → true or false</code>
+</pre>
+<p>Hurries to check whether this really is the big, black boss furball, and if so, quickly returns true (and then disappears). Otherwise returns false. </p>
+
+<h3 id="im-color">color</h3>
+<pre class="callseqs"><code>color() → a_symbol</code>
+</pre>
+<p>Returns the furball’s current color as <tt>:brown</tt>, <tt>:blue</tt>, or <tt>:black</tt>. </p>
+
+<h3 id="im-color-3d">color=</h3>
+<pre class="callseqs"><code>color=( color ) → color</code>
+</pre>
+<p>Deprecated. Choose <tt>Furball.new</tt> or <tt>IceFurball.new</tt> at construction. Existing scripts may still switch an ordinary Furball between brown and blue. Use <tt>FurballBoss.new</tt> to create a boss. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>color</dt><dd><p></p>
+<p>The ordinary furball’s new color, <tt>:brown</tt> or <tt>:blue</tt>. </p>
+</dd></dl>
+
+<h3 id="im-level_ends_if_killed-3d">level_ends_if_killed=</h3>
+<pre class="callseqs"><code>level_ends_if_killed=( val ) → val</code>
+</pre>
+<p>Set to <tt>true</tt> if you want the level to automatically end when this furball boss dies. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>val</dt><dd><p>Wheter or not to end the level.</p>
+</dd></dl>
+<h4 id="Raises-">Raises </h4>
+<dl><dt>TypeError</dt><dd><p>This is not the big, black furball boss.</p>
+</dd></dl>
+
+<h3 id="im-level_ends_if_killed-3f">level_ends_if_killed?</h3>
+<pre class="callseqs"><code>level_ends_if_killed? → true or false</code>
+</pre>
+<p>Whether or not to finish the level if this furball boss gets killed. </p>
+
+<h3 id="im-max_downgrade_count">max_downgrade_count</h3>
+<pre class="callseqs"><code>max_downgrade_count() → an_integer</code>
+</pre>
+<p>Retrieves the maximum number of downgrades this furball needs to have before it dies. Only useful for the boss furball. </p>
+
+<h3 id="im-max_downgrade_count-3d">max_downgrade_count=</h3>
+<pre class="callseqs"><code>max_downgrade_count=( val ) → val</code>
+</pre>
+<p>Sets the number of downgrades this boss furball needs to have before it dies. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>val</dt><dd><p></p>
+<p>Maximum number of downgrades before it dies. Cannot be negative. </p>
+</dd></dl>
+<h4 id="Raises-">Raises </h4>
+<dl><dt>TypeError</dt><dd><p>This is not the big, black boss furball.</p>
+</dd></dl>
+
+<h3 id="im-stomp_hits_left">stomp_hits_left</h3>
+<pre class="callseqs"></pre>
+<p>Return the number of stomps remaining for a regular Furball. </p>
+
+<h3 id="im-stomp_hits_left-3d">stomp_hits_left=</h3>
+<pre class="callseqs"></pre>
+<p>Set the number of stomps needed to defeat a regular Furball (1–100). Instant defeats still work normally. Set a boss's durability with <a href="#im-max_downgrade_count-3d">#max_downgrade_count=</a>. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>

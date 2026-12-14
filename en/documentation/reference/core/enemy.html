@@ -1,0 +1,119 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Class Enemy</title>
+    <link rel="stylesheet" href="../style.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <p style="float: left">↑ <a href="index.html">Top</a></p>
+      <p style="float: right">Secret Chronicles of the Scripting API documentation</p>
+      <div style="clear: both"></div>
+    </header>
+    <main>
+      <h1>Class Enemy</h1>
+<p>Parent: <a href="movingsprite.html">MovingSprite</a> </p>
+<p><i>Enemies</i> are the little guys that hang around all over the world of TSC and try to hinder you in many different ways. This is the base class for all enemies and defines the methods that are available for every enemy, regardless of its type. </p>
+<p>Currently, this class is not instanciatable. </p>
+<h2 id="Events-">Events </h2>
+<dl><dt>Die</dt><dd><p></p>
+<p>This event gets triggered when the enemy dies. The event handler doesn’t get passed any argument. </p>
+</dd></dl>
+
+<h2 id="instance-methods">Instance Methods</h2>
+<h3 id="im-fire_resistant-3d">fire_resistant=</h3>
+<pre class="callseqs"><code>fire_resistant=( val )</code>
+</pre>
+<p>Enables/Disables fire resistance for this enemy. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>val</dt><dd><p></p>
+<p><tt>true</tt> to enable the fire resistance, <tt>false</tt> to disable it. </p>
+</dd></dl>
+
+<h3 id="im-fire_resistant-3f">fire_resistant?</h3>
+<pre class="callseqs"><code>fire_resistant?</code>
+</pre>
+<p>Checks whether this enemy is resistant to fire. </p>
+
+<h3 id="im-kill-21">kill!</h3>
+<pre class="callseqs"><code>kill!()</code>
+</pre>
+<p>Immediately kills this enemy. No points are given to the player (i.e. it is as if the enemy fell into an abyss or something like that). </p>
+<p>Causes a subsequent <i>Die</i> event. </p>
+<p>See also: <a href="#im-kill_with_points-21">#kill_with_points!</a>. </p>
+
+<h3 id="im-kill_points">kill_points</h3>
+<pre class="callseqs"><code>kill_points() → an_integer</code>
+</pre>
+<p>Returns the number of points the player gains after killing this enemy. </p>
+
+<h3 id="im-kill_points-3d">kill_points=</h3>
+<pre class="callseqs"><code>kill_points=( points )</code>
+</pre>
+<p>Sets the number of points the player gains after killing this enemy. Note kill points are not applied if the enemy dies due to something else than player interaction, e.g. by falling into an abyss. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>points</dt><dd><p>Number of points to add.</p>
+</dd></dl>
+
+<h3 id="im-kill_sound">kill_sound</h3>
+<pre class="callseqs"><code>kill_sound() → a_string</code>
+</pre>
+<p>Returns the filename of the sound to play when the enemy gets killed, relative to the <span class="filename">sounds/</span> directory. </p>
+
+<h3 id="im-kill_sound-3d">kill_sound=</h3>
+<pre class="callseqs"><code>kill_sound=( path )</code>
+</pre>
+<p>Sets the sound to play when the enemy gets killed. </p>
+<h4 id="Parameters-">Parameters </h4>
+<dl><dt>path</dt><dd><p></p>
+<p>The path of the sound file to play. Relative to the <span class="filename">sounds/</span> directory. </p>
+</dd></dl>
+
+<h3 id="im-kill_with_points-21">kill_with_points!</h3>
+<pre class="callseqs"><code>kill_with_points!()</code>
+</pre>
+<p>Immediately kills this enemy. Points are given to the player. Also plays the dying sound for this enemy. </p>
+<p>Causes a subsequent <i>Die</i> event. </p>
+<p>See also: <a href="#im-kill-21">#kill!</a> </p>
+
+<h3 id="im-scale">scale</h3>
+<pre class="callseqs"></pre>
+<p>Return the custom starting scale, with 1.0 representing the normal size. </p>
+
+<h3 id="im-scale-3d">scale=</h3>
+<pre class="callseqs"></pre>
+<p>Resize a living enemy and its collision bounds. Valid scales range from 0.25 to 4.0. The scale is preserved in saved games. </p>
+
+<h3 id="im-set_ghost_flight">set_ghost_flight</h3>
+<pre class="callseqs"><code>set_ghost_flight(speed, pursue, [wave_amplitude, wave_period])</code>
+</pre>
+<p>Fly horizontally in the current direction or pursue Alex at the given speed. An optional vertical wave uses the specified amplitude in pixels and period in seconds. Zero speed and amplitude restore normal movement. A named ghost path takes precedence when present. </p>
+
+<h3 id="im-set_ghost_motion">set_ghost_motion</h3>
+<pre class="callseqs"><code>set_ghost_motion(ignore_gravity, pause_animation, [through_terrain])</code>
+</pre>
+<p>Independently disable falling acceleration and pause automatic image animation. The optional third flag lets the enemy cross solid and one-way terrain tiles. Player and object contacts still apply. </p>
+
+<h3 id="im-set_ghost_path">set_ghost_path</h3>
+<pre class="callseqs"><code>set_ghost_path(identifier, [speed])</code>
+</pre>
+<p>Fly along the named level path at the given speed. Pass an empty identifier to return to the enemy's usual movement. </p>
+
+<h3 id="im-set_ghost_style">set_ghost_style</h3>
+<pre class="callseqs"><code>set_ghost_style(tint, [opacity, flicker])</code>
+</pre>
+<p>Choose :white, :blue or :original for the tint. Opacity ranges from zero to one and defaults to 0.65. Flicker defaults to true. Use set_ghost_style(:original, 1.0, false) to restore the normal look. This changes appearance only. Use gravity_scale to adjust gravity. </p>
+
+
+    </main>
+    <footer>
+      <p style="float: right">
+        Version 2.2.0beta3 (commit <a href="https://github.com/Secretchronicles/TSC/commit/5f1b0edbd93ad2a89db8904c2f0042b04a519075">5f1b0edb</a>)
+      </p>
+      <p style="float: left"><img src="../graphics/cookie.png" style="width: 32px" alt="TSC moon" title="A clear night, isn’t it?"/></p>
+      <div style="clear: both"></div>
+    </footer>
+  </body>
+</html>
