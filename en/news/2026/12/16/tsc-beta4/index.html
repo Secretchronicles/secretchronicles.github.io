@@ -1,0 +1,98 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>What’s new in TSC v2.2.0-beta4 | Secretchronicles Blog</title>
+    <link rel="stylesheet" href="/stylesheets/default.css" />
+    <link rel="alternate" type="application/atom+xml" title="Feed" href="/en/feed.atom" />
+    <meta name="generator" content="nanoc 3.8.0" />
+    <link rel="alternate" hreflang="en" href="/en/news/2026/12/16/tsc-beta4/" />
+    <link rel="alternate" hreflang="es" href="/es/news/2026/12/16/tsc-beta4/" />
+    <link rel="alternate" hreflang="fi" href="/fi/news/2026/12/16/tsc-beta4/" />
+  </head>
+  <body>
+  <div id="fullpage">
+   <div id="page">
+
+    <div id="header">
+  <a href="/en/"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr. M." /></a>
+</div>
+<ul id="navbar">
+  <li><a href="/en/">Home</a></li>
+  <li><a href="/en/screenshots/">Screenshots</a></li>
+  <li><a href="/en/news/">News</a></li>
+  <li><a href="/en/download/">Download</a></li>
+  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+  <li><a href="/en/community/">Community/Contributing</a></li>
+  <li><a href="/en/documentation/">Docs</a></li>
+  <li><a href="/en/support/">Commercial Support</a></li>
+  <li><button type="button" class="language-menu">Language</button>
+    <ul>
+      <li><a href="/en/news/2026/12/16/tsc-beta4/" lang="en" hreflang="en" aria-current="page">English</a></li>
+      <li><a href="/es/news/2026/12/16/tsc-beta4/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/fi/news/2026/12/16/tsc-beta4/" lang="fi" hreflang="fi">Suomi</a></li>
+    </ul>
+  </li>
+</ul>
+
+    <div id="main">
+      <h1>What’s new in TSC v2.2.0-beta4</h1>
+
+      <p class="summary"><i>Written by <b>xet7</b> · <time datetime="2026-12-16">2026-12-16</time></i></p>
+
+<p>In The Secret Chronicles of Dr. M. 2.2.0 Beta 4, two players can explore a level on the same computer. You can also see friends playing the same level over the network and chat with them. Here’s what changed since Beta 3.</p>
+
+<h2 id="changelog">Changelog</h2>
+
+<ul>
+  <li><strong>Local co-op.</strong> In the level editor, place a second player’s starting point to enable split-screen play. Player one uses the keyboard on the left and player two uses a gamepad on the right. You share points, jewels, lives and progress. Saves remember both players.</li>
+  <li><strong>Keys and items.</strong> Each player has a reserve item and a key counter on screen. To pass a key, stand next to your partner, hold Down and press Action.</li>
+  <li><strong>Network play.</strong> Connect over IPv4 or IPv6 with TLS 1.3 encryption. Compare fingerprints and approve each other to see the player list and chat with F8. Remote avatars show where friends are in the same version of a level, even during local co-op. Each computer handles its own objects, physics, inventory and progress.</li>
+  <li><strong>Scoring.</strong> Hits, shell kicks, fireballs and box attacks now use the right player’s combo multiplier. Delayed jewel rewards and extra-life notifications go to the player who earned them.</li>
+  <li><strong>Enemies and platforms.</strong> Bats and Flying Books take the solid part of slopes into account when spotting players or diving. Players can land exactly on the top edge of a one-way platform. New replays test enemy sight, dives, collisions and power-downs.</li>
+  <li><strong>Save files.</strong> Run <code>tsc --check-savegame FILE...</code> to check saves without starting the game. TSC detects unsupported formats, damaged level snapshots and inconsistent player or world data. It handles native paths and uppercase file extensions and restores Alex’s exact position.</li>
+  <li><strong>Menus and languages.</strong> Translucent menus have translated headings, and the Back button stays visible in Settings. German, Finnish and Spanish translations now cover campaigns, worlds, level messages and editor controls.</li>
+  <li><strong>Levels and scripts.</strong> Sauer 2-15 uses <code>IceFurball</code> instead of changing colors in Ruby. The Furball Boss has its own behavior. The updated scripting reference now has a website exporter. Level conversion handles ignored properties correctly and reports write errors.</li>
+  <li><strong>Game engine.</strong> The title screen and world map now work independently of the active level. TSC releases camera and editor resources when play ends and creates the cache folder before opening the log.</li>
+  <li><strong>Builds and packages.</strong> Win32 installers use the official MSYS2 archive. Windows builds include fixes for networking, speech and dependency detection. Other changes improve libxml++ detection, macOS disk images, Homebrew setup and Linux packaging. Debian and Ubuntu builds share one data package.</li>
+  <li><strong>Releases.</strong> The build.sh and build.bat menus let maintainers start, check and cancel builds. Each finished package goes online with its checksums. Localized download pages link to build status and checksums and keep earlier versions available.</li>
+</ul>
+
+<p><a href="https://github.com/Secretchronicles/TSC/blob/devel/CHANGELOG">Read the full TSC changelog.</a></p>
+
+<h2 id="download">Download</h2>
+
+<p>GitHub Actions is building the packages.</p>
+
+<p><a href="/en/download/#beta-version">Download packages and checksums</a>. <a href="https://github.com/Secretchronicles/TSC/releases">Releases on GitHub</a>. <a href="https://github.com/Secretchronicles/TSC/actions/workflows/release-all.yml">Build status</a>. Packages and their checksum files will appear on the release page as they are published.</p>
+
+<p>Lauri (xet7)<br />
+On behalf of the TSC team</p>
+
+    </div>
+
+   </div>
+
+    <div id="footer">
+
+  <p id="utc-time"></p>
+
+  <script>
+  (function() {
+    'use strict';
+    function updateUTCTime() {
+      document.getElementById("utc-time").innerHTML = 'UTC Time Now: ' + (new Date()).toUTCString();
+    }
+    window.setInterval(updateUTCTime, 1000);
+    updateUTCTime();
+  })();
+  </script>
+
+  <p>Copyright © The Secret Chronicles Team</p>
+  <p id="sponsor">Hosting thanks to our collegues from <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+</div>
+
+
+  </div>
+  </body>
+</html>

@@ -3,10 +3,48 @@
   <link rel="self" type="application/atom+xml" href="https://secretchronicles.org/fi/feed.atom"/>
   <link rel="alternate" type="text/html" href="https://secretchronicles.org/fi/"/>
   <title>Secretchroniclesin uutiset</title>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <id>secretchronicles.org;fifeed</id>
 
   
+  <entry>
+    <link href="https://secretchronicles.org/fi/news/2026/12/16/tsc-beta4/"/>
+    <title>Mitä uutta on TSC:n versiossa 2.2.0-beta4?</title>
+    <id>https://secretchronicles.org/fi/news/2026/12/16/tsc-beta4/</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <author><name>xet7</name></author>
+    <summary>Neljäs beta tuo jaetun ruudun kaksinpelin, salatun verkkopelin ja pelinsisäisen keskustelun. Myös pisteytystä, tallennusten tarkistusta ja käännöksiä on parannettu.</summary>
+    <content type="html">&lt;p&gt;The Secret Chronicles of Dr. M. 2.2.0:n neljännessä betassa kaksi pelaajaa voi tutkia kenttää samalla tietokoneella. Verkon kautta näet myös samassa kentässä pelaavat kaverisi ja voit jutella heidän kanssaan. Tässä ovat muutokset kolmannen betan jälkeen.&lt;/p&gt;
+
+&lt;h2 id=&quot;changelog&quot;&gt;Muutosloki&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Kaksinpeli jaetulla ruudulla.&lt;/strong&gt; Lisää kenttäeditorissa toiselle pelaajalle aloituspaikka. Ensimmäinen pelaaja pelaa vasemmalla näppäimistöllä ja toinen oikealla peliohjaimella. Pisteet, jalokivet, elämät ja eteneminen ovat yhteisiä. Peli tallentaa molempien pelaajien tilanteen.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Avaimet ja esineet.&lt;/strong&gt; Kummallakin pelaajalla on oma varaesine ja näytöllä oma avainlaskuri. Voit antaa avaimen kaverille asettumalla hänen viereensä, pitämällä alas-painiketta pohjassa ja painamalla toimintopainiketta.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Verkkopeli.&lt;/strong&gt; IPv4- ja IPv6-yhteydet on salattu TLS 1.3:lla. Verratkaa varmenteiden sormenjälkiä ja hyväksykää toisenne. Näette pelaajaluettelon ja voitte avata keskustelun F8-näppäimellä. Samassa kenttäversiossa näet muiden pelaajien hahmot myös jaetulla ruudulla. Kukin tietokone käsittelee kentän kohteet, fysiikan, tavarat ja etenemisen itsenäisesti.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Pisteet.&lt;/strong&gt; Osumiin, potkaistuihin kilpiin, tulipalloihin ja laatikoiden kautta tehtyihin hyökkäyksiin käytetään nyt oikean pelaajan pistekerrointa. Myös viiveellä saadut jalokivet ja ilmoitukset lisäelämistä menevät oikealle pelaajalle.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Viholliset ja tasot.&lt;/strong&gt; Lepakot ja lentävät kirjat ottavat rinteen kiinteän osan huomioon havaitessaan pelaajan tai syöksyessään. Yksisuuntaiselle tasolle voi laskeutua täsmälleen sen yläreunalle. Uusilla toistoilla testataan näkyvyyttä, syöksyjä, törmäyksiä ja voimien menettämistä.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Tallennukset.&lt;/strong&gt; Komento &lt;code&gt;tsc --check-savegame FILE...&lt;/code&gt; tarkistaa tallennukset käynnistämättä peliä. TSC tunnistaa tiedostomuodot, joita se ei tue, vaurioituneet kenttätallenteet sekä ristiriidat pelaajan ja maailman tiedoissa. Se käsittelee käyttöjärjestelmän omat tiedostopolut ja isoin kirjaimin kirjoitetut tiedostopäätteet sekä palauttaa Alexin tarkan sijainnin.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Valikot ja kielet.&lt;/strong&gt; Läpikuultavissa valikoissa on käännetyt otsikot. Takaisin-painike pysyy näkyvissä asetuksissa. Kampanjat, maailmojen nimet, kenttien viestit ja editorin toiminnot on käännetty suomeksi, espanjaksi ja saksaksi.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Kentät ja skriptit.&lt;/strong&gt; Sauer 2-15 käyttää nyt &lt;code&gt;IceFurball&lt;/code&gt;-hahmoa sen sijaan, että väri vaihdettaisiin Rubylla. Furball-pomolla on oma toimintalogiikkansa. Päivitetyn skriptioppaan voi viedä verkkosivustolle. Kenttämuunnin ohittaa tarpeettomat ominaisuudet oikein ja ilmoittaa kirjoitusvirheistä.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Pelimoottori.&lt;/strong&gt; Aloitusruutu ja maailmankartta toimivat kentästä riippumatta. Peli vapauttaa kameran ja editorin resurssit pelikerran päättyessä ja luo välimuistikansion ennen lokitiedoston avaamista.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Koonti ja paketointi.&lt;/strong&gt; Win32-asennuspaketit käyttävät virallista MSYS2-arkistoa. Windowsissa korjattiin verkkopelin, puhesynteesin ja riippuvuuksien tunnistuksen koontiongelmia. Myös libxml++-kirjaston tunnistusta, macOS-levykuvia, Homebrew-asennusta ja Linux-paketointia parannettiin. Debian ja Ubuntu käyttävät yhteistä datapakettia.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Julkaisut.&lt;/strong&gt; Ylläpitäjät voivat käynnistää, seurata ja perua koonteja build.sh- ja build.bat-valikoista. Kukin paketti julkaistaan tarkistussummineen heti sen valmistuttua. Erikielisillä lataussivuilla on linkit koontien tilatietoihin ja tarkistussummiin. Myös aiemmat versiot säilyvät saatavilla.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/Secretchronicles/TSC/blob/devel/CHANGELOG&quot;&gt;Lue TSC:n koko muutosloki.&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;download&quot;&gt;Lataa&lt;/h2&gt;
+
+&lt;p&gt;GitHub Actions rakentaa parhaillaan asennuspaketteja.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;/fi/download/#beta-version&quot;&gt;Lataa paketit ja tarkistussummat&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/releases&quot;&gt;Julkaisut GitHubissa&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/actions/workflows/release-all.yml&quot;&gt;Koontien tila&lt;/a&gt;. Paketit ja niiden tarkistussummat ilmestyvät julkaisusivulle sitä mukaa kuin paketit valmistuvat.&lt;/p&gt;
+
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+TSC-tiimin puolesta&lt;/p&gt;
+</content>
+  </entry>
+
   <entry>
     <link href="https://secretchronicles.org/fi/news/2026/12/10/tsc-beta3-available/"/>
     <title>TSC v2.2.0-beta3 on saatavilla</title>

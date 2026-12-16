@@ -1,0 +1,98 @@
+<!DOCTYPE HTML>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mitä uutta on TSC:n versiossa 2.2.0-beta4? | Secretchronicles Blog</title>
+    <link rel="stylesheet" href="/stylesheets/default.css" />
+    <link rel="alternate" type="application/atom+xml" title="Uutissyöte" href="/fi/feed.atom" />
+    <meta name="generator" content="nanoc 3.8.0" />
+    <link rel="alternate" hreflang="en" href="/en/news/2026/12/16/tsc-beta4/" />
+    <link rel="alternate" hreflang="es" href="/es/news/2026/12/16/tsc-beta4/" />
+    <link rel="alternate" hreflang="fi" href="/fi/news/2026/12/16/tsc-beta4/" />
+  </head>
+  <body>
+  <div id="fullpage">
+   <div id="page">
+
+    <div id="header">
+  <a href="/fi/"><img class="logo" src="/assets/logo.png" alt="The Secret Chronicles of Dr. M." /></a>
+</div>
+<ul id="navbar">
+  <li><a href="/fi/">Etusivu</a></li>
+  <li><a href="/fi/screenshots/">Kuvat</a></li>
+  <li><a href="/fi/news/">Uutiset</a></li>
+  <li><a href="/fi/download/">Lataa</a></li>
+  <li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+  <li><a href="/fi/community/">Yhteisö ja osallistuminen</a></li>
+  <li><a href="/fi/documentation/">Dokumentaatio</a></li>
+  <li><a href="/fi/support/">Kaupallinen tuki</a></li>
+  <li><button type="button" class="language-menu">Kieli</button>
+    <ul>
+      <li><a href="/en/news/2026/12/16/tsc-beta4/" lang="en" hreflang="en">English</a></li>
+      <li><a href="/es/news/2026/12/16/tsc-beta4/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/fi/news/2026/12/16/tsc-beta4/" lang="fi" hreflang="fi" aria-current="page">Suomi</a></li>
+    </ul>
+  </li>
+</ul>
+
+    <div id="main">
+      <h1>Mitä uutta on TSC:n versiossa 2.2.0-beta4?</h1>
+
+      <p class="summary"><i>Kirjoittanut <b>xet7</b> · <time datetime="2026-12-16">2026-12-16</time></i></p>
+
+<p>The Secret Chronicles of Dr. M. 2.2.0:n neljännessä betassa kaksi pelaajaa voi tutkia kenttää samalla tietokoneella. Verkon kautta näet myös samassa kentässä pelaavat kaverisi ja voit jutella heidän kanssaan. Tässä ovat muutokset kolmannen betan jälkeen.</p>
+
+<h2 id="changelog">Muutosloki</h2>
+
+<ul>
+  <li><strong>Kaksinpeli jaetulla ruudulla.</strong> Lisää kenttäeditorissa toiselle pelaajalle aloituspaikka. Ensimmäinen pelaaja pelaa vasemmalla näppäimistöllä ja toinen oikealla peliohjaimella. Pisteet, jalokivet, elämät ja eteneminen ovat yhteisiä. Peli tallentaa molempien pelaajien tilanteen.</li>
+  <li><strong>Avaimet ja esineet.</strong> Kummallakin pelaajalla on oma varaesine ja näytöllä oma avainlaskuri. Voit antaa avaimen kaverille asettumalla hänen viereensä, pitämällä alas-painiketta pohjassa ja painamalla toimintopainiketta.</li>
+  <li><strong>Verkkopeli.</strong> IPv4- ja IPv6-yhteydet on salattu TLS 1.3:lla. Verratkaa varmenteiden sormenjälkiä ja hyväksykää toisenne. Näette pelaajaluettelon ja voitte avata keskustelun F8-näppäimellä. Samassa kenttäversiossa näet muiden pelaajien hahmot myös jaetulla ruudulla. Kukin tietokone käsittelee kentän kohteet, fysiikan, tavarat ja etenemisen itsenäisesti.</li>
+  <li><strong>Pisteet.</strong> Osumiin, potkaistuihin kilpiin, tulipalloihin ja laatikoiden kautta tehtyihin hyökkäyksiin käytetään nyt oikean pelaajan pistekerrointa. Myös viiveellä saadut jalokivet ja ilmoitukset lisäelämistä menevät oikealle pelaajalle.</li>
+  <li><strong>Viholliset ja tasot.</strong> Lepakot ja lentävät kirjat ottavat rinteen kiinteän osan huomioon havaitessaan pelaajan tai syöksyessään. Yksisuuntaiselle tasolle voi laskeutua täsmälleen sen yläreunalle. Uusilla toistoilla testataan näkyvyyttä, syöksyjä, törmäyksiä ja voimien menettämistä.</li>
+  <li><strong>Tallennukset.</strong> Komento <code>tsc --check-savegame FILE...</code> tarkistaa tallennukset käynnistämättä peliä. TSC tunnistaa tiedostomuodot, joita se ei tue, vaurioituneet kenttätallenteet sekä ristiriidat pelaajan ja maailman tiedoissa. Se käsittelee käyttöjärjestelmän omat tiedostopolut ja isoin kirjaimin kirjoitetut tiedostopäätteet sekä palauttaa Alexin tarkan sijainnin.</li>
+  <li><strong>Valikot ja kielet.</strong> Läpikuultavissa valikoissa on käännetyt otsikot. Takaisin-painike pysyy näkyvissä asetuksissa. Kampanjat, maailmojen nimet, kenttien viestit ja editorin toiminnot on käännetty suomeksi, espanjaksi ja saksaksi.</li>
+  <li><strong>Kentät ja skriptit.</strong> Sauer 2-15 käyttää nyt <code>IceFurball</code>-hahmoa sen sijaan, että väri vaihdettaisiin Rubylla. Furball-pomolla on oma toimintalogiikkansa. Päivitetyn skriptioppaan voi viedä verkkosivustolle. Kenttämuunnin ohittaa tarpeettomat ominaisuudet oikein ja ilmoittaa kirjoitusvirheistä.</li>
+  <li><strong>Pelimoottori.</strong> Aloitusruutu ja maailmankartta toimivat kentästä riippumatta. Peli vapauttaa kameran ja editorin resurssit pelikerran päättyessä ja luo välimuistikansion ennen lokitiedoston avaamista.</li>
+  <li><strong>Koonti ja paketointi.</strong> Win32-asennuspaketit käyttävät virallista MSYS2-arkistoa. Windowsissa korjattiin verkkopelin, puhesynteesin ja riippuvuuksien tunnistuksen koontiongelmia. Myös libxml++-kirjaston tunnistusta, macOS-levykuvia, Homebrew-asennusta ja Linux-paketointia parannettiin. Debian ja Ubuntu käyttävät yhteistä datapakettia.</li>
+  <li><strong>Julkaisut.</strong> Ylläpitäjät voivat käynnistää, seurata ja perua koonteja build.sh- ja build.bat-valikoista. Kukin paketti julkaistaan tarkistussummineen heti sen valmistuttua. Erikielisillä lataussivuilla on linkit koontien tilatietoihin ja tarkistussummiin. Myös aiemmat versiot säilyvät saatavilla.</li>
+</ul>
+
+<p><a href="https://github.com/Secretchronicles/TSC/blob/devel/CHANGELOG">Lue TSC:n koko muutosloki.</a></p>
+
+<h2 id="download">Lataa</h2>
+
+<p>GitHub Actions rakentaa parhaillaan asennuspaketteja.</p>
+
+<p><a href="/fi/download/#beta-version">Lataa paketit ja tarkistussummat</a>. <a href="https://github.com/Secretchronicles/TSC/releases">Julkaisut GitHubissa</a>. <a href="https://github.com/Secretchronicles/TSC/actions/workflows/release-all.yml">Koontien tila</a>. Paketit ja niiden tarkistussummat ilmestyvät julkaisusivulle sitä mukaa kuin paketit valmistuvat.</p>
+
+<p>Lauri (xet7)<br />
+TSC-tiimin puolesta</p>
+
+    </div>
+
+   </div>
+
+    <div id="footer">
+
+  <p id="utc-time"></p>
+
+  <script>
+  (function() {
+    'use strict';
+    function updateUTCTime() {
+      document.getElementById("utc-time").innerHTML = 'UTC-aika: ' + (new Date()).toLocaleString('fi', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
+    }
+    window.setInterval(updateUTCTime, 1000);
+    updateUTCTime();
+  })();
+  </script>
+
+  <p>Tekijänoikeus © The Secret Chronicles -tiimi</p>
+  <p id="sponsor">Palvelintilasta kiitos <a href="https://wekan.github.io/"><img src="/assets/wekan-logo.svg" alt="Wekan" style="height: 24px"/></a></p>
+</div>
+
+
+  </div>
+  </body>
+</html>

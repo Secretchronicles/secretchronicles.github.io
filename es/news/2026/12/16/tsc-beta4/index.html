@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Novedades de TSC v2.2.0-beta4 | Secretchronicles Blog</title>
+<link href="/stylesheets/default.css" rel="stylesheet"/>
+<link href="/es/feed.atom" rel="alternate" title="Canal Atom" type="application/atom+xml"/>
+<meta content="nanoc 3.8.0" name="generator"/>
+<link href="/en/news/2026/12/16/tsc-beta4/" hreflang="en" rel="alternate"/>
+<link href="/es/news/2026/12/16/tsc-beta4/" hreflang="es" rel="alternate"/>
+<link href="/fi/news/2026/12/16/tsc-beta4/" hreflang="fi" rel="alternate"/>
+</head>
+<body>
+<div id="fullpage">
+<div id="page">
+<div id="header">
+<a href="/es/"><img alt="The Secret Chronicles of Dr. M." class="logo" src="/assets/logo.png"/></a>
+</div>
+<ul id="navbar">
+<li><a href="/es/">Inicio</a></li>
+<li><a href="/es/screenshots/">Capturas de pantalla</a></li>
+<li><a href="/es/news/">Noticias</a></li>
+<li><a href="/es/download/">Descargas</a></li>
+<li><a href="https://github.com/Secretchronicles/TSC">GitHub</a></li>
+<li><a href="/es/community/">Comunidad y contribuciones</a></li>
+<li><a href="/es/documentation/">Documentación</a></li>
+<li><a href="/es/support/">Soporte comercial</a></li>
+<li><button class="language-menu" type="button">Idioma</button>
+<ul>
+<li><a href="/en/news/2026/12/16/tsc-beta4/" lang="en" hreflang="en">English</a></li>
+<li><a href="/es/news/2026/12/16/tsc-beta4/" lang="es" hreflang="es" aria-current="page">Español</a></li>
+<li><a href="/fi/news/2026/12/16/tsc-beta4/" lang="fi" hreflang="fi">Suomi</a></li>
+</ul>
+</li>
+</ul>
+<div id="main">
+<h1>Novedades de TSC v2.2.0-beta4</h1>
+<p class="summary"><i>Escrito por <b>xet7</b> · <time datetime="2026-12-16">2026-12-16</time></i></p>
+<p>En la cuarta beta de The Secret Chronicles of Dr. M. 2.2.0, dos personas pueden explorar un nivel en el mismo ordenador. También puedes ver a tus amigos en el mismo nivel a través de la red y chatear con ellos. Estos son los cambios desde la tercera beta.</p>
+
+<h2 id="changelog">Registro de cambios</h2>
+<ul>
+  <li><strong>Cooperativo local.</strong> Añade un punto de inicio para el segundo jugador en el editor de niveles para activar la pantalla dividida. El primer jugador usa el teclado a la izquierda y el segundo juega con un mando a la derecha. Comparten puntos, joyas, vidas y progreso. La partida guarda el estado de ambos.</li>
+  <li><strong>Llaves y objetos.</strong> Cada jugador tiene un objeto de reserva y un contador de llaves en pantalla. Para pasar una llave, colócate junto a tu compañero, mantén pulsado Abajo y pulsa Acción.</li>
+  <li><strong>Juego en red.</strong> Las conexiones IPv4 e IPv6 usan cifrado TLS 1.3. Comparad las huellas de los certificados y aprobad la conexión por ambas partes para ver la lista de jugadores y abrir el chat con F8. Si jugáis a la misma versión del nivel, veréis los avatares de los demás incluso en pantalla dividida. Cada ordenador gestiona sus propios objetos, física, inventario y progreso.</li>
+  <li><strong>Puntuación.</strong> Los golpes, los caparazones lanzados de una patada, las bolas de fuego y los ataques con cajas usan el multiplicador de combo del jugador que los ejecutó. Las joyas que tardan en aparecer y los avisos de vidas extra llegan a quien los ganó.</li>
+  <li><strong>Enemigos y plataformas.</strong> Los murciélagos y los libros voladores tienen en cuenta la parte sólida de las pendientes al detectar jugadores o lanzarse en picado. Es posible aterrizar justo en el borde superior de una plataforma unidireccional. Nuevas repeticiones ponen a prueba la visibilidad, los ataques en picado, las colisiones y la pérdida de poderes.</li>
+  <li><strong>Partidas guardadas.</strong> Usa <code>tsc --check-savegame FILE...</code> para comprobar partidas sin iniciar el juego. TSC detecta formatos incompatibles, copias dañadas de niveles y datos incoherentes del jugador o del mundo. Reconoce las rutas propias del sistema y las extensiones en mayúsculas, y recupera la posición exacta de Alex.</li>
+  <li><strong>Menús e idiomas.</strong> Los menús translúcidos tienen títulos traducidos y el botón Volver permanece visible en los ajustes. Las traducciones al español, al finés y al alemán incluyen campañas, nombres de mundos, mensajes de los niveles y controles del editor.</li>
+  <li><strong>Niveles y scripts.</strong> Sauer 2-15 usa <code>IceFurball</code> en lugar de cambiar el color con Ruby. El jefe Furball tiene un comportamiento propio. La referencia de programación se ha actualizado y se puede exportar a la web. El conversor de niveles omite correctamente las propiedades que debe ignorar y avisa si falla la escritura.</li>
+  <li><strong>Motor del juego.</strong> La pantalla de título y el mapa del mundo funcionan con independencia del nivel activo. TSC libera los recursos de la cámara y del editor al terminar la partida y crea la carpeta de caché antes de abrir el registro.</li>
+  <li><strong>Compilación y paquetes.</strong> Los instaladores de Win32 usan el archivo oficial de MSYS2. En Windows se corrigieron problemas de compilación relacionados con la red, la síntesis de voz y la detección de dependencias. También se mejoraron la detección de libxml++, las imágenes de disco de macOS, la instalación con Homebrew y los paquetes de Linux. Debian y Ubuntu comparten un paquete de datos.</li>
+  <li><strong>Publicación.</strong> Los menús de build.sh y build.bat permiten iniciar, consultar y cancelar compilaciones. Cada paquete se publica con sus sumas de verificación en cuanto está listo. Las páginas de descarga en cada idioma enlazan al estado de las compilaciones y a las sumas de verificación y conservan las versiones anteriores.</li>
+</ul>
+<p><a href="https://github.com/Secretchronicles/TSC/blob/devel/CHANGELOG">Consulta el registro de cambios completo de TSC.</a></p>
+<h2 id="download">Descargas</h2>
+<p>GitHub Actions está generando los paquetes.</p>
+
+<p><a href="/es/download/#beta-version">Descarga los paquetes y sus sumas de verificación</a>. <a href="https://github.com/Secretchronicles/TSC/releases">Versiones en GitHub</a>. <a href="https://github.com/Secretchronicles/TSC/actions/workflows/release-all.yml">Estado de las compilaciones</a>. Cada paquete aparecerá en la página de la versión con sus sumas de verificación en cuanto esté listo.</p>
+<p>Lauri (xet7)<br/>
+En nombre del equipo de TSC</p>
+</div>
+</div>
+<div id="footer">
+<p id="utc-time"></p>
+<script>
+  (function() {
+    'use strict';
+    function updateUTCTime() {
+      document.getElementById("utc-time").innerHTML = 'Hora UTC: ' + (new Date()).toLocaleString('es', {timeZone: 'UTC', dateStyle: 'medium', timeStyle: 'medium'});
+    }
+    window.setInterval(updateUTCTime, 1000);
+    updateUTCTime();
+  })();
+  </script>
+<p>Derechos de autor © 2022 El equipo de The Secret Chronicles</p>
+<p id="sponsor">Alojamiento cortesía de nuestros colegas de <a href="https://wekan.github.io/"><img alt="Wekan" src="/assets/wekan-logo.svg" style="height: 24px"/></a></p>
+</div>
+</div>
+</body>
+</html>
