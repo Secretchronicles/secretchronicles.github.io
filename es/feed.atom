@@ -3,10 +3,43 @@
   <link rel="self" type="application/atom+xml" href="https://secretchronicles.org/es/feed.atom"/>
   <link rel="alternate" type="text/html" href="https://secretchronicles.org/es/"/>
   <title>Noticias de Secretchronicles</title>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <id>secretchronicles.org;esfeed</id>
 
   
+  <entry>
+    <link href="https://secretchronicles.org/es/news/2026/12/17/tsc-beta5/"/>
+    <title>Novedades de TSC v2.2.0-beta5</title>
+    <id>https://secretchronicles.org/es/news/2026/12/17/tsc-beta5/</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>xet7</name></author>
+    <summary>Inicia una partida a pantalla dividida desde el menú principal incluso en niveles con un solo punto de inicio. La quinta beta también permite navegar con el teclado y completa las traducciones a los 15 idiomas.</summary>
+    <content type="html">&lt;p&gt;En la quinta beta de The Secret Chronicles of Dr. M. 2.2.0 podéis jugar juntos a vuestro nivel favorito aunque su creador solo haya colocado un punto de inicio. Conectad un mando y elegid &lt;strong&gt;Dos jugadores&lt;/strong&gt; en el menú principal.&lt;/p&gt;
+
+&lt;p&gt;El teclado controla al personaje rojo de la izquierda y el mando al amarillo de la derecha. Una línea negra separa las dos vistas. Para jugar en red, elige &lt;strong&gt;Multijugador&lt;/strong&gt;, justo debajo de &lt;strong&gt;Dos jugadores&lt;/strong&gt;. Cada jugador remoto tiene un color distinto.&lt;/p&gt;
+
+&lt;h2 id=&quot;changelog&quot;&gt;Otros cambios desde la cuarta beta&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Menús.&lt;/strong&gt; Una flecha indica el botón seleccionado. Usa las flechas del teclado para recorrer los menús, las pestañas y los ajustes. Pulsa Intro para confirmar. Puedes invertir las direcciones arriba y abajo del mando solo en los menús.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Chat.&lt;/strong&gt; Los destinatarios tienen su propia fila. Al enviar un mensaje, el cursor vuelve al campo de texto para que puedas escribir el siguiente.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Windows y macOS.&lt;/strong&gt; La quinta beta corrige un problema que ocultaba los botones del menú en Windows. En Mac se han corregido los clics que se perdían y la inversión de los controles verticales del segundo jugador.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Idiomas.&lt;/strong&gt; Las traducciones a los 15 idiomas ya incluyen la interfaz multijugador, la ayuda del editor y los datos del juego. En macOS se respeta el idioma elegido incluso si la configuración regional del sistema es C.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;build&quot;&gt;Compilar desde el código fuente&lt;/h2&gt;
+
+&lt;p&gt;Usa &lt;code&gt;./build.sh&lt;/code&gt; en Linux o macOS y &lt;code&gt;build.bat&lt;/code&gt; en Windows. Puedes compilar y ejecutar el juego primero y crear un paquete más tarde. Guarda los paquetes que quieras conservar antes de volver a compilar, porque cada compilación local vacía la carpeta &lt;code&gt;tsc/build&lt;/code&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/Secretchronicles/TSC/blob/devel/CHANGELOG&quot;&gt;Consulta el registro de cambios completo de TSC.&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;download&quot;&gt;Descargas&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href=&quot;/es/download/#beta-version&quot;&gt;Descarga los paquetes y sus sumas de verificación&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/releases&quot;&gt;Versiones en GitHub&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/actions/workflows/release-all.yml&quot;&gt;Estado de las compilaciones&lt;/a&gt;. Cada paquete aparecerá en la página de la versión con sus sumas de verificación en cuanto esté listo.&lt;/p&gt;
+&lt;p&gt;Lauri (xet7)&lt;br/&gt;
+En nombre del equipo de TSC&lt;/p&gt;
+</content>
+  </entry>
+
   <entry>
     <link href="https://secretchronicles.org/es/news/2026/12/16/tsc-beta4/"/>
     <title>Novedades de TSC v2.2.0-beta4</title>
