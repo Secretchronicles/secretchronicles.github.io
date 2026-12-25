@@ -3,10 +3,45 @@
   <link rel="self" type="application/atom+xml" href="https://secretchronicles.org/fi/feed.atom"/>
   <link rel="alternate" type="text/html" href="https://secretchronicles.org/fi/"/>
   <title>Secretchroniclesin uutiset</title>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <id>secretchronicles.org;fifeed</id>
 
   
+  <entry>
+    <link href="https://secretchronicles.org/fi/news/2026/12/25/tsc-beta6/"/>
+    <title>Mitä uutta on TSC:n versiossa 2.2.0-beta6?</title>
+    <id>https://secretchronicles.org/fi/news/2026/12/25/tsc-beta6/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author><name>xet7</name></author>
+    <summary>Kuudennessa betassa voit vaihtaa kieltä kesken pelin ilman uudelleenkäynnistystä. Peli käynnistyy myös ilman äänilaitetta, ja tohtori M. on saanut uuden ilmeen.</summary>
+    <content type="html">&lt;p&gt;Avaa &lt;strong&gt;Asetukset&lt;/strong&gt; ja valitse uusi &lt;strong&gt;Kieli&lt;/strong&gt;-välilehti. Näet heti, mikä kieli on käytössä. Selaa luetteloa ja valitse kieli sen omakielisen nimen perusteella. The Secret Chronicles of Dr. M. 2.2.0:n kuudes beta vaihtaa kielen heti ja muistaa valintasi seuraavalla käynnistyskerralla.&lt;/p&gt;
+
+&lt;p&gt;Jos et ole vielä valinnut kieltä, peli käyttää Windowsin tai macOS:n näyttökieltä. Perinteisen kiinan teksti näkyy järjestelmään asennetulla fontilla. Jos sopivaa fonttia ei löydy, peli käyttää englantia.&lt;/p&gt;
+
+&lt;h2 id=&quot;changelog&quot;&gt;Muita muutoksia viidennen betan jälkeen&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Tohtori M.&lt;/strong&gt; Tohtori on nyt pidempi ja hoikempi. Myös tarinakohtauksissa näkyvä muotokuva on piirretty uudelleen.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Äänet.&lt;/strong&gt; Jos tietokoneessa ei ole käytettävissä äänilaitetta, voit silti pelata. Peli säilyttää musiikin ja äänitehosteiden asetukset seuraavaa käynnistystä varten.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Kuvakaappaukset.&lt;/strong&gt; Peli ilmoittaa tallennuksen onnistuneen vasta, kun se on kirjoittanut PNG-kuvan ja sulkenut tiedoston.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Muistinkäyttö.&lt;/strong&gt; Peli pitää muistissa vain valitun kielen käännökset ja lataa kentän äänitehosteet vasta kenttään siirryttäessä.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;build&quot;&gt;Kääntäminen lähdekoodista&lt;/h2&gt;
+
+&lt;p&gt;Käynnistä valikko Linuxissa ja macOS:ssä komennolla &lt;code&gt;./build.sh&lt;/code&gt; tai Windowsissa komennolla &lt;code&gt;build.bat&lt;/code&gt;. Voit kokeilla peliä ilman asennusta, tarkistaa käännökseen kuluneen ajan ja avata &lt;code&gt;config.xml&lt;/code&gt;-asetustiedoston luettavaksi. Jos haluat palauttaa oletusasetukset, valitse tiedoston poisto ja vahvista valinta.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/Secretchronicles/TSC/blob/devel/CHANGELOG&quot;&gt;Lue TSC:n koko muutosloki.&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;download&quot;&gt;Lataa&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href=&quot;/fi/download/#beta-version&quot;&gt;Lataa paketit ja tarkistussummat&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/releases&quot;&gt;Julkaisut GitHubissa&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/actions/workflows/release-all.yml&quot;&gt;Koontien tila&lt;/a&gt;. Paketit ja niiden tarkistussummat ilmestyvät julkaisusivulle sitä mukaa kuin paketit valmistuvat.&lt;/p&gt;
+
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+TSC-tiimin puolesta&lt;/p&gt;
+</content>
+  </entry>
+
   <entry>
     <link href="https://secretchronicles.org/fi/news/2026/12/17/tsc-beta5/"/>
     <title>Mitä uutta on TSC:n versiossa 2.2.0-beta5?</title>

@@ -3,10 +3,45 @@
   <link rel="self" type="application/atom+xml" href="https://secretchronicles.org/en/feed.atom"/>
   <link rel="alternate" type="text/html" href="https://secretchronicles.org/en/"/>
   <title>Secretchronicles en Feed</title>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <id>secretchronicles.org;enfeed</id>
 
   
+  <entry>
+    <link href="https://secretchronicles.org/en/news/2026/12/25/tsc-beta6/"/>
+    <title>What’s new in TSC v2.2.0-beta6</title>
+    <id>https://secretchronicles.org/en/news/2026/12/25/tsc-beta6/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author><name>xet7</name></author>
+    <summary>Beta 6 lets you change languages without restarting the game. You can also play without an audio device, and Dr. M. has a new look.</summary>
+    <content type="html">&lt;p&gt;Open &lt;strong&gt;Options&lt;/strong&gt; and select the new &lt;strong&gt;Language&lt;/strong&gt; tab. It shows your current language and a scrollable list of languages, each in its own script. Pick a name and The Secret Chronicles of Dr. M. 2.2.0 Beta 6 switches languages immediately. The game remembers your choice the next time you play.&lt;/p&gt;
+
+&lt;p&gt;Until you choose a language, the game follows the display language on Windows and macOS. For Traditional Chinese, it uses an installed system font. If it cannot find a suitable font, it falls back to English.&lt;/p&gt;
+
+&lt;h2 id=&quot;changelog&quot;&gt;Other changes since Beta 5&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Dr. M.&lt;/strong&gt; The doctor is taller and slimmer, with a matching portrait in story scenes.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Audio.&lt;/strong&gt; If no playback device is available, the game starts silently and keeps your music and sound settings for the next launch.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Screenshots.&lt;/strong&gt; The game confirms that it saved your screenshot only after it has written the PNG and closed the file.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Memory use.&lt;/strong&gt; The game keeps only the selected translation in memory and waits until you enter a level to load its sound effects.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;build&quot;&gt;Building from source&lt;/h2&gt;
+
+&lt;p&gt;Run &lt;code&gt;./build.sh&lt;/code&gt; on Linux or macOS or &lt;code&gt;build.bat&lt;/code&gt; on Windows. The menus let you try the game without installing it, see how long the build took and view your &lt;code&gt;config.xml&lt;/code&gt; file. To reset your preferences, choose the option to delete the file and confirm.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/Secretchronicles/TSC/blob/devel/CHANGELOG&quot;&gt;Read the full TSC changelog.&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;download&quot;&gt;Download&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href=&quot;/en/download/#beta-version&quot;&gt;Download packages and checksums&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/releases&quot;&gt;Releases on GitHub&lt;/a&gt;. &lt;a href=&quot;https://github.com/Secretchronicles/TSC/actions/workflows/release-all.yml&quot;&gt;Build status&lt;/a&gt;. Packages and their checksum files will appear on the release page as they are published.&lt;/p&gt;
+
+&lt;p&gt;Lauri (xet7)&lt;br /&gt;
+On behalf of the TSC team&lt;/p&gt;
+</content>
+  </entry>
+
   <entry>
     <link href="https://secretchronicles.org/en/news/2026/12/17/tsc-beta5/"/>
     <title>What’s new in TSC v2.2.0-beta5</title>
